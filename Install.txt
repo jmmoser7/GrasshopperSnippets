@@ -1,0 +1,16 @@
+Grasshopper Snippets   |   Rhino 9 for Windows
+
+1. In Grasshopper, click File > Special Folders > Components Folder.
+   Keep the folder open. Close Rhino.
+2. Copy the whole extracted GrasshopperSnippets folder into Components Folder.
+   The GHA file and the Snippets folder need to stay beside each other.
+3. Right-click the GHA file, choose Properties and check Unblock if it appears.
+   Keep only one copy of the plugin in Grasshopper's load folders.
+4. Open Grasshopper in Rhino 9. Choose Snippets > Browse snippets...
+   Try Polygon tower, click Insert and move a slider.
+
+To use your own .gh or .ghx files, choose Snippets > Choose snippets folder...
+Only insert files you trust. A definition may run code when inserted.
+
+Updates and help
+https://github.com/jmmoser7/GrasshopperSnippets

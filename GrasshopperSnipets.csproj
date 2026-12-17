@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <TargetExt>.gha</TargetExt>
+    <!-- Keep the compiler's local PDB path out of the public GHA. -->
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+    <Version>2.0.0</Version>
+    <Title>Grasshopper Snippets</Title>
+    <Company>GrasshopperSnipets Authors</Company>
+    <Description>Browse and insert local Grasshopper definitions in Rhino 9.</Description>
+    <RhinoInstallDir Condition="'$(RhinoInstallDir)' == ''">$(ProgramW6432)\Rhino 9</RhinoInstallDir>
+    <GrasshopperDir>$(RhinoInstallDir)\Plug-ins\Grasshopper</GrasshopperDir>
+    <EnableDefaultItems>false</EnableDefaultItems>
+  </PropertyGroup>
+
+  <!-- Only ship the offline plugin. Tools and private project integrations live in the same checkout. -->
+  <ItemGroup>
+    <Compile Include="GrasshopperSnipetsInfo.cs;GUI\*.cs;UIWidgets\*.cs" />
+    <Compile Include="GH_Components\*Component.cs;GH_Components\GrasshopperSnipets.cs;GH_Components\Snippet*.cs;GH_Components\ProjectToolsTagManifest.cs" />
+    <None Include="Properties\launchSettings.json" />
+  </ItemGroup>
+
+  <!-- Use the host's own managed assemblies, never redistribute them with the GHA. -->
+  <ItemGroup>
+    <Reference Include="RhinoCommon" HintPath="$(RhinoInstallDir)\System\netcore\RhinoCommon.dll" Private="false" />
+    <Reference Include="Eto" HintPath="$(RhinoInstallDir)\System\Eto.dll" Private="false" />
+    <Reference Include="Grasshopper" HintPath="$(GrasshopperDir)\Grasshopper.dll" Private="false" />
+    <Reference Include="GH_IO" HintPath="$(GrasshopperDir)\GH_IO.dll" Private="false" />
+  </ItemGroup>
+
+  <Target Name="CheckRhino9" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(RhinoInstallDir)\System\netcore\RhinoCommon.dll') Or !Exists('$(GrasshopperDir)\Grasshopper.dll') Or !Exists('$(GrasshopperDir)\GH_IO.dll')"
+           Text="Install Rhino 9 with Grasshopper or set RhinoInstallDir to its installation directory." />
+  </Target>
+</Project>
