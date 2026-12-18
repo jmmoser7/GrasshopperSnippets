@@ -1,0 +1,691 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Archive name="Root">
+  
+  
+  
+  <items count="1">
+    <item name="ArchiveVersion" type_name="gh_version" type_code="80">
+      <Major>0</Major>
+      <Minor>2</Minor>
+      <Revision>2</Revision>
+    </item>
+  </items>
+  <chunks count="1">
+    <chunk name="Definition">
+      <items count="1">
+        <item name="plugin_version" type_name="gh_version" type_code="80">
+          <Major>1</Major>
+          <Minor>0</Minor>
+          <Revision>8</Revision>
+        </item>
+      </items>
+      <chunks count="5">
+        <chunk name="DocumentHeader">
+          <items count="5">
+            <item name="DocumentID" type_name="gh_guid" type_code="9">b02b714d-fec0-515a-beae-947297c3542c</item>
+            <item name="Preview" type_name="gh_string" type_code="10">Shaded</item>
+            <item name="PreviewMeshType" type_name="gh_int32" type_code="3">1</item>
+            <item name="PreviewNormal" type_name="gh_drawing_color" type_code="36">
+              <ARGB>100;150;0;0</ARGB>
+            </item>
+            <item name="PreviewSelected" type_name="gh_drawing_color" type_code="36">
+              <ARGB>100;0;150;0</ARGB>
+            </item>
+          </items>
+        </chunk>
+        <chunk name="DefinitionProperties">
+          <items count="4">
+            <item name="Date" type_name="gh_date" type_code="8">639330624000000000</item>
+            <item name="Description" type_name="gh_string" type_code="10" />
+            <item name="KeepOpen" type_name="gh_bool" type_code="1">false</item>
+            <item name="Name" type_name="gh_string" type_code="10">Panels - Square aspect ratio.ghx</item>
+          </items>
+          <chunks count="3">
+            <chunk name="Revisions">
+              <items count="1">
+                <item name="RevisionCount" type_name="gh_int32" type_code="3">0</item>
+              </items>
+            </chunk>
+            <chunk name="Projection">
+              <items count="2">
+                <item name="Target" type_name="gh_drawing_point" type_code="30">
+                  <X>862</X>
+                  <Y>332</Y>
+                </item>
+                <item name="Zoom" type_name="gh_single" type_code="5">1.6283329</item>
+              </items>
+            </chunk>
+            <chunk name="Views">
+              <items count="1">
+                <item name="ViewCount" type_name="gh_int32" type_code="3">0</item>
+              </items>
+            </chunk>
+          </chunks>
+        </chunk>
+        <chunk name="RcpLayout">
+          <items count="1">
+            <item name="GroupCount" type_name="gh_int32" type_code="3">0</item>
+          </items>
+        </chunk>
+        <chunk name="GHALibraries">
+          <items count="1">
+            <item name="Count" type_name="gh_int32" type_code="3">2</item>
+          </items>
+          <chunks count="2">
+            <chunk name="Library" index="0">
+              <items count="4">
+                <item name="Author" type_name="gh_string" type_code="10">Robert McNeel &amp; Associates</item>
+                <item name="Id" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
+                <item name="Name" type_name="gh_string" type_code="10">Grasshopper</item>
+                <item name="Version" type_name="gh_string" type_code="10">8.24.25281.15001</item>
+              </items>
+            </chunk>
+            <chunk name="Library" index="1">
+              <items count="4">
+                <item name="Author" type_name="gh_string" type_code="10">Robert McNeel &amp; Associates</item>
+                <item name="Id" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
+                <item name="Name" type_name="gh_string" type_code="10">Grasshopper</item>
+                <item name="Version" type_name="gh_string" type_code="10">8.24.25281.15001</item>
+              </items>
+            </chunk>
+          </chunks>
+        </chunk>
+        <chunk name="DefinitionObjects">
+          <items count="1">
+            <item name="ObjectCount" type_name="gh_int32" type_code="3">7</item>
+          </items>
+          <chunks count="7">
+            <chunk name="Object" index="0">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">b6ba1144-02d6-4a2d-b53c-ec62e290eeb7</item>
+                <item name="Name" type_name="gh_string" type_code="10">C# Script</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="15">
+                    <item name="Description" type_name="gh_string" type_code="10" />
+                    <item name="GraftStandardOutputLines" type_name="gh_bool" type_code="1">true</item>
+                    <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">8d45981f-296c-4d49-a841-78b70d7b6dcb</item>
+                    <item name="MarshGuids" type_name="gh_bool" type_code="1">false</item>
+                    <item name="MarshInputs" type_name="gh_bool" type_code="1">false</item>
+                    <item name="MarshOutputs" type_name="gh_bool" type_code="1">false</item>
+                    <item name="Name" type_name="gh_string" type_code="10">C# Script</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">SquareCellIsocurveMaping</item>
+                    <item name="ScriptComponentVersion" type_name="gh_int32" type_code="3">3</item>
+                    <item name="Tooltip" type_name="gh_string" type_code="10" />
+                    <item name="UsingLibraryInputParam" type_name="gh_bool" type_code="1">false</item>
+                    <item name="UsingScriptInputParam" type_name="gh_bool" type_code="1">false</item>
+                    <item name="UsingScriptOutputParam" type_name="gh_bool" type_code="1">false</item>
+                    <item name="UsingStandardOutputParam" type_name="gh_bool" type_code="1">false</item>
+                  </items>
+                  <chunks count="4">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>339</X>
+                          <Y>46</Y>
+                          <W>164</W>
+                          <H>84</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>469</X>
+                          <Y>88</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="ParameterData">
+                      <items count="8">
+                        <item name="InputCount" type_name="gh_int32" type_code="3">4</item>
+                        <item name="InputId" index="0" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="InputId" index="1" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="InputId" index="2" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="InputId" index="3" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputCount" type_name="gh_int32" type_code="3">2</item>
+                        <item name="OutputId" index="0" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputId" index="1" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                      </items>
+                      <chunks count="6">
+                        <chunk name="InputParam" index="0">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Converts to collection of generic surfaces</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">8b02889c-46f3-4304-8e75-5aa1f9fba877</item>
+                            <item name="Name" type_name="gh_string" type_code="10">BaseSurface</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">BaseSurface</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">e4dfd571-e4ea-4890-9418-c1d2516123aa</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">f4070a37-c822-410f-9057-100d2e22a22d</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>341</X>
+                                  <Y>48</Y>
+                                  <W>113</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>399</X>
+                                  <Y>58</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">RhinoCommon</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">Rhino.Geometry.Surface</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="1">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Converts to collection of integer numbers</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">01bd979b-f45a-4356-85b4-0b981fe1ffa4</item>
+                            <item name="Name" type_name="gh_string" type_code="10">NumberOfCells</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">NumberOfCells</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">99dd543f-af0d-42d5-819d-39d411707ac7</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">48d01794-d3d8-4aef-990e-127168822244</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>341</X>
+                                  <Y>68</Y>
+                                  <W>113</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>399</X>
+                                  <Y>78</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Int32</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="2">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Converts to collection of integer numbers</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">af5376cb-5be6-4dbe-9dd1-4a562a19cae5</item>
+                            <item name="Name" type_name="gh_string" type_code="10">DivissionDirection_UV</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">DivissionDirection_UV</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">077c320b-b960-476f-a81a-94c79c88918a</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">48d01794-d3d8-4aef-990e-127168822244</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>341</X>
+                                  <Y>88</Y>
+                                  <W>113</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>399</X>
+                                  <Y>98</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Int32</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="3">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Converts to collection of floating point numbers</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">727c62a3-c5c3-49fc-9189-d51c86b5a432</item>
+                            <item name="Name" type_name="gh_string" type_code="10">AspectRatio</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">AspectRatio</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">2d238b81-6cae-4a34-9b42-0f6678f87fc3</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">19ff81a2-dc4f-4035-8de9-26224c561321</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>341</X>
+                                  <Y>108</Y>
+                                  <W>113</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>399</X>
+                                  <Y>118</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Double</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="0">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">444bb78c-f4b8-406d-9eba-e2e8d46b4d63</item>
+                            <item name="Name" type_name="gh_string" type_code="10">a</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">a</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>484</X>
+                                  <Y>48</Y>
+                                  <W>17</W>
+                                  <H>40</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>492.5</X>
+                                  <Y>68</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="1">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">22edba6d-f8c6-4a84-bb9c-aa9c5fcd7dbf</item>
+                            <item name="Name" type_name="gh_string" type_code="10">b</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">b</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>484</X>
+                                  <Y>88</Y>
+                                  <W>17</W>
+                                  <H>40</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>492.5</X>
+                                  <Y>108</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="Script">
+                      <items count="5">
+                        <item name="MarshGuids" type_name="gh_bool" type_code="1">false</item>
+                        <item name="MarshInputs" type_name="gh_bool" type_code="1">false</item>
+                        <item name="MarshOutputs" type_name="gh_bool" type_code="1">false</item>
+                        <item name="Text" type_name="gh_string" type_code="10">Ly8gR3Jhc3Nob3BwZXIgU2NyaXB0IEluc3RhbmNlDQojcmVnaW9uIFVzaW5ncw0KdXNpbmcgU3lzdGVtOw0KdXNpbmcgU3lzdGVtLkxpbnE7DQp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnM7DQp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsNCnVzaW5nIFN5c3RlbS5EcmF3aW5nOw0KDQp1c2luZyBSaGlubzsNCnVzaW5nIFJoaW5vLkdlb21ldHJ5Ow0KDQp1c2luZyBHcmFzc2hvcHBlcjsNCnVzaW5nIEdyYXNzaG9wcGVyLktlcm5lbDsNCnVzaW5nIEdyYXNzaG9wcGVyLktlcm5lbC5EYXRhOw0KdXNpbmcgR3Jhc3Nob3BwZXIuS2VybmVsLlR5cGVzOw0KI2VuZHJlZ2lvbg0KDQpwdWJsaWMgY2xhc3MgU2NyaXB0X0luc3RhbmNlIDogR0hfU2NyaXB0SW5zdGFuY2UNCnsNCiAgICAjcmVnaW9uIE5vdGVzDQogICAgLyogDQogICAgICBNZW1iZXJzOg0KICAgICAgICBSaGlub0RvYyBSaGlub0RvY3VtZW50DQogICAgICAgIEdIX0RvY3VtZW50IEdyYXNzaG9wcGVyRG9jdW1lbnQNCiAgICAgICAgSUdIX0NvbXBvbmVudCBDb21wb25lbnQNCiAgICAgICAgaW50IEl0ZXJhdGlvbg0KDQogICAgICBNZXRob2RzIChWaXJ0dWFsICYgb3ZlcnJpZGFibGUpOg0KICAgICAgICBQcmludChzdHJpbmcgdGV4dCkNCiAgICAgICAgUHJpbnQoc3RyaW5nIGZvcm1hdCwgcGFyYW1zIG9iamVjdFtdIGFyZ3MpDQogICAgICAgIFJlZmxlY3Qob2JqZWN0IG9iaikNCiAgICAgICAgUmVmbGVjdChvYmplY3Qgb2JqLCBzdHJpbmcgbWV0aG9kX25hbWUpDQogICAgKi8NCiAgICAjZW5kcmVnaW9uDQoNCiAgICBwcml2YXRlIHZvaWQgUnVuU2NyaXB0KA0KCQlTdXJmYWNlIEJhc2VTdXJmYWNlLA0KCQlpbnQgTnVtYmVyT2ZDZWxscywNCgkJaW50IERpdmlzc2lvbkRpcmVjdGlvbl9VViwNCgkJZG91YmxlIEFzcGVjdFJhdGlvLA0KCQlyZWYgb2JqZWN0IGEsDQoJCXJlZiBvYmplY3QgYikNCiAgICB7DQogICAgICAgIGEgPSBudWxsOw0KICAgICAgICBiID0gbnVsbDsNCiAgICAgICAgaWYgKEJhc2VTdXJmYWNlID09IG51bGwpIHsgUHJpbnQoIkJhc2VTdXJmYWNlIGlzIG51bGwuIik7IHJldHVybjsgfQ0KDQogICAgICAgIC8vIE51bWJlck9mQ2VsbHMgbm93IG1lYW5zIHRoZSBudW1iZXIgb2YgbGVuZ3Rod2lzZSBzdHJpcHMgYWNyb3NzIHRoZQ0KICAgICAgICAvLyB3aWR0aCAob3J0aG9nb25hbCBkaXJlY3Rpb24pLiBUaGUgc29sdmVyIHRhcmdldHMgQXNwZWN0UmF0aW8gZm9yIHRoZQ0KICAgICAgICAvLyBjZWxscyBvZiBlYWNoIHN0cmlwLCBzbyBtb3JlIHN0cmlwcyAtPiBwcm9wb3J0aW9uYWxseSB0aWdodGVyIHJ1bmdzLg0KICAgICAgICBpbnQgc3RyaXBzID0gTWF0aC5NYXgoMSwgTnVtYmVyT2ZDZWxscyk7DQoNCiAgICAgICAgZG91YmxlIHRhcmdldFJhdGlvID0gKEFzcGVjdFJhdGlvID4gMCkgPyBBc3BlY3RSYXRpbyA6IDEuMDsNCiAgICAgICAgaWYgKEFzcGVjdFJhdGlvIDw9IDApIFByaW50KCJObyBBc3BlY3RSYXRpbyBnaXZlbjsgZGVmYXVsdGluZyB0byAxIDogMS4iKTsNCg0KICAgICAgICBpbnQgZGl2RGlyID0gKERpdmlzc2lvbkRpcmVjdGlvbl9VViA9PSAwKSA/IDAgOiAxOw0KICAgICAgICBpbnQgY3Jvc3NEaXIgPSAxIC0gZGl2RGlyOw0KICAgICAgICBkb3VibGUgYWNoaWV2ZWRSYXRpbzsNCg0KICAgICAgICAvLyBQcm9iZSBwYXNzOiB3aXRoIG9uZSBjZWxsLCB0aGUgYWNoaWV2ZWQgcmF0aW8gZXF1YWxzIHRoZSBzdXJmYWNlJ3MNCiAgICAgICAgLy8gdG90YWwgYXNwZWN0IGludGVncmFsIChmdWxsIGxlbmd0aCAvIHdpZHRoLCBpbnRlZ3JhdGVkKS4NCiAgICAgICAgTGlzdDxDdXJ2ZT4gcHJvYmUgPSBDb25zdGFudEFzcGVjdElzb2N1cnZlcyhCYXNlU3VyZmFjZSwgMSwgZGl2RGlyLCBvdXQgYWNoaWV2ZWRSYXRpbyk7DQogICAgICAgIGlmIChwcm9iZSA9PSBudWxsKSB7IFByaW50KCJGYWlsZWQgdG8gY29tcHV0ZSBpc29jdXJ2ZXMgKGRlZ2VuZXJhdGUgc3VyZmFjZT8pLiIpOyByZXR1cm47IH0NCg0KICAgICAgICAvLyBFYWNoIHN0cmlwIGlzIDEvc3RyaXBzIG9mIHRoZSBmdWxsIHdpZHRoLCBzbyBoaXR0aW5nIHRhcmdldFJhdGlvIHBlcg0KICAgICAgICAvLyBzdHJpcCBjZWxsIG1lYW5zIGEgZnVsbC13aWR0aCBjZWxsIHJhdGlvIG9mIHRhcmdldFJhdGlvIC8gc3RyaXBzLg0KICAgICAgICBpbnQgY2VsbENvdW50ID0gTWF0aC5NYXgoMSwgKGludClNYXRoLlJvdW5kKGFjaGlldmVkUmF0aW8gKiBzdHJpcHMgLyB0YXJnZXRSYXRpbykpOw0KICAgICAgICBQcmludCgiU29sdmVkIHswfSBjZWxscyBmb3IgdGFyZ2V0IHsxOkYyfSA6IDEgYWNyb3NzIHsyfSBzdHJpcChzKS4iLCBjZWxsQ291bnQsIHRhcmdldFJhdGlvLCBzdHJpcHMpOw0KDQogICAgICAgIExpc3Q8Q3VydmU+IHJ1bmdzID0gQ29uc3RhbnRBc3BlY3RJc29jdXJ2ZXMoDQogICAgICAgICAgICBCYXNlU3VyZmFjZSwgY2VsbENvdW50LCBkaXZEaXIsIG91dCBhY2hpZXZlZFJhdGlvKTsNCg0KICAgICAgICBpZiAocnVuZ3MgPT0gbnVsbCkgeyBQcmludCgiRmFpbGVkIHRvIGNvbXB1dGUgaXNvY3VydmVzIChkZWdlbmVyYXRlIHN1cmZhY2U/KS4iKTsgcmV0dXJuOyB9DQoNCiAgICAgICAgUHJpbnQoIkFjaGlldmVkIGFzcGVjdCByYXRpbyBwZXIgc3RyaXAgY2VsbDogezA6RjN9IDogMSIsIGFjaGlldmVkUmF0aW8gKiBzdHJpcHMpOw0KDQogICAgICAgIC8vIE5haXZlIG9ydGhvZ29uYWwgaXNvY3VydmVzOiBsZW5ndGh3aXNlIHN0cmlwIGRpdmlkZXJzLCBldmVubHkgc3BhY2VkDQogICAgICAgIC8vIGluIHBhcmFtZXRlciBhY3Jvc3MgdGhlIHdpZHRoIChpbmNsdWRlcyBib3RoIHN1cmZhY2UgZWRnZXMpLg0KICAgICAgICBJbnRlcnZhbCBjcm9zc0RvbSA9IEJhc2VTdXJmYWNlLkRvbWFpbihjcm9zc0Rpcik7DQogICAgICAgIHZhciBzdHJpcEN1cnZlcyA9IG5ldyBMaXN0PEN1cnZlPihzdHJpcHMgKyAxKTsNCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPD0gc3RyaXBzOyBpKyspDQogICAgICAgIHsNCiAgICAgICAgICAgIEN1cnZlIGMgPSBCYXNlU3VyZmFjZS5Jc29DdXJ2ZShkaXZEaXIsIGNyb3NzRG9tLlBhcmFtZXRlckF0KChkb3VibGUpaSAvIHN0cmlwcykpOw0KICAgICAgICAgICAgaWYgKGMgIT0gbnVsbCkgc3RyaXBDdXJ2ZXMuQWRkKGMpOw0KICAgICAgICB9DQoNCiAgICAgICAgYSA9IHJ1bmdzOw0KICAgICAgICBiID0gc3RyaXBDdXJ2ZXM7DQogICAgfQ0KDQogICAgLy8vIDxzdW1tYXJ5Pg0KICAgIC8vLyBTcGFjZXMgKGNlbGxDb3VudCArIDEpIGlzb2N1cnZlcyBhbG9uZyBkaXZEaXIgc28gdGhhdCBldmVyeSByZXN1bHRpbmcgY2VsbA0KICAgIC8vLyBoYXMgdGhlIHNhbWUgYXNwZWN0IHJhdGlvIChsZW5ndGggYWxvbmcgZGl2RGlyIC8gbG9jYWwgY3Jvc3Mtd2lkdGgpLg0KICAgIC8vLyBXb3JrcyBieSBpbnRlZ3JhdGluZyBhbiAiYXNwZWN0IGRlbnNpdHkiIGYodCkgPSAoYXJjIGxlbmd0aCBwZXIgdW5pdA0KICAgIC8vLyBwYXJhbWV0ZXIpIC8gKGxvY2FsIHdpZHRoKSBhbmQgc3BsaXR0aW5nIHRoZSBjdW11bGF0aXZlIGludGVncmFsIGV2ZW5seS4NCiAgICAvLy8gPC9zdW1tYXJ5Pg0KICAgIHByaXZhdGUgTGlzdDxDdXJ2ZT4gQ29uc3RhbnRBc3BlY3RJc29jdXJ2ZXMoDQogICAgICAgIFN1cmZhY2Ugc3JmLCBpbnQgY2VsbENvdW50LCBpbnQgZGl2RGlyLCBvdXQgZG91YmxlIGFjaGlldmVkUmF0aW8pDQogICAgew0KICAgICAgICBhY2hpZXZlZFJhdGlvID0gMC4wOw0KDQogICAgICAgIGludCBjcm9zc0RpciA9IDEgLSBkaXZEaXI7DQogICAgICAgIEludGVydmFsIGRpdkRvbSA9IHNyZi5Eb21haW4oZGl2RGlyKTsNCiAgICAgICAgSW50ZXJ2YWwgY3Jvc3NEb20gPSBzcmYuRG9tYWluKGNyb3NzRGlyKTsNCiAgICAgICAgaWYgKGRpdkRvbS5MZW5ndGggPD0gMCB8fCBjcm9zc0RvbS5MZW5ndGggPD0gMCkgcmV0dXJuIG51bGw7DQoNCiAgICAgICAgLy8gTG9uZ2l0dWRpbmFsIGN1cnZlcyAocnVubmluZyBhbG9uZyB0aGUgZGl2aXNpb24gZGlyZWN0aW9uKSB1c2VkIHRvDQogICAgICAgIC8vIG1lYXN1cmUgdGhlIGxlbmd0aHdpc2Ugc3RyZXRjaCwgYXZlcmFnZWQgYWNyb3NzIHRoZSB3aWR0aC4NCiAgICAgICAgZG91YmxlW10gY3Jvc3NTdGF0aW9ucyA9IHsgMC4xLCAwLjMsIDAuNSwgMC43LCAwLjkgfTsNCiAgICAgICAgdmFyIGxvbkN1cnZlcyA9IG5ldyBMaXN0PEN1cnZlPigpOw0KICAgICAgICBmb3JlYWNoIChkb3VibGUgcyBpbiBjcm9zc1N0YXRpb25zKQ0KICAgICAgICB7DQogICAgICAgICAgICBDdXJ2ZSBjID0gc3JmLklzb0N1cnZlKGRpdkRpciwgY3Jvc3NEb20uUGFyYW1ldGVyQXQocykpOw0KICAgICAgICAgICAgaWYgKGMgIT0gbnVsbCkgbG9uQ3VydmVzLkFkZChjKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiAobG9uQ3VydmVzLkNvdW50ID09IDApIHJldHVybiBudWxsOw0KDQogICAgICAgIC8vIERlbnNlIHNhbXBsaW5nIGFsb25nIHRoZSBkaXZpc2lvbiBkaXJlY3Rpb24uDQogICAgICAgIGludCBzYW1wbGVzID0gTWF0aC5NYXgoMTAwLCBjZWxsQ291bnQgKiAyMCk7DQogICAgICAgIHZhciB0ID0gbmV3IGRvdWJsZVtzYW1wbGVzICsgMV07ICAgICAgLy8gcGFyYW1ldGVyIHN0YXRpb25zDQogICAgICAgIHZhciB3aWR0aCA9IG5ldyBkb3VibGVbc2FtcGxlcyArIDFdOyAgLy8gbG9jYWwgY3Jvc3Mtd2lkdGggYXQgZWFjaCBzdGF0aW9uDQogICAgICAgIGZvciAoaW50IGsgPSAwOyBrIDw9IHNhbXBsZXM7IGsrKykNCiAgICAgICAgew0KICAgICAgICAgICAgdFtrXSA9IGRpdkRvbS5QYXJhbWV0ZXJBdCgoZG91YmxlKWsgLyBzYW1wbGVzKTsNCiAgICAgICAgICAgIEN1cnZlIGNyb3NzID0gc3JmLklzb0N1cnZlKGNyb3NzRGlyLCB0W2tdKTsNCiAgICAgICAgICAgIHdpZHRoW2tdID0gKGNyb3NzICE9IG51bGwpID8gY3Jvc3MuR2V0TGVuZ3RoKCkgOiAwLjA7DQogICAgICAgIH0NCg0KICAgICAgICBjb25zdCBkb3VibGUgbWluV2lkdGggPSAxZS05Ow0KDQogICAgICAgIC8vIEN1bXVsYXRpdmUgYXNwZWN0IGludGVncmFsIEY6IGVhY2ggc2VnbWVudCBjb250cmlidXRlcw0KICAgICAgICAvLyAoYXZnIGxlbmd0aHdpc2UgYXJjIGxlbmd0aCkgLyAoYXZnIGxvY2FsIHdpZHRoKS4NCiAgICAgICAgdmFyIEYgPSBuZXcgZG91YmxlW3NhbXBsZXMgKyAxXTsNCiAgICAgICAgRlswXSA9IDAuMDsNCiAgICAgICAgZm9yIChpbnQgayA9IDA7IGsgPCBzYW1wbGVzOyBrKyspDQogICAgICAgIHsNCiAgICAgICAgICAgIGRvdWJsZSBkTCA9IDAuMDsNCiAgICAgICAgICAgIGZvcmVhY2ggKEN1cnZlIGMgaW4gbG9uQ3VydmVzKQ0KICAgICAgICAgICAgICAgIGRMICs9IGMuR2V0TGVuZ3RoKG5ldyBJbnRlcnZhbCh0W2tdLCB0W2sgKyAxXSkpOw0KICAgICAgICAgICAgZEwgLz0gbG9uQ3VydmVzLkNvdW50Ow0KDQogICAgICAgICAgICBkb3VibGUgdyA9IDAuNSAqICh3aWR0aFtrXSArIHdpZHRoW2sgKyAxXSk7DQogICAgICAgICAgICBGW2sgKyAxXSA9IEZba10gKyBkTCAvIE1hdGguTWF4KHcsIG1pbldpZHRoKTsNCiAgICAgICAgfQ0KDQogICAgICAgIGRvdWJsZSB0b3RhbCA9IEZbc2FtcGxlc107DQogICAgICAgIGlmICh0b3RhbCA8PSAwKSByZXR1cm4gbnVsbDsNCiAgICAgICAgYWNoaWV2ZWRSYXRpbyA9IHRvdGFsIC8gY2VsbENvdW50Ow0KDQogICAgICAgIC8vIEludmVydCBGIGF0IGVxdWFsIGluY3JlbWVudHMgdG8gZmluZCB0aGUgcnVuZyBwYXJhbWV0ZXJzLg0KICAgICAgICB2YXIgcnVuZ3MgPSBuZXcgTGlzdDxDdXJ2ZT4oY2VsbENvdW50ICsgMSk7DQogICAgICAgIGludCBpZHggPSAwOw0KICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8PSBjZWxsQ291bnQ7IGkrKykNCiAgICAgICAgew0KICAgICAgICAgICAgZG91YmxlIHRhcmdldCA9IHRvdGFsICogaSAvIGNlbGxDb3VudDsNCiAgICAgICAgICAgIGRvdWJsZSB0aTsNCiAgICAgICAgICAgIGlmIChpID09IDApIHRpID0gdFswXTsNCiAgICAgICAgICAgIGVsc2UgaWYgKGkgPT0gY2VsbENvdW50KSB0aSA9IHRbc2FtcGxlc107DQogICAgICAgICAgICBlbHNlDQogICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgd2hpbGUgKGlkeCA8IHNhbXBsZXMgJiYgRltpZHggKyAxXSA8IHRhcmdldCkgaWR4Kys7DQogICAgICAgICAgICAgICAgZG91YmxlIHNwYW4gPSBGW2lkeCArIDFdIC0gRltpZHhdOw0KICAgICAgICAgICAgICAgIGRvdWJsZSBmcmFjID0gKHNwYW4gPiAwKSA/ICh0YXJnZXQgLSBGW2lkeF0pIC8gc3BhbiA6IDAuMDsNCiAgICAgICAgICAgICAgICB0aSA9IHRbaWR4XSArIGZyYWMgKiAodFtpZHggKyAxXSAtIHRbaWR4XSk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBDdXJ2ZSBydW5nID0gc3JmLklzb0N1cnZlKGNyb3NzRGlyLCB0aSk7DQogICAgICAgICAgICBpZiAocnVuZyAhPSBudWxsKSBydW5ncy5BZGQocnVuZyk7DQogICAgICAgIH0NCg0KICAgICAgICByZXR1cm4gcnVuZ3M7DQogICAgfQ0KfQ0K</item>
+                        <item name="Title" type_name="gh_string" type_code="10">Untitled</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="LanguageSpec">
+                          <items count="2">
+                            <item name="Taxon" type_name="gh_string" type_code="10">*.*.csharp</item>
+                            <item name="Version" type_name="gh_string" type_code="10">*.*</item>
+                          </items>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="ScriptEditor">
+                      <items count="1">
+                        <item name="StartBounds" type_name="gh_drawing_rectangle" type_code="34">
+                          <X>1487</X>
+                          <Y>520</Y>
+                          <W>550</W>
+                          <H>650</H>
+                        </item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="1">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">57da07bd-ecab-415d-9d86-af36d7073abc</item>
+                <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="6">
+                    <item name="Description" type_name="gh_string" type_code="10">Numeric slider for single values</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">077c320b-b960-476f-a81a-94c79c88918a</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+                    <item name="NickName" type_name="gh_string" type_code="10" />
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>25</X>
+                          <Y>88</Y>
+                          <W>239</W>
+                          <H>20</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>25.360718</X>
+                          <Y>88.84382</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="Slider">
+                      <items count="7">
+                        <item name="Digits" type_name="gh_int32" type_code="3">3</item>
+                        <item name="GripDisplay" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Interval" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Max" type_name="gh_double" type_code="6">1</item>
+                        <item name="Min" type_name="gh_double" type_code="6">0</item>
+                        <item name="SnapCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_double" type_code="6">1</item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="2">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">8ec86459-bf01-4409-baee-174d0d2b13d0</item>
+                <item name="Name" type_name="gh_string" type_code="10">Data</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="7">
+                    <item name="Description" type_name="gh_string" type_code="10">Contains a collection of generic data</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">75278490-5df7-4761-847a-296a62ac945e</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Data</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Data</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="Source" index="0" type_name="gh_guid" type_code="9">444bb78c-f4b8-406d-9eba-e2e8d46b4d63</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                  </items>
+                  <chunks count="1">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>571</X>
+                          <Y>57</Y>
+                          <W>50</W>
+                          <H>24</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>596.41223</X>
+                          <Y>69.21064</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="3">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">8ec86459-bf01-4409-baee-174d0d2b13d0</item>
+                <item name="Name" type_name="gh_string" type_code="10">Data</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="7">
+                    <item name="Description" type_name="gh_string" type_code="10">Contains a collection of generic data</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">a959d1bb-c658-4bdf-bb05-c2b1690b557e</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Data</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Data</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="Source" index="0" type_name="gh_guid" type_code="9">22edba6d-f8c6-4a84-bb9c-aa9c5fcd7dbf</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                  </items>
+                  <chunks count="1">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>571</X>
+                          <Y>98</Y>
+                          <W>50</W>
+                          <H>24</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>596.41223</X>
+                          <Y>110.26331</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="4">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">57da07bd-ecab-415d-9d86-af36d7073abc</item>
+                <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="6">
+                    <item name="Description" type_name="gh_string" type_code="10">Numeric slider for single values</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">2d238b81-6cae-4a34-9b42-0f6678f87fc3</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+                    <item name="NickName" type_name="gh_string" type_code="10" />
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>78</X>
+                          <Y>109</Y>
+                          <W>191</W>
+                          <H>20</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>78.982056</X>
+                          <Y>109.47639</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="Slider">
+                      <items count="7">
+                        <item name="Digits" type_name="gh_int32" type_code="3">2</item>
+                        <item name="GripDisplay" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Interval" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Max" type_name="gh_double" type_code="6">2</item>
+                        <item name="Min" type_name="gh_double" type_code="6">0.5</item>
+                        <item name="SnapCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_double" type_code="6">1</item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="5">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">57da07bd-ecab-415d-9d86-af36d7073abc</item>
+                <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="6">
+                    <item name="Description" type_name="gh_string" type_code="10">Numeric slider for single values</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">99dd543f-af0d-42d5-819d-39d411707ac7</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+                    <item name="NickName" type_name="gh_string" type_code="10" />
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>57</X>
+                          <Y>69</Y>
+                          <W>207</W>
+                          <H>20</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>57.88611</X>
+                          <Y>69.38111</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="Slider">
+                      <items count="7">
+                        <item name="Digits" type_name="gh_int32" type_code="3">3</item>
+                        <item name="GripDisplay" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Interval" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Max" type_name="gh_double" type_code="6">100</item>
+                        <item name="Min" type_name="gh_double" type_code="6">0</item>
+                        <item name="SnapCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_double" type_code="6">100</item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="6">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">deaf8653-5528-4286-807c-3de8b8dad781</item>
+                <item name="Name" type_name="gh_string" type_code="10">Surface</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="6">
+                    <item name="Description" type_name="gh_string" type_code="10">Contains a collection of generic surfaces</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">e4dfd571-e4ea-4890-9418-c1d2516123aa</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Surface</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Srf</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>75</X>
+                          <Y>46</Y>
+                          <W>50</W>
+                          <H>24</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>100.167114</X>
+                          <Y>58.458138</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="PersistentData">
+                      <items count="1">
+                        <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="Branch" index="0">
+                          <items count="2">
+                            <item name="Count" type_name="gh_int32" type_code="3">2</item>
+                            <item name="Path" type_name="gh_string" type_code="10">{0;0}</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Item" index="0">
+                              <items count="3">
+                                <item name="ON_Data" type_name="gh_bytearray" type_code="20">
+                                  <stream length="19296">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</stream>
+                                </item>
+                                <item name="ON_Version" type_name="gh_int32" type_code="3">5</item>
+                                <item name="RefID" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
+                              </items>
+                            </chunk>
+                            <chunk name="Item" index="1">
+                              <items count="3">
+                                <item name="ON_Data" type_name="gh_bytearray" type_code="20">
+                                  <stream length="18553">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</stream>
+                                </item>
+                                <item name="ON_Version" type_name="gh_int32" type_code="3">5</item>
+                                <item name="RefID" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+          </chunks>
+        </chunk>
+      </chunks>
+    </chunk>
+    </chunks>
+</Archive>

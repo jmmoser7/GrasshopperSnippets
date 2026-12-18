@@ -18,7 +18,15 @@ namespace GrasshopperSnipets.GH_Components
         {
         }
 
-        protected override string TemplatePath => Path.Combine(SnippetLibrary.Root, "Grasshopper");
+        protected override string TemplatePath
+        {
+            get
+            {
+                string root = SnippetLibrary.Root;
+                string category = Path.Combine(root, "Grasshopper");
+                return Directory.Exists(category) ? category : root;
+            }
+        }
         protected override Bitmap ComponentIcon => SnippetBadges.Grasshopper;
         protected override Guid ComponentId => new Guid("2c4bfbe6-4139-4397-be4c-a47f437ce0f2");
     }

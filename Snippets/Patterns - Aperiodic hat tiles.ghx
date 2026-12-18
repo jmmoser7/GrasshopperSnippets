@@ -1,0 +1,857 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Archive name="Root">
+  
+  
+  
+  <items count="1">
+    <item name="ArchiveVersion" type_name="gh_version" type_code="80">
+      <Major>0</Major>
+      <Minor>2</Minor>
+      <Revision>2</Revision>
+    </item>
+  </items>
+  <chunks count="1">
+    <chunk name="Definition">
+      <items count="1">
+        <item name="plugin_version" type_name="gh_version" type_code="80">
+          <Major>1</Major>
+          <Minor>0</Minor>
+          <Revision>8</Revision>
+        </item>
+      </items>
+      <chunks count="5">
+        <chunk name="DocumentHeader">
+          <items count="5">
+            <item name="DocumentID" type_name="gh_guid" type_code="9">77db6cff-7832-5d53-9886-690b008ad0a3</item>
+            <item name="Preview" type_name="gh_string" type_code="10">Shaded</item>
+            <item name="PreviewMeshType" type_name="gh_int32" type_code="3">1</item>
+            <item name="PreviewNormal" type_name="gh_drawing_color" type_code="36">
+              <ARGB>100;150;0;0</ARGB>
+            </item>
+            <item name="PreviewSelected" type_name="gh_drawing_color" type_code="36">
+              <ARGB>100;0;150;0</ARGB>
+            </item>
+          </items>
+        </chunk>
+        <chunk name="DefinitionProperties">
+          <items count="4">
+            <item name="Date" type_name="gh_date" type_code="8">639330624000000000</item>
+            <item name="Description" type_name="gh_string" type_code="10" />
+            <item name="KeepOpen" type_name="gh_bool" type_code="1">false</item>
+            <item name="Name" type_name="gh_string" type_code="10">Patterns - Aperiodic hat tiles.ghx</item>
+          </items>
+          <chunks count="3">
+            <chunk name="Revisions">
+              <items count="1">
+                <item name="RevisionCount" type_name="gh_int32" type_code="3">0</item>
+              </items>
+            </chunk>
+            <chunk name="Projection">
+              <items count="2">
+                <item name="Target" type_name="gh_drawing_point" type_code="30">
+                  <X>-450</X>
+                  <Y>246</Y>
+                </item>
+                <item name="Zoom" type_name="gh_single" type_code="5">2.651468</item>
+              </items>
+            </chunk>
+            <chunk name="Views">
+              <items count="1">
+                <item name="ViewCount" type_name="gh_int32" type_code="3">0</item>
+              </items>
+            </chunk>
+          </chunks>
+        </chunk>
+        <chunk name="RcpLayout">
+          <items count="1">
+            <item name="GroupCount" type_name="gh_int32" type_code="3">0</item>
+          </items>
+        </chunk>
+        <chunk name="GHALibraries">
+          <items count="1">
+            <item name="Count" type_name="gh_int32" type_code="3">2</item>
+          </items>
+          <chunks count="2">
+            <chunk name="Library" index="0">
+              <items count="4">
+                <item name="Author" type_name="gh_string" type_code="10">Robert McNeel &amp; Associates</item>
+                <item name="Id" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
+                <item name="Name" type_name="gh_string" type_code="10">Grasshopper</item>
+                <item name="Version" type_name="gh_string" type_code="10">8.35.26251.13001</item>
+              </items>
+            </chunk>
+            <chunk name="Library" index="1">
+              <items count="4">
+                <item name="Author" type_name="gh_string" type_code="10">Robert McNeel &amp; Associates</item>
+                <item name="Id" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
+                <item name="Name" type_name="gh_string" type_code="10">Grasshopper</item>
+                <item name="Version" type_name="gh_string" type_code="10">8.35.26251.13001</item>
+              </items>
+            </chunk>
+          </chunks>
+        </chunk>
+        <chunk name="DefinitionObjects">
+          <items count="1">
+            <item name="ObjectCount" type_name="gh_int32" type_code="3">6</item>
+          </items>
+          <chunks count="6">
+            <chunk name="Object" index="0">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">b6ba1144-02d6-4a2d-b53c-ec62e290eeb7</item>
+                <item name="Name" type_name="gh_string" type_code="10">Einstein Hat Tiling</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="15">
+                    <item name="Description" type_name="gh_string" type_code="10">Einstein hat tiling on a NURBS or trimmed surface. Tiles map through UV and clip to all trim loops. Curved surfaces distort tile lengths.</item>
+                    <item name="GraftStandardOutputLines" type_name="gh_bool" type_code="1">true</item>
+                    <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">3e1b37a4-7a05-4a31-84c0-92bd87f57fc1</item>
+                    <item name="MarshGuids" type_name="gh_bool" type_code="1">false</item>
+                    <item name="MarshInputs" type_name="gh_bool" type_code="1">false</item>
+                    <item name="MarshOutputs" type_name="gh_bool" type_code="1">false</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Einstein Hat Tiling</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">HatTiles</item>
+                    <item name="ScriptComponentVersion" type_name="gh_int32" type_code="3">3</item>
+                    <item name="Tooltip" type_name="gh_string" type_code="10" />
+                    <item name="UsingLibraryInputParam" type_name="gh_bool" type_code="1">false</item>
+                    <item name="UsingScriptInputParam" type_name="gh_bool" type_code="1">false</item>
+                    <item name="UsingScriptOutputParam" type_name="gh_bool" type_code="1">false</item>
+                    <item name="UsingStandardOutputParam" type_name="gh_bool" type_code="1">false</item>
+                  </items>
+                  <chunks count="3">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>233</X>
+                          <Y>12</Y>
+                          <W>166</W>
+                          <H>124</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>315</X>
+                          <Y>74</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="ParameterData">
+                      <items count="12">
+                        <item name="InputCount" type_name="gh_int32" type_code="3">4</item>
+                        <item name="InputId" index="0" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="InputId" index="1" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="InputId" index="2" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="InputId" index="3" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputCount" type_name="gh_int32" type_code="3">6</item>
+                        <item name="OutputId" index="0" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputId" index="1" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputId" index="2" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputId" index="3" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputId" index="4" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                        <item name="OutputId" index="5" type_name="gh_guid" type_code="9">08908df5-fa14-4982-9ab2-1aa0927566aa</item>
+                      </items>
+                      <chunks count="10">
+                        <chunk name="InputParam" index="0">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Converts to collection of Breps (Boundary REPresentations)</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">558cf174-4a4c-4810-b875-7a5f775358b4</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Surface</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Surface</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">436d97e6-4c73-4575-bac4-5e173a3c0546</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">2ceb0405-fdfe-403d-a4d6-8786da45fb9d</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>235</X>
+                                  <Y>14</Y>
+                                  <W>65</W>
+                                  <H>30</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>269</X>
+                                  <Y>29</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">RhinoCommon</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">Rhino.Geometry.Brep</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="1">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Converts to collection of floating point numbers</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">d8173d01-c7fe-48d3-b576-02dce7cca56b</item>
+                            <item name="Name" type_name="gh_string" type_code="10">TileSize</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">TileSize</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">dd1403ae-bd25-4111-87d2-63895e48bbb0</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">19ff81a2-dc4f-4035-8de9-26224c561321</item>
+                          </items>
+                          <chunks count="3">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>235</X>
+                                  <Y>44</Y>
+                                  <W>65</W>
+                                  <H>30</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>269</X>
+                                  <Y>59</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Branch" index="0">
+                                  <items count="2">
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                  </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="2">
+                                        <item name="TypeName" type_name="gh_string" type_code="10">Grasshopper.Kernel.Types.GH_Number</item>
+                                        <item name="number" type_name="gh_double" type_code="6">1</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Double</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="2">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Minimum generation, any nonnegative integer. Slider range 0-20 can be edited or replaced with an integer. Spatial pruning visits only branches intersecting the surface. Time and numerical precision determine practical limits.</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">d356bc1f-636d-44a6-9d43-d750d544f80f</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Generations</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Generations</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">b794bfdd-5e7f-46b0-919e-f27352af53c4</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">48d01794-d3d8-4aef-990e-127168822244</item>
+                          </items>
+                          <chunks count="3">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>235</X>
+                                  <Y>74</Y>
+                                  <W>65</W>
+                                  <H>30</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>269</X>
+                                  <Y>89</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Branch" index="0">
+                                  <items count="2">
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                  </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="2">
+                                        <item name="TypeName" type_name="gh_string" type_code="10">Grasshopper.Kernel.Types.GH_Integer</item>
+                                        <item name="number" type_name="gh_int32" type_code="3">2</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Int32</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="InputParam" index="3">
+                          <items count="13">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Description" type_name="gh_string" type_code="10">Converts to collection of integer numbers</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">50dbfa9f-5deb-4780-b299-6c5400d13c56</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Seed</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Seed</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="Source" index="0" type_name="gh_guid" type_code="9">761db6f5-a83a-4639-933b-c86f7b631e32</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">48d01794-d3d8-4aef-990e-127168822244</item>
+                          </items>
+                          <chunks count="3">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>235</X>
+                                  <Y>104</Y>
+                                  <W>65</W>
+                                  <H>30</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>269</X>
+                                  <Y>119</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="PersistentData">
+                              <items count="1">
+                                <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                              </items>
+                              <chunks count="1">
+                                <chunk name="Branch" index="0">
+                                  <items count="2">
+                                    <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                                    <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                                  </items>
+                                  <chunks count="1">
+                                    <chunk name="Item" index="0">
+                                      <items count="2">
+                                        <item name="TypeName" type_name="gh_string" type_code="10">Grasshopper.Kernel.Types.GH_Integer</item>
+                                        <item name="number" type_name="gh_int32" type_code="3">0</item>
+                                      </items>
+                                    </chunk>
+                                  </chunks>
+                                </chunk>
+                              </chunks>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Int32</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="0">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">d6235cf7-ea77-43ac-8dd5-cbb9c7bed4e1</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Tiles</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Tiles</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>330</X>
+                                  <Y>14</Y>
+                                  <W>67</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>363.5</X>
+                                  <Y>24</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="1">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">9b895edf-732c-490c-88f8-5e53b30ee354</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Preview</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Preview</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>330</X>
+                                  <Y>34</Y>
+                                  <W>67</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>363.5</X>
+                                  <Y>44</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="2">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">dcb4b54b-ce58-4510-9177-a58ad5bee501</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Centers</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Centers</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>330</X>
+                                  <Y>54</Y>
+                                  <W>67</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>363.5</X>
+                                  <Y>64</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="3">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">343ac6a5-e12f-4439-a938-d73a326307cd</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Reflected</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Reflected</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>330</X>
+                                  <Y>74</Y>
+                                  <W>67</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>363.5</X>
+                                  <Y>84</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="4">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">f39068df-e748-48b3-a0c3-1780c72f786b</item>
+                            <item name="Name" type_name="gh_string" type_code="10">Log</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">Log</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>330</X>
+                                  <Y>94</Y>
+                                  <W>67</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>363.5</X>
+                                  <Y>104</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                        <chunk name="OutputParam" index="5">
+                          <items count="12">
+                            <item name="AllowTreeAccess" type_name="gh_bool" type_code="1">false</item>
+                            <item name="Description" type_name="gh_string" type_code="10">No conversion</item>
+                            <item name="InstanceGuid" type_name="gh_guid" type_code="9">4a5a9dc9-ffa2-46bd-8363-71a33fe44c63</item>
+                            <item name="Name" type_name="gh_string" type_code="10">SurfaceTiles</item>
+                            <item name="NickName" type_name="gh_string" type_code="10">SurfaceTiles</item>
+                            <item name="Optional" type_name="gh_bool" type_code="1">true</item>
+                            <item name="ScriptParamAccess" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ScriptParameterVersion" type_name="gh_int32" type_code="3">2</item>
+                            <item name="ShowTypeHints" type_name="gh_bool" type_code="1">true</item>
+                            <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                            <item name="ToolTip" type_name="gh_string" type_code="10" />
+                            <item name="TypeHintID" type_name="gh_guid" type_code="9">6a184b65-baa3-42d1-a548-3915b401de53</item>
+                          </items>
+                          <chunks count="2">
+                            <chunk name="Attributes">
+                              <items count="2">
+                                <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                                  <X>330</X>
+                                  <Y>114</Y>
+                                  <W>67</W>
+                                  <H>20</H>
+                                </item>
+                                <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                                  <X>363.5</X>
+                                  <Y>124</Y>
+                                </item>
+                              </items>
+                            </chunk>
+                            <chunk name="ConverterData">
+                              <items count="2">
+                                <item name="AssemblyName" type_name="gh_string" type_code="10">System.Private.CoreLib</item>
+                                <item name="TypeName" type_name="gh_string" type_code="10">System.Object</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                    <chunk name="Script">
+                      <items count="5">
+                        <item name="MarshGuids" type_name="gh_bool" type_code="1">false</item>
+                        <item name="MarshInputs" type_name="gh_bool" type_code="1">false</item>
+                        <item name="MarshOutputs" type_name="gh_bool" type_code="1">false</item>
+                        <item name="Text" type_name="gh_string" type_code="10">Ly8gR3Jhc3Nob3BwZXIgU2NyaXB0IEluc3RhbmNlDQovLyBIYXQgc3Vic3RpdHV0aW9uIGFkYXB0ZWQgZnJvbSBDcmFpZyBTLiBLYXBsYW4ncyBoYXR2aXouDQovLyBodHRwczovL2dpdGh1Yi5jb20vaXNvaGVkcmFsL2hhdHZpeg0KLy8gTGljZW5zZSBmb2xsb3dzIGF0IHRoZSBlbmQgb2YgdGhpcyBmaWxlLg0KdXNpbmcgU3lzdGVtOw0KdXNpbmcgU3lzdGVtLkxpbnE7DQp1c2luZyBTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYzsNCnVzaW5nIFN5c3RlbS5EaWFnbm9zdGljczsNCnVzaW5nIFJoaW5vLkdlb21ldHJ5Ow0KdXNpbmcgR3Jhc3Nob3BwZXIuS2VybmVsOw0KDQpwdWJsaWMgY2xhc3MgU2NyaXB0X0luc3RhbmNlIDogR0hfU2NyaXB0SW5zdGFuY2UNCnsNCiAgICBwcml2YXRlIGNvbnN0IGRvdWJsZSBIYWxmUm9vdFRocmVlID0gMC44NjYwMjU0MDM3ODQ0Mzg2Ow0KICAgIHByaXZhdGUgc3RhdGljIHJlYWRvbmx5IFBvaW50MmRbXSBIYXQgPSBuZXdbXQ0KICAgIHsNCiAgICAgICAgSGV4KDAsIDApLCBIZXgoLTEsIC0xKSwgSGV4KDAsIC0yKSwgSGV4KDIsIC0yKSwNCiAgICAgICAgSGV4KDIsIC0xKSwgSGV4KDQsIC0yKSwgSGV4KDUsIC0xKSwgSGV4KDQsIDApLA0KICAgICAgICBIZXgoMywgMCksIEhleCgyLCAyKSwgSGV4KDAsIDMpLCBIZXgoMCwgMiksIEhleCgtMSwgMikNCiAgICB9Ow0KICAgIHByaXZhdGUgcmVhZG9ubHkgTGlzdDxOb2RlW10+IGdlbmVyYXRpb25zID0gbmV3IExpc3Q8Tm9kZVtdPigpOw0KDQogICAgcHJpdmF0ZSBCcmVwIGNhY2hlZFRhcmdldDsNCiAgICBwcml2YXRlIGRvdWJsZSBjYWNoZWRTaXplLCBjYWNoZWRUb2xlcmFuY2U7DQogICAgcHJpdmF0ZSBpbnQgY2FjaGVkTGV2ZWwsIGNhY2hlZFNlZWQ7DQogICAgcHJpdmF0ZSBMaXN0PEN1cnZlPiBjYWNoZWRDdXJ2ZXM7DQogICAgcHJpdmF0ZSBMaXN0PEJyZXA+IGNhY2hlZFRpbGVzOw0KICAgIHByaXZhdGUgTGlzdDxQb2ludDNkPiBjYWNoZWRDZW50ZXJzOw0KICAgIHByaXZhdGUgTGlzdDxib29sPiBjYWNoZWRSZWZsZWN0ZWQ7DQogICAgcHJpdmF0ZSBNZXNoIGNhY2hlZFByZXZpZXc7DQogICAgcHJpdmF0ZSBzdHJpbmcgY2FjaGVkUmVwb3J0Ow0KDQogICAgcHJpdmF0ZSB2b2lkIFJ1blNjcmlwdCgNCgkJQnJlcCBTdXJmYWNlLA0KCQlkb3VibGUgVGlsZVNpemUsDQoJCWludCBHZW5lcmF0aW9ucywNCgkJaW50IFNlZWQsDQoJCXJlZiBvYmplY3QgVGlsZXMsDQoJCXJlZiBvYmplY3QgUHJldmlldywNCgkJcmVmIG9iamVjdCBDZW50ZXJzLA0KCQlyZWYgb2JqZWN0IFJlZmxlY3RlZCwNCgkJcmVmIG9iamVjdCBMb2csDQoJCXJlZiBvYmplY3QgU3VyZmFjZVRpbGVzKQ0KICAgIHsNCiAgICAgICAgQ29tcG9uZW50Lk5hbWUgPSAiRWluc3RlaW4gSGF0IFRpbGluZyI7DQogICAgICAgIENvbXBvbmVudC5OaWNrTmFtZSA9ICJIYXRUaWxlcyI7DQogICAgICAgIENvbXBvbmVudC5EZXNjcmlwdGlvbiA9ICJFaW5zdGVpbiBoYXQgdGlsaW5nIG9uIGEgTlVSQlMgb3IgdHJpbW1lZCBzdXJmYWNlLiBUaWxlcyBtYXAgdGhyb3VnaCBVViBhbmQgY2xpcCB0byBhbGwgdHJpbSBsb29wcy4gQ3VydmVkIHN1cmZhY2VzIGRpc3RvcnQgdGlsZSBsZW5ndGhzLiI7DQogICAgICAgIFRpbGVzID0gbnVsbDsgUHJldmlldyA9IG51bGw7IENlbnRlcnMgPSBudWxsOyBSZWZsZWN0ZWQgPSBudWxsOyBMb2cgPSBudWxsOyBTdXJmYWNlVGlsZXMgPSBudWxsOw0KICAgICAgICBpZiAoU3VyZmFjZSA9PSBudWxsIHx8ICFTdXJmYWNlLklzVmFsaWQpDQogICAgICAgIHsgV2FybigiQ29ubmVjdCBhIHZhbGlkIHN1cmZhY2UuIik7IHJldHVybjsgfQ0KICAgICAgICBpZiAoZG91YmxlLklzTmFOKFRpbGVTaXplKSB8fCBkb3VibGUuSXNJbmZpbml0eShUaWxlU2l6ZSkgfHwgVGlsZVNpemUgPD0gMCkNCiAgICAgICAgeyBXYXJuKCJQcm92aWRlIGEgcG9zaXRpdmUgdGlsZSBzaXplLiIpOyByZXR1cm47IH0NCiAgICAgICAgaWYgKEdlbmVyYXRpb25zIDwgMCB8fCBTZWVkIDwgMCB8fCBTZWVkID4gMykNCiAgICAgICAgeyBXYXJuKCJVc2Ugbm9ubmVnYXRpdmUgR2VuZXJhdGlvbnMgYW5kIFNlZWQgMC0zLiIpOyByZXR1cm47IH0NCiAgICAgICAgdmFyIHdhdGNoID0gU3RvcHdhdGNoLlN0YXJ0TmV3KCk7DQogICAgICAgIHRyeQ0KICAgICAgICB7DQogICAgICAgICAgICBkb3VibGUgdG9sZXJhbmNlID0gUmhpbm8uUmhpbm9Eb2MuQWN0aXZlRG9jID09IG51bGwgPyAwLjAwMSA6IFJoaW5vLlJoaW5vRG9jLkFjdGl2ZURvYy5Nb2RlbEFic29sdXRlVG9sZXJhbmNlOw0KICAgICAgICAgICAgaWYgKGNhY2hlZFRhcmdldCAhPSBudWxsICYmIGNhY2hlZFNpemUgPT0gVGlsZVNpemUgJiYgY2FjaGVkTGV2ZWwgPT0gR2VuZXJhdGlvbnMgJiYNCiAgICAgICAgICAgICAgICBjYWNoZWRTZWVkID09IFNlZWQgJiYgY2FjaGVkVG9sZXJhbmNlID09IHRvbGVyYW5jZSAmJiBHZW9tZXRyeUJhc2UuR2VvbWV0cnlFcXVhbHMoU3VyZmFjZSxjYWNoZWRUYXJnZXQpKQ0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgIFRpbGVzID0gY2FjaGVkQ3VydmVzLlNlbGVjdChjdXJ2ZSA9PiBjdXJ2ZS5EdXBsaWNhdGVDdXJ2ZSgpKS5Ub0xpc3QoKTsNCiAgICAgICAgICAgICAgICBQcmV2aWV3ID0gY2FjaGVkUHJldmlldy5EdXBsaWNhdGVNZXNoKCk7DQogICAgICAgICAgICAgICAgQ2VudGVycyA9IG5ldyBMaXN0PFBvaW50M2Q+KGNhY2hlZENlbnRlcnMpOw0KICAgICAgICAgICAgICAgIFJlZmxlY3RlZCA9IG5ldyBMaXN0PGJvb2w+KGNhY2hlZFJlZmxlY3RlZCk7DQogICAgICAgICAgICAgICAgU3VyZmFjZVRpbGVzID0gY2FjaGVkVGlsZXMuU2VsZWN0KHRpbGUgPT4gdGlsZS5EdXBsaWNhdGVCcmVwKCkpLlRvTGlzdCgpOw0KICAgICAgICAgICAgICAgIExvZyA9IGNhY2hlZFJlcG9ydCArICIgQ2FjaGVkIHNvbHZlICIgKyB3YXRjaC5FbGFwc2VkTWlsbGlzZWNvbmRzICsgIiBtcy4iOw0KICAgICAgICAgICAgICAgIHJldHVybjsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChnZW5lcmF0aW9ucy5Db3VudCA9PSAwKSBnZW5lcmF0aW9ucy5BZGQoSW5pdGlhbCgpKTsNCiAgICAgICAgICAgIE1hcFN1cmZhY2UoU3VyZmFjZSwgVGlsZVNpemUsIEdlbmVyYXRpb25zLCBTZWVkLCB3YXRjaCwNCiAgICAgICAgICAgICAgICBvdXQgdmFyIGN1cnZlcywgb3V0IHZhciBtZXNoLCBvdXQgdmFyIGNlbnRlcnMsIG91dCB2YXIgcmVmbGVjdGVkLCBvdXQgdmFyIGZhY2VzLCBvdXQgdmFyIHJlcG9ydCk7DQogICAgICAgICAgICBpZiAoY2FjaGVkVGFyZ2V0ICE9IG51bGwpDQogICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgY2FjaGVkVGFyZ2V0LkRpc3Bvc2UoKTsgY2FjaGVkUHJldmlldy5EaXNwb3NlKCk7DQogICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIGl0ZW0gaW4gY2FjaGVkQ3VydmVzKSBpdGVtLkRpc3Bvc2UoKTsNCiAgICAgICAgICAgICAgICBmb3JlYWNoICh2YXIgaXRlbSBpbiBjYWNoZWRUaWxlcykgaXRlbS5EaXNwb3NlKCk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBjYWNoZWRUYXJnZXQgPSBTdXJmYWNlLkR1cGxpY2F0ZUJyZXAoKTsgY2FjaGVkU2l6ZSA9IFRpbGVTaXplOyBjYWNoZWRMZXZlbCA9IEdlbmVyYXRpb25zOw0KICAgICAgICAgICAgY2FjaGVkU2VlZCA9IFNlZWQ7IGNhY2hlZFRvbGVyYW5jZSA9IHRvbGVyYW5jZTsNCiAgICAgICAgICAgIGNhY2hlZEN1cnZlcyA9IGN1cnZlcy5TZWxlY3QoY3VydmUgPT4gY3VydmUuRHVwbGljYXRlQ3VydmUoKSkuVG9MaXN0KCk7DQogICAgICAgICAgICBjYWNoZWRUaWxlcyA9IGZhY2VzLlNlbGVjdCh0aWxlID0+IHRpbGUuRHVwbGljYXRlQnJlcCgpKS5Ub0xpc3QoKTsNCiAgICAgICAgICAgIGNhY2hlZENlbnRlcnMgPSBuZXcgTGlzdDxQb2ludDNkPihjZW50ZXJzKTsgY2FjaGVkUmVmbGVjdGVkID0gbmV3IExpc3Q8Ym9vbD4ocmVmbGVjdGVkKTsNCiAgICAgICAgICAgIGNhY2hlZFByZXZpZXcgPSBtZXNoLkR1cGxpY2F0ZU1lc2goKTsgY2FjaGVkUmVwb3J0ID0gcmVwb3J0Ow0KICAgICAgICAgICAgVGlsZXMgPSBjdXJ2ZXM7IFByZXZpZXcgPSBtZXNoOyBDZW50ZXJzID0gY2VudGVyczsgUmVmbGVjdGVkID0gcmVmbGVjdGVkOyBTdXJmYWNlVGlsZXMgPSBmYWNlczsgTG9nID0gcmVwb3J0Ow0KICAgICAgICB9DQogICAgICAgIGNhdGNoIChFeGNlcHRpb24gZXhjZXB0aW9uKSB7IExvZyA9IGV4Y2VwdGlvbi5NZXNzYWdlOyBXYXJuKGV4Y2VwdGlvbi5NZXNzYWdlKTsgfQ0KICAgIH0NCiAgICBwcml2YXRlIE5vZGUgR2V0Um9vdChpbnQgbGV2ZWwsIGludCBzZWVkLCBTdG9wd2F0Y2ggd2F0Y2gpDQogICAgew0KICAgICAgICB3aGlsZSAoZ2VuZXJhdGlvbnMuQ291bnQgPD0gbGV2ZWwpDQogICAgICAgIHsNCiAgICAgICAgICAgIENoZWNrVGltZSh3YXRjaCk7DQogICAgICAgICAgICB2YXIgbmV4dCA9IFN1YnN0aXR1dGUoQXNzZW1ibGUoZ2VuZXJhdGlvbnMuTGFzdCgpKSk7DQogICAgICAgICAgICBkb3VibGUgZXh0ZW50ID0gbmV4dFtzZWVkXS5Cb3VuZHMuRGlhZ29uYWwuTGVuZ3RoOw0KICAgICAgICAgICAgaWYgKCFSaGluby5SaGlub01hdGguSXNWYWxpZERvdWJsZShleHRlbnQpIHx8IGV4dGVudCAqIDIuMjJlLTE2ID4gMWUtNSkNCiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSW52YWxpZE9wZXJhdGlvbkV4Y2VwdGlvbigiUmVxdWVzdGVkIGdlbmVyYXRpb24gZXhjZWVkcyByZWxpYWJsZSBkb3VibGUtcHJlY2lzaW9uIHBsYWNlbWVudC4gVXNlIGEgbG93ZXIgZ2VuZXJhdGlvbjsgc3VyZmFjZSBjb3ZlcmFnZSBzdGlsbCBncm93cyBhdXRvbWF0aWNhbGx5LiIpOw0KICAgICAgICAgICAgZ2VuZXJhdGlvbnMuQWRkKG5leHQpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBnZW5lcmF0aW9uc1tsZXZlbF1bc2VlZF07DQogICAgfQ0KICAgIHByaXZhdGUgc3RhdGljIEJvdW5kaW5nQm94IFRyYW5zZm9ybUJvdW5kcyhCb3VuZGluZ0JveCBib3gsIEFmZmluZSB0cmFuc2Zvcm0pDQogICAgew0KICAgICAgICB2YXIgcmVzdWx0ID0gQm91bmRpbmdCb3guRW1wdHk7DQogICAgICAgIGZvcmVhY2ggKHZhciBjb3JuZXIgaW4gYm94LkdldENvcm5lcnMoKSkNCiAgICAgICAgew0KICAgICAgICAgICAgUG9pbnQyZCBwID0gdHJhbnNmb3JtLkFwcGx5KG5ldyBQb2ludDJkKGNvcm5lci5YLGNvcm5lci5ZKSk7DQogICAgICAgICAgICByZXN1bHQuVW5pb24obmV3IFBvaW50M2QocC5YLHAuWSwwKSk7DQogICAgICAgIH0NCiAgICAgICAgcmV0dXJuIHJlc3VsdDsNCiAgICB9DQogICAgcHJpdmF0ZSB2b2lkIENvbGxlY3RWaXNpYmxlKE5vZGUgbm9kZSwgQWZmaW5lIHRyYW5zZm9ybSwgQm91bmRpbmdCb3ggcmVnaW9uLA0KICAgICAgICBMaXN0PFBsYWNlbWVudD4gcGxhY2VtZW50cywgU3RvcHdhdGNoIHdhdGNoKQ0KICAgIHsNCiAgICAgICAgQ2hlY2tUaW1lKHdhdGNoKTsNCiAgICAgICAgaWYgKCFCb3VuZGluZ0JveC5JbnRlcnNlY3Rpb24oVHJhbnNmb3JtQm91bmRzKG5vZGUuQm91bmRzLHRyYW5zZm9ybSkscmVnaW9uKS5Jc1ZhbGlkKSByZXR1cm47DQogICAgICAgIGlmIChub2RlLkxhYmVsICE9IG51bGwpIHsgcGxhY2VtZW50cy5BZGQobmV3IFBsYWNlbWVudCh0cmFuc2Zvcm0sbm9kZS5MYWJlbCkpOyByZXR1cm47IH0NCiAgICAgICAgZm9yZWFjaCAodmFyIGNoaWxkIGluIG5vZGUuQ2hpbGRyZW4pDQogICAgICAgICAgICBDb2xsZWN0VmlzaWJsZShjaGlsZC5Ob2RlLHRyYW5zZm9ybSAqIGNoaWxkLlRyYW5zZm9ybSxyZWdpb24scGxhY2VtZW50cyx3YXRjaCk7DQogICAgfQ0KICAgIHByaXZhdGUgUG9pbnQzZFtdIFRpbGVQb2x5Z29uKFBsYWNlbWVudCBwbGFjZW1lbnQsIFBvaW50M2QgY2VudGVyLCBkb3VibGUgc2l6ZSkNCiAgICB7DQogICAgICAgIHZhciBwb2ludHMgPSBuZXcgUG9pbnQzZFtIYXQuTGVuZ3RoKzFdOw0KICAgICAgICBmb3IgKGludCBpPTA7aTxIYXQuTGVuZ3RoO2krKykNCiAgICAgICAgeyB2YXIgcD1wbGFjZW1lbnQuVHJhbnNmb3JtLkFwcGx5KEhhdFtpXSk7IHBvaW50c1tpXT1uZXcgUG9pbnQzZCgocC5YLWNlbnRlci5YKSpzaXplKjIsKHAuWS1jZW50ZXIuWSkqc2l6ZSoyLDApOyB9DQogICAgICAgIHBvaW50c1tIYXQuTGVuZ3RoXT1wb2ludHNbMF07IHJldHVybiBwb2ludHM7DQogICAgfQ0KICAgIHByaXZhdGUgU3lzdGVtLkRyYXdpbmcuQ29sb3IgVGlsZUNvbG9yKFBsYWNlbWVudCBwbGFjZW1lbnQpDQogICAgew0KICAgICAgICBpZiAocGxhY2VtZW50LlRyYW5zZm9ybS5EZXRlcm1pbmFudDwwKSByZXR1cm4gU3lzdGVtLkRyYXdpbmcuQ29sb3IuRnJvbUFyZ2IoMjcsODcsMTUxKTsNCiAgICAgICAgaWYgKHBsYWNlbWVudC5MYWJlbD09IkgiKSByZXR1cm4gU3lzdGVtLkRyYXdpbmcuQ29sb3IuRnJvbUFyZ2IoMTI4LDE5NSwyMTgpOw0KICAgICAgICBpZiAocGxhY2VtZW50LkxhYmVsPT0iVCIpIHJldHVybiBTeXN0ZW0uRHJhd2luZy5Db2xvci5Gcm9tQXJnYigyNDQsMjAxLDExNik7DQogICAgICAgIGlmIChwbGFjZW1lbnQuTGFiZWw9PSJQIikgcmV0dXJuIFN5c3RlbS5EcmF3aW5nLkNvbG9yLkZyb21BcmdiKDIzMiwyMzMsMjIwKTsNCiAgICAgICAgcmV0dXJuIFN5c3RlbS5EcmF3aW5nLkNvbG9yLkZyb21BcmdiKDE3MywxODksMTgzKTsNCiAgICB9DQogICAgcHJpdmF0ZSB2b2lkIE1hcFN1cmZhY2UoQnJlcCB0YXJnZXQsZG91YmxlIHNpemUsaW50IG1pbmltdW1MZXZlbCxpbnQgc2VlZCxTdG9wd2F0Y2ggd2F0Y2gsDQogICAgICAgIG91dCBMaXN0PEN1cnZlPiBjdXJ2ZXMsb3V0IE1lc2ggcHJldmlldyxvdXQgTGlzdDxQb2ludDNkPiBjZW50ZXJzLG91dCBMaXN0PGJvb2w+IHJlZmxlY3RlZCwNCiAgICAgICAgb3V0IExpc3Q8QnJlcD4gdGlsZXMsb3V0IHN0cmluZyByZXBvcnQpDQogICAgew0KICAgICAgICBjdXJ2ZXM9bmV3IExpc3Q8Q3VydmU+KCk7IHByZXZpZXc9bmV3IE1lc2goKTsgY2VudGVycz1uZXcgTGlzdDxQb2ludDNkPigpOw0KICAgICAgICByZWZsZWN0ZWQ9bmV3IExpc3Q8Ym9vbD4oKTsgdGlsZXM9bmV3IExpc3Q8QnJlcD4oKTsNCiAgICAgICAgZG91YmxlIHRvbGVyYW5jZT1SaGluby5SaGlub0RvYy5BY3RpdmVEb2M9PW51bGw/MC4wMDE6Umhpbm8uUmhpbm9Eb2MuQWN0aXZlRG9jLk1vZGVsQWJzb2x1dGVUb2xlcmFuY2U7DQogICAgICAgIGludCB1c2VkTGV2ZWw9bWluaW11bUxldmVsOw0KICAgICAgICBkb3VibGUgbGlmdGluZ01zID0gMCwgbWVzaGluZ01zID0gMDsNCiAgICAgICAgZm9yZWFjaCAodmFyIGZhY2UgaW4gdGFyZ2V0LkZhY2VzKQ0KICAgICAgICB7DQogICAgICAgICAgICBDaGVja1RpbWUod2F0Y2gpOw0KICAgICAgICAgICAgZG91YmxlIHdpZHRoLGhlaWdodDsNCiAgICAgICAgICAgIGlmICghZmFjZS5HZXRTdXJmYWNlU2l6ZShvdXQgd2lkdGgsb3V0IGhlaWdodCl8fHdpZHRoPD10b2xlcmFuY2V8fGhlaWdodDw9dG9sZXJhbmNlKQ0KICAgICAgICAgICAgICAgIHRocm93IG5ldyBJbnZhbGlkT3BlcmF0aW9uRXhjZXB0aW9uKCJDYW5ub3QgbWVhc3VyZSB0aGUgdGFyZ2V0IHN1cmZhY2UuIik7DQogICAgICAgICAgICBJbnRlcnZhbCB1PWZhY2UuRG9tYWluKDApLHY9ZmFjZS5Eb21haW4oMSk7DQogICAgICAgICAgICB2YXIgbWV0cmljPVRyYW5zZm9ybS5JZGVudGl0eTsNCiAgICAgICAgICAgIG1ldHJpYy5NMDA9d2lkdGgvdS5MZW5ndGg7IG1ldHJpYy5NMTE9aGVpZ2h0L3YuTGVuZ3RoOw0KICAgICAgICAgICAgbWV0cmljLk0wMz0tdS5NaW4qbWV0cmljLk0wMC13aWR0aC8yOyBtZXRyaWMuTTEzPS12Lk1pbiptZXRyaWMuTTExLWhlaWdodC8yOw0KICAgICAgICAgICAgVHJhbnNmb3JtIHRvVXY7IG1ldHJpYy5UcnlHZXRJbnZlcnNlKG91dCB0b1V2KTsNCiAgICAgICAgICAgIHZhciBsb29wcz1uZXcgTGlzdDxDdXJ2ZT4oKTsgQ3VydmUgb3V0ZXI9bnVsbDsNCiAgICAgICAgICAgIGZvcmVhY2ggKHZhciBsb29wIGluIGZhY2UuTG9vcHMpDQogICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgQ3VydmUgY3VydmU9bG9vcC5UbzJkQ3VydmUoKTsgY3VydmUuVHJhbnNmb3JtKG1ldHJpYyk7DQogICAgICAgICAgICAgICAgbG9vcHMuQWRkKGN1cnZlKTsgaWYgKGxvb3AuTG9vcFR5cGU9PUJyZXBMb29wVHlwZS5PdXRlcikgb3V0ZXI9Y3VydmU7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBpZiAob3V0ZXI9PW51bGwpIHRocm93IG5ldyBJbnZhbGlkT3BlcmF0aW9uRXhjZXB0aW9uKCJUYXJnZXQgZmFjZSBoYXMgbm8gb3V0ZXIgdHJpbSBsb29wLiIpOw0KICAgICAgICAgICAgdmFyIHRhcmdldEJveD1vdXRlci5HZXRCb3VuZGluZ0JveCh0cnVlKTsNCiAgICAgICAgICAgIHZhciBjZW50ZXI9dGFyZ2V0Qm94LkNlbnRlcjsNCiAgICAgICAgICAgIGRvdWJsZSByZXF1aXJlZFJhZGl1cz10YXJnZXRCb3guRGlhZ29uYWwuTGVuZ3RoKjAuNStzaXplKjQ7DQogICAgICAgICAgICBpbnQgbGV2ZWw9bWluaW11bUxldmVsOw0KICAgICAgICAgICAgTm9kZSByb290Ow0KICAgICAgICAgICAgQm91bmRpbmdCb3ggcGF0Y2hCb3g7DQogICAgICAgICAgICB3aGlsZSAodHJ1ZSkNCiAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICByb290PUdldFJvb3QobGV2ZWwsc2VlZCx3YXRjaCk7IHBhdGNoQm94PXJvb3QuQm91bmRzOw0KICAgICAgICAgICAgICAgIGRvdWJsZSBjZW50cmFsUmFkaXVzPU1hdGguTWluKHBhdGNoQm94LkRpYWdvbmFsLlgscGF0Y2hCb3guRGlhZ29uYWwuWSkqc2l6ZSowLjMwOw0KICAgICAgICAgICAgICAgIGlmIChjZW50cmFsUmFkaXVzPj1yZXF1aXJlZFJhZGl1cykgYnJlYWs7DQogICAgICAgICAgICAgICAgbGV2ZWwrKzsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHZhciB2aXNpYmxlUmVnaW9uID0gbmV3IEJvdW5kaW5nQm94KA0KICAgICAgICAgICAgICAgIG5ldyBQb2ludDNkKHBhdGNoQm94LkNlbnRlci5YKyh0YXJnZXRCb3guTWluLlgtY2VudGVyLlgpLygyKnNpemUpLHBhdGNoQm94LkNlbnRlci5ZKyh0YXJnZXRCb3guTWluLlktY2VudGVyLlkpLygyKnNpemUpLDApLA0KICAgICAgICAgICAgICAgIG5ldyBQb2ludDNkKHBhdGNoQm94LkNlbnRlci5YKyh0YXJnZXRCb3guTWF4LlgtY2VudGVyLlgpLygyKnNpemUpLHBhdGNoQm94LkNlbnRlci5ZKyh0YXJnZXRCb3guTWF4LlktY2VudGVyLlkpLygyKnNpemUpLDApKTsNCiAgICAgICAgICAgIHZhciBwbGFjZW1lbnRzPW5ldyBMaXN0PFBsYWNlbWVudD4oKTsNCiAgICAgICAgICAgIENvbGxlY3RWaXNpYmxlKHJvb3QsQWZmaW5lLklkZW50aXR5LHZpc2libGVSZWdpb24scGxhY2VtZW50cyx3YXRjaCk7DQogICAgICAgICAgICB2YXIgYm91bmRhcnlCb3hlcyA9IGxvb3BzLlNlbGVjdE1hbnkobG9vcCA9PiBsb29wLkR1cGxpY2F0ZVNlZ21lbnRzKCkgPz8gbmV3W10geyBsb29wIH0pDQogICAgICAgICAgICAgICAgLlNlbGVjdChzZWdtZW50ID0+IHNlZ21lbnQuR2V0Qm91bmRpbmdCb3godHJ1ZSkpLlRvQXJyYXkoKTsNCiAgICAgICAgICAgIHZhciBtZXNoU2V0dGluZ3M9bmV3IE1lc2hpbmdQYXJhbWV0ZXJzKCk7IG1lc2hTZXR0aW5ncy5Ub2xlcmFuY2U9dG9sZXJhbmNlOyBtZXNoU2V0dGluZ3MuTWluaW11bUVkZ2VMZW5ndGg9c2l6ZSowLjAyOw0KICAgICAgICAgICAgdXNlZExldmVsPU1hdGguTWF4KGxldmVsLHVzZWRMZXZlbCk7DQogICAgICAgICAgICBkb3VibGUgY292ZXJlZEFyZWEgPSAwOw0KICAgICAgICAgICAgZG91YmxlIGV4cGVjdGVkQXJlYSA9IEFyZWFNYXNzUHJvcGVydGllcy5Db21wdXRlKG91dGVyKS5BcmVhOw0KICAgICAgICAgICAgZm9yZWFjaCAodmFyIGhvbGUgaW4gbG9vcHMuV2hlcmUobG9vcCA9PiBsb29wICE9IG91dGVyKSkNCiAgICAgICAgICAgICAgICBleHBlY3RlZEFyZWEgLT0gQXJlYU1hc3NQcm9wZXJ0aWVzLkNvbXB1dGUoaG9sZSkuQXJlYTsNCiAgICAgICAgICAgIGZvcmVhY2ggKHZhciBwbGFjZW1lbnQgaW4gcGxhY2VtZW50cykNCiAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICBDaGVja1RpbWUod2F0Y2gpOw0KICAgICAgICAgICAgICAgIFBvaW50M2RbXSBwb2ludHM9VGlsZVBvbHlnb24ocGxhY2VtZW50LHBhdGNoQm94LkNlbnRlcixzaXplKTsNCiAgICAgICAgICAgICAgICBmb3IoaW50IGk9MDtpPHBvaW50cy5MZW5ndGg7aSsrKXBvaW50c1tpXSs9bmV3IFZlY3RvcjNkKGNlbnRlci5YLGNlbnRlci5ZLDApOw0KICAgICAgICAgICAgICAgIHZhciBwb2x5Z29uPW5ldyBQb2x5bGluZUN1cnZlKHBvaW50cyk7DQogICAgICAgICAgICAgICAgaWYoIUJvdW5kaW5nQm94LkludGVyc2VjdGlvbihwb2x5Z29uLkdldEJvdW5kaW5nQm94KHRydWUpLHRhcmdldEJveCkuSXNWYWxpZCljb250aW51ZTsNCiAgICAgICAgICAgICAgICBCb3VuZGluZ0JveCB0aWxlQm94ID0gcG9seWdvbi5HZXRCb3VuZGluZ0JveCh0cnVlKTsNCiAgICAgICAgICAgICAgICBkb3VibGUgY2xpcFRvbGVyYW5jZSA9IE1hdGguTWF4KDFlLTgsdG9sZXJhbmNlKjAuMDEpOw0KICAgICAgICAgICAgICAgIGJvb2wgdG91Y2hlc1RyaW0gPSBib3VuZGFyeUJveGVzLkFueShib3ggPT4gQm91bmRpbmdCb3guSW50ZXJzZWN0aW9uKHRpbGVCb3gsYm94KS5Jc1ZhbGlkKTsNCiAgICAgICAgICAgICAgICBpZiAoIXRvdWNoZXNUcmltICYmIG91dGVyLkNvbnRhaW5zKHBvaW50c1swXSxQbGFuZS5Xb3JsZFhZLGNsaXBUb2xlcmFuY2UpPT1Qb2ludENvbnRhaW5tZW50Lk91dHNpZGUpIGNvbnRpbnVlOw0KICAgICAgICAgICAgICAgIGlmICghdG91Y2hlc1RyaW0gJiYgbG9vcHMuV2hlcmUobG9vcD0+bG9vcCE9b3V0ZXIpLkFueShob2xlPT5ob2xlLkNvbnRhaW5zKHBvaW50c1swXSxQbGFuZS5Xb3JsZFhZLGNsaXBUb2xlcmFuY2UpIT1Qb2ludENvbnRhaW5tZW50Lk91dHNpZGUpKSBjb250aW51ZTsNCiAgICAgICAgICAgICAgICB2YXIgcmVnaW9ucz10b3VjaGVzVHJpbSA/IEN1cnZlLkNyZWF0ZUJvb2xlYW5JbnRlcnNlY3Rpb24ocG9seWdvbixvdXRlcixjbGlwVG9sZXJhbmNlKSA6IG5ldyBDdXJ2ZVtde3BvbHlnb259Ow0KICAgICAgICAgICAgICAgIGlmKHJlZ2lvbnM9PW51bGwpdGhyb3cgbmV3IEludmFsaWRPcGVyYXRpb25FeGNlcHRpb24oIlRpbGUgY2xpcHBpbmcgZmFpbGVkLiIpOw0KICAgICAgICAgICAgICAgIHZhciBib3VuZGFyaWVzPXJlZ2lvbnMuVG9MaXN0KCk7DQogICAgICAgICAgICAgICAgZm9yZWFjaCh2YXIgaG9sZSBpbiBsb29wcy5XaGVyZShsb29wPT5sb29wIT1vdXRlciAmJiB0b3VjaGVzVHJpbSkpDQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICB2YXIgcmVtYWluZGVyPW5ldyBMaXN0PEN1cnZlPigpOw0KICAgICAgICAgICAgICAgICAgICBmb3JlYWNoKHZhciBib3VuZGFyeSBpbiBib3VuZGFyaWVzKQ0KICAgICAgICAgICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgICAgICAgICB2YXIgcGllY2VzPUN1cnZlLkNyZWF0ZUJvb2xlYW5EaWZmZXJlbmNlKGJvdW5kYXJ5LGhvbGUsTWF0aC5NYXgoMWUtOCx0b2xlcmFuY2UqMC4wMSkpOw0KICAgICAgICAgICAgICAgICAgICAgICAgaWYocGllY2VzPT1udWxsKXRocm93IG5ldyBJbnZhbGlkT3BlcmF0aW9uRXhjZXB0aW9uKCJIb2xlIGNsaXBwaW5nIGZhaWxlZC4iKTsNCiAgICAgICAgICAgICAgICAgICAgICAgIHJlbWFpbmRlci5BZGRSYW5nZShwaWVjZXMpOw0KICAgICAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgICAgIGJvdW5kYXJpZXM9cmVtYWluZGVyOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpZihib3VuZGFyaWVzLkNvdW50PT0wKWNvbnRpbnVlOw0KICAgICAgICAgICAgICAgIHZhciBmbGF0PSBCcmVwLkNyZWF0ZVBsYW5hckJyZXBzKGJvdW5kYXJpZXMsTWF0aC5NYXgoMWUtOCx0b2xlcmFuY2UqMC4wMSkpOw0KICAgICAgICAgICAgICAgIGlmKGZsYXQ9PW51bGwpdGhyb3cgbmV3IEludmFsaWRPcGVyYXRpb25FeGNlcHRpb24oIkNvdWxkIG5vdCBjb25zdHJ1Y3QgYSBjbGlwcGVkIHRpbGUgcmVnaW9uLiIpOw0KICAgICAgICAgICAgICAgIGZvcmVhY2godmFyIHJlZ2lvbiBpbiBmbGF0KQ0KICAgICAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICAgICAgdmFyIG1hc3MgPSBBcmVhTWFzc1Byb3BlcnRpZXMuQ29tcHV0ZShyZWdpb24pOw0KICAgICAgICAgICAgICAgICAgICBkb3VibGUgcmVnaW9uQXJlYSA9IG1hc3MuQXJlYTsNCiAgICAgICAgICAgICAgICAgICAgaWYocmVnaW9uQXJlYTxzaXplKnNpemUqMWUtMTApY29udGludWU7DQogICAgICAgICAgICAgICAgICAgIGNvdmVyZWRBcmVhICs9IHJlZ2lvbkFyZWE7DQogICAgICAgICAgICAgICAgICAgIHZhciBwaGFzZSA9IFN0b3B3YXRjaC5TdGFydE5ldygpOw0KICAgICAgICAgICAgICAgICAgICBCcmVwIHRpbGU9TGlmdFJlZ2lvbihyZWdpb24sZmFjZSx0b1V2LHRvbGVyYW5jZSk7DQogICAgICAgICAgICAgICAgICAgIGxpZnRpbmdNcyArPSBwaGFzZS5FbGFwc2VkLlRvdGFsTWlsbGlzZWNvbmRzOw0KICAgICAgICAgICAgICAgICAgICBzdHJpbmcgdGlsZUxvZzsgaWYoIXRpbGUuSXNWYWxpZFdpdGhMb2cob3V0IHRpbGVMb2cpKXRocm93IG5ldyBJbnZhbGlkT3BlcmF0aW9uRXhjZXB0aW9uKCJBIG1hcHBlZCB0aWxlIGZhaWxlZCBCcmVwIHZhbGlkYXRpb24uICIgKyB0aWxlTG9nKTsNCiAgICAgICAgICAgICAgICAgICAgdGlsZXMuQWRkKHRpbGUpOyByZWZsZWN0ZWQuQWRkKHBsYWNlbWVudC5UcmFuc2Zvcm0uRGV0ZXJtaW5hbnQ8MCk7DQogICAgICAgICAgICAgICAgICAgIGZvcmVhY2godmFyIGxvb3AgaW4gdGlsZS5Mb29wcyljdXJ2ZXMuQWRkKGxvb3AuVG8zZEN1cnZlKCkpOw0KDQogICAgICAgICAgICAgICAgICAgIFBvaW50M2QgdXY9bWFzcy5DZW50cm9pZDsgdXYuVHJhbnNmb3JtKHRvVXYpOw0KICAgICAgICAgICAgICAgICAgICBjZW50ZXJzLkFkZChmYWNlLlBvaW50QXQodXYuWCx1di5ZKSk7DQogICAgICAgICAgICAgICAgICAgIHBoYXNlLlJlc3RhcnQoKTsNCiAgICAgICAgICAgICAgICAgICAgdmFyIG1lc2hlcz1NZXNoLkNyZWF0ZUZyb21CcmVwKHRpbGUsbWVzaFNldHRpbmdzKTsNCiAgICAgICAgICAgICAgICAgICAgbWVzaGluZ01zICs9IHBoYXNlLkVsYXBzZWQuVG90YWxNaWxsaXNlY29uZHM7DQogICAgICAgICAgICAgICAgICAgIGlmKG1lc2hlcz09bnVsbCl0aHJvdyBuZXcgSW52YWxpZE9wZXJhdGlvbkV4Y2VwdGlvbigiQ291bGQgbm90IG1lc2ggdGhlIG1hcHBlZCB0aWxlLiIpOw0KICAgICAgICAgICAgICAgICAgICBmb3JlYWNoKHZhciBtZXNoIGluIG1lc2hlcykNCiAgICAgICAgICAgICAgICAgICAge21lc2guVmVydGV4Q29sb3JzLkNyZWF0ZU1vbm90b25lTWVzaChUaWxlQ29sb3IocGxhY2VtZW50KSk7cHJldmlldy5BcHBlbmQobWVzaCk7fQ0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGlmIChNYXRoLkFicyhjb3ZlcmVkQXJlYSAtIGV4cGVjdGVkQXJlYSkgPiBNYXRoLk1heChleHBlY3RlZEFyZWEgKiAxZS02LCBzaXplICogc2l6ZSAqIDFlLTgpKQ0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgIE1hcFN1cmZhY2UodGFyZ2V0LCBzaXplLCBsZXZlbCArIDEsIHNlZWQsIHdhdGNoLA0KICAgICAgICAgICAgICAgICAgICBvdXQgY3VydmVzLCBvdXQgcHJldmlldywgb3V0IGNlbnRlcnMsIG91dCByZWZsZWN0ZWQsIG91dCB0aWxlcywgb3V0IHJlcG9ydCk7DQogICAgICAgICAgICAgICAgcmV0dXJuOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGlmKHRpbGVzLkNvdW50PT0wKXRocm93IG5ldyBJbnZhbGlkT3BlcmF0aW9uRXhjZXB0aW9uKCJObyB0aWxlcyBmYWxsIG9uIHRoZSB0YXJnZXQgc3VyZmFjZS4iKTsNCiAgICAgICAgcHJldmlldy5Ob3JtYWxzLkNvbXB1dGVOb3JtYWxzKCk7DQogICAgICAgIHJlcG9ydD10aWxlcy5Db3VudCsiIGNsaXBwZWQgc3VyZmFjZSB0aWxlczsgIitjdXJ2ZXMuQ291bnQrIiBib3VuZGFyeSBsb29wczsgYXV0b21hdGljIGdlbmVyYXRpb24gIit1c2VkTGV2ZWwrDQogICAgICAgICAgICAiOyAiK3dhdGNoLkVsYXBzZWRNaWxsaXNlY29uZHMrIiBtcyAoc3VyZmFjZSAiICsgbGlmdGluZ01zLlRvU3RyaW5nKCIwIikgKyAiLCBtZXNoICIgKyBtZXNoaW5nTXMuVG9TdHJpbmcoIjAiKSArICIpLiBVViBtYXBwaW5nIGZvbGxvd3MgdGhlIHN1cmZhY2U7IHBoeXNpY2FsIHRpbGUgbGVuZ3RocyB2YXJ5IHdpdGggY3VydmF0dXJlLiBTZXBhcmF0ZSBmYWNlcyB1c2Ugc2VwYXJhdGUgVVYgbGF5b3V0cy4iOw0KICAgIH0NCiAgICBwcml2YXRlIEJyZXAgTGlmdFJlZ2lvbihCcmVwIGZsYXQsQnJlcEZhY2UgZmFjZSxUcmFuc2Zvcm0gdG9Vdixkb3VibGUgdG9sZXJhbmNlKQ0KICAgIHsNCiAgICAgICAgdmFyIHJlc3VsdD1uZXcgQnJlcCgpOyByZXN1bHQuQWRkU3VyZmFjZSgoU3VyZmFjZSlmYWNlLlVuZGVybHlpbmdTdXJmYWNlKCkuRHVwbGljYXRlKCkpOw0KICAgICAgICBmb3JlYWNoKHZhciB2ZXJ0ZXggaW4gZmxhdC5WZXJ0aWNlcykNCiAgICAgICAgew0KICAgICAgICAgICAgUG9pbnQzZCB1dj12ZXJ0ZXguTG9jYXRpb247dXYuVHJhbnNmb3JtKHRvVXYpOw0KICAgICAgICAgICAgcmVzdWx0LlZlcnRpY2VzLkFkZChmYWNlLlBvaW50QXQodXYuWCx1di5ZKSx0b2xlcmFuY2UpOw0KICAgICAgICB9DQogICAgICAgIHZhciBlZGdlVXZzPW5ldyBMaXN0PEN1cnZlPigpOw0KICAgICAgICBmb3JlYWNoKHZhciBlZGdlIGluIGZsYXQuRWRnZXMpDQogICAgICAgIHsNCiAgICAgICAgICAgIEN1cnZlIHV2PWVkZ2UuRHVwbGljYXRlQ3VydmUoKTt1di5UcmFuc2Zvcm0odG9Vdik7ZWRnZVV2cy5BZGQodXYpOw0KICAgICAgICAgICAgQ3VydmUgY3VydmU9ZmFjZS5QdXNodXAodXYsdG9sZXJhbmNlKjAuMSk7DQogICAgICAgICAgICBpZihjdXJ2ZT09bnVsbCl0aHJvdyBuZXcgSW52YWxpZE9wZXJhdGlvbkV4Y2VwdGlvbigiQ291bGQgbm90IG1hcCBhIHRpbGUgZWRnZSB0byB0aGUgTlVSQlMgc3VyZmFjZS4iKTsNCiAgICAgICAgICAgIGludCBpbmRleD1yZXN1bHQuQ3VydmVzM0QuQWRkKGN1cnZlKTsNCiAgICAgICAgICAgIHJlc3VsdC5FZGdlcy5BZGQoZWRnZS5TdGFydFZlcnRleC5WZXJ0ZXhJbmRleCxlZGdlLkVuZFZlcnRleC5WZXJ0ZXhJbmRleCxpbmRleCx0b2xlcmFuY2UpOw0KICAgICAgICB9DQogICAgICAgIHZhciBuZXdGYWNlPXJlc3VsdC5GYWNlcy5BZGQoMCk7bmV3RmFjZS5PcmllbnRhdGlvbklzUmV2ZXJzZWQ9ZmFjZS5PcmllbnRhdGlvbklzUmV2ZXJzZWQ7DQogICAgICAgIGZvcmVhY2godmFyIG9sZExvb3AgaW4gZmxhdC5Mb29wcykNCiAgICAgICAgew0KICAgICAgICAgICAgdmFyIGxvb3A9cmVzdWx0Lkxvb3BzLkFkZChvbGRMb29wLkxvb3BUeXBlLG5ld0ZhY2UpOw0KICAgICAgICAgICAgdmFyIGxvb3BDdXJ2ZT1vbGRMb29wLlRvM2RDdXJ2ZSgpOw0KICAgICAgICAgICAgYm9vbCByZXZlcnNlTG9vcD0obG9vcEN1cnZlLkNsb3NlZEN1cnZlT3JpZW50YXRpb24oKT09Q3VydmVPcmllbnRhdGlvbi5DbG9ja3dpc2UpPT0ob2xkTG9vcC5Mb29wVHlwZT09QnJlcExvb3BUeXBlLk91dGVyKTsNCiAgICAgICAgICAgIHZhciB0cmltcz1vbGRMb29wLlRyaW1zLlRvTGlzdCgpOyBpZihyZXZlcnNlTG9vcCl0cmltcy5SZXZlcnNlKCk7DQogICAgICAgICAgICBmb3JlYWNoKHZhciBvbGRUcmltIGluIHRyaW1zKQ0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgIEN1cnZlIHV2PWVkZ2VVdnNbb2xkVHJpbS5FZGdlLkVkZ2VJbmRleF0uRHVwbGljYXRlQ3VydmUoKTsNCiAgICAgICAgICAgICAgICBib29sIHJldmVyc2VkPW9sZFRyaW0uSXNSZXZlcnNlZCgpIF4gcmV2ZXJzZUxvb3A7DQogICAgICAgICAgICAgICAgaWYocmV2ZXJzZWQpdXYuUmV2ZXJzZSgpOw0KICAgICAgICAgICAgICAgIHV2LkNoYW5nZURpbWVuc2lvbigyKTsNCiAgICAgICAgICAgICAgICBpbnQgY2k9cmVzdWx0LkN1cnZlczJELkFkZCh1dik7DQogICAgICAgICAgICAgICAgdmFyIHRyaW09cmVzdWx0LlRyaW1zLkFkZChyZXN1bHQuRWRnZXNbb2xkVHJpbS5FZGdlLkVkZ2VJbmRleF0scmV2ZXJzZWQsbG9vcCxjaSk7DQogICAgICAgICAgICAgICAgdHJpbS5UcmltVHlwZT1CcmVwVHJpbVR5cGUuQm91bmRhcnk7dHJpbS5Jc29TdGF0dXM9SXNvU3RhdHVzLk5vbmU7dHJpbS5TZXRUb2xlcmFuY2VzKDAsMCk7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgcmVzdWx0LlNldFRvbGVyYW5jZXNCb3hlc0FuZEZsYWdzKHRydWUsdHJ1ZSx0cnVlLHRydWUsdHJ1ZSx0cnVlLGZhbHNlLHRydWUpOw0KICAgICAgICByZXR1cm4gcmVzdWx0Ow0KICAgIH0NCiAgICBwcml2YXRlIHNlYWxlZCBjbGFzcyBOb2RlDQogICAgew0KICAgICAgICBwdWJsaWMgUG9pbnQyZFtdIFNoYXBlOw0KICAgICAgICBwdWJsaWMgc3RyaW5nIExhYmVsOw0KICAgICAgICBwdWJsaWMgTGlzdDxDaGlsZD4gQ2hpbGRyZW4gPSBuZXcgTGlzdDxDaGlsZD4oKTsNCiAgICAgICAgcHJpdmF0ZSBQb2ludDJkW10gaHVsbDsNCiAgICAgICAgcHVibGljIFBvaW50MmRbXSBIdWxsDQogICAgICAgIHsNCiAgICAgICAgICAgIGdldA0KICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgIGlmIChodWxsID09IG51bGwpDQogICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICB2YXIgcG9pbnRzID0gTGFiZWwgIT0gbnVsbCA/IEhhdC5Ub0xpc3QoKSA6DQogICAgICAgICAgICAgICAgICAgICAgICBDaGlsZHJlbi5TZWxlY3RNYW55KGNoaWxkID0+IGNoaWxkLk5vZGUuSHVsbC5TZWxlY3QocG9pbnQgPT4gY2hpbGQuVHJhbnNmb3JtLkFwcGx5KHBvaW50KSkpLlRvTGlzdCgpOw0KICAgICAgICAgICAgICAgICAgICBwb2ludHMuU29ydCgoYSxiKSA9PiBhLlggIT0gYi5YID8gYS5YLkNvbXBhcmVUbyhiLlgpIDogYS5ZLkNvbXBhcmVUbyhiLlkpKTsNCiAgICAgICAgICAgICAgICAgICAgdmFyIGxvd2VyID0gbmV3IExpc3Q8UG9pbnQyZD4oKTsNCiAgICAgICAgICAgICAgICAgICAgdmFyIHVwcGVyID0gbmV3IExpc3Q8UG9pbnQyZD4oKTsNCiAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIHBvaW50IGluIHBvaW50cykNCiAgICAgICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAgICAgd2hpbGUgKGxvd2VyLkNvdW50ID49IDIgJiYgQ3Jvc3MobG93ZXJbbG93ZXIuQ291bnQtMl0sbG93ZXIuTGFzdCgpLHBvaW50KSA8PSAxZS0xMCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb3dlci5SZW1vdmVBdChsb3dlci5Db3VudC0xKTsNCiAgICAgICAgICAgICAgICAgICAgICAgIGxvd2VyLkFkZChwb2ludCk7DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgcG9pbnRzLlJldmVyc2UoKTsNCiAgICAgICAgICAgICAgICAgICAgZm9yZWFjaCAodmFyIHBvaW50IGluIHBvaW50cykNCiAgICAgICAgICAgICAgICAgICAgew0KICAgICAgICAgICAgICAgICAgICAgICAgd2hpbGUgKHVwcGVyLkNvdW50ID49IDIgJiYgQ3Jvc3ModXBwZXJbdXBwZXIuQ291bnQtMl0sdXBwZXIuTGFzdCgpLHBvaW50KSA8PSAxZS0xMCkNCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cHBlci5SZW1vdmVBdCh1cHBlci5Db3VudC0xKTsNCiAgICAgICAgICAgICAgICAgICAgICAgIHVwcGVyLkFkZChwb2ludCk7DQogICAgICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICAgICAgbG93ZXIuUmVtb3ZlQXQobG93ZXIuQ291bnQtMSk7IHVwcGVyLlJlbW92ZUF0KHVwcGVyLkNvdW50LTEpOw0KICAgICAgICAgICAgICAgICAgICBodWxsID0gbG93ZXIuQ29uY2F0KHVwcGVyKS5Ub0FycmF5KCk7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgICAgIHJldHVybiBodWxsOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIHB1YmxpYyBCb3VuZGluZ0JveCBCb3VuZHMNCiAgICAgICAgew0KICAgICAgICAgICAgZ2V0IHsgcmV0dXJuIG5ldyBCb3VuZGluZ0JveChIdWxsLlNlbGVjdChwb2ludCA9PiBuZXcgUG9pbnQzZChwb2ludC5YLHBvaW50LlksMCkpKTsgfQ0KICAgICAgICB9DQogICAgICAgIHB1YmxpYyBOb2RlKFBvaW50MmRbXSBzaGFwZSkgeyBTaGFwZSA9IHNoYXBlOyB9DQogICAgICAgIHB1YmxpYyBOb2RlKHN0cmluZyBsYWJlbCkgeyBMYWJlbCA9IGxhYmVsOyB9DQogICAgICAgIHB1YmxpYyB2b2lkIEFkZChBZmZpbmUgdHJhbnNmb3JtLCBOb2RlIG5vZGUpIHsgQ2hpbGRyZW4uQWRkKG5ldyBDaGlsZCh0cmFuc2Zvcm0sIG5vZGUpKTsgfQ0KICAgICAgICBwdWJsaWMgUG9pbnQyZCBWZXJ0ZXgoaW50IGNoaWxkLCBpbnQgdmVydGV4KQ0KICAgICAgICB7DQogICAgICAgICAgICByZXR1cm4gQ2hpbGRyZW5bY2hpbGRdLlRyYW5zZm9ybS5BcHBseShDaGlsZHJlbltjaGlsZF0uTm9kZS5TaGFwZVt2ZXJ0ZXhdKTsNCiAgICAgICAgfQ0KICAgICAgICBwdWJsaWMgdm9pZCBDZW50ZXIoKQ0KICAgICAgICB7DQogICAgICAgICAgICBkb3VibGUgeCA9IFNoYXBlLkF2ZXJhZ2UocCA9PiBwLlgpOw0KICAgICAgICAgICAgZG91YmxlIHkgPSBTaGFwZS5BdmVyYWdlKHAgPT4gcC5ZKTsNCiAgICAgICAgICAgIEFmZmluZSBzaGlmdCA9IEFmZmluZS5UcmFuc2xhdGlvbigteCwgLXkpOw0KICAgICAgICAgICAgU2hhcGUgPSBTaGFwZS5TZWxlY3QocCA9PiBzaGlmdC5BcHBseShwKSkuVG9BcnJheSgpOw0KICAgICAgICAgICAgZm9yZWFjaCAoQ2hpbGQgY2hpbGQgaW4gQ2hpbGRyZW4pIGNoaWxkLlRyYW5zZm9ybSA9IHNoaWZ0ICogY2hpbGQuVHJhbnNmb3JtOw0KICAgICAgICAgICAgaHVsbD1udWxsOw0KICAgICAgICB9DQogICAgfQ0KICAgIHByaXZhdGUgc2VhbGVkIGNsYXNzIENoaWxkDQogICAgew0KICAgICAgICBwdWJsaWMgQWZmaW5lIFRyYW5zZm9ybTsNCiAgICAgICAgcHVibGljIE5vZGUgTm9kZTsNCiAgICAgICAgcHVibGljIENoaWxkKEFmZmluZSB0cmFuc2Zvcm0sIE5vZGUgbm9kZSkgeyBUcmFuc2Zvcm0gPSB0cmFuc2Zvcm07IE5vZGUgPSBub2RlOyB9DQogICAgfQ0KICAgIHByaXZhdGUgc2VhbGVkIGNsYXNzIFBsYWNlbWVudA0KICAgIHsNCiAgICAgICAgcHVibGljIEFmZmluZSBUcmFuc2Zvcm07DQogICAgICAgIHB1YmxpYyBzdHJpbmcgTGFiZWw7DQogICAgICAgIHB1YmxpYyBQbGFjZW1lbnQoQWZmaW5lIHRyYW5zZm9ybSwgc3RyaW5nIGxhYmVsKSB7IFRyYW5zZm9ybSA9IHRyYW5zZm9ybTsgTGFiZWwgPSBsYWJlbDsgfQ0KICAgIH0NCiAgICBwcml2YXRlIHN0cnVjdCBBZmZpbmUNCiAgICB7DQogICAgICAgIHB1YmxpYyBkb3VibGUgQSwgQiwgQywgRCwgRSwgRjsNCiAgICAgICAgcHVibGljIEFmZmluZShkb3VibGUgYSwgZG91YmxlIGIsIGRvdWJsZSBjLCBkb3VibGUgZCwgZG91YmxlIGUsIGRvdWJsZSBmKQ0KICAgICAgICB7IEEgPSBhOyBCID0gYjsgQyA9IGM7IEQgPSBkOyBFID0gZTsgRiA9IGY7IH0NCiAgICAgICAgcHVibGljIHN0YXRpYyBBZmZpbmUgSWRlbnRpdHkgeyBnZXQgeyByZXR1cm4gbmV3IEFmZmluZSgxLCAwLCAwLCAwLCAxLCAwKTsgfSB9DQogICAgICAgIHB1YmxpYyBkb3VibGUgRGV0ZXJtaW5hbnQgeyBnZXQgeyByZXR1cm4gQSAqIEUgLSBCICogRDsgfSB9DQogICAgICAgIHB1YmxpYyBQb2ludDJkIEFwcGx5KFBvaW50MmQgcCkgeyByZXR1cm4gbmV3IFBvaW50MmQoQSAqIHAuWCArIEIgKiBwLlkgKyBDLCBEICogcC5YICsgRSAqIHAuWSArIEYpOyB9DQogICAgICAgIHB1YmxpYyBBZmZpbmUgSW52ZXJzZSgpDQogICAgICAgIHsNCiAgICAgICAgICAgIGRvdWJsZSBkZXQgPSBEZXRlcm1pbmFudDsNCiAgICAgICAgICAgIHJldHVybiBuZXcgQWZmaW5lKEUgLyBkZXQsIC1CIC8gZGV0LCAoQiAqIEYgLSBDICogRSkgLyBkZXQsDQogICAgICAgICAgICAgICAgLUQgLyBkZXQsIEEgLyBkZXQsIChDICogRCAtIEEgKiBGKSAvIGRldCk7DQogICAgICAgIH0NCiAgICAgICAgcHVibGljIHN0YXRpYyBBZmZpbmUgb3BlcmF0b3IgKihBZmZpbmUgYSwgQWZmaW5lIGIpDQogICAgICAgIHsNCiAgICAgICAgICAgIHJldHVybiBuZXcgQWZmaW5lKGEuQSAqIGIuQSArIGEuQiAqIGIuRCwgYS5BICogYi5CICsgYS5CICogYi5FLCBhLkEgKiBiLkMgKyBhLkIgKiBiLkYgKyBhLkMsDQogICAgICAgICAgICAgICAgYS5EICogYi5BICsgYS5FICogYi5ELCBhLkQgKiBiLkIgKyBhLkUgKiBiLkUsIGEuRCAqIGIuQyArIGEuRSAqIGIuRiArIGEuRik7DQogICAgICAgIH0NCiAgICAgICAgcHVibGljIHN0YXRpYyBBZmZpbmUgVHJhbnNsYXRpb24oZG91YmxlIHgsIGRvdWJsZSB5KSB7IHJldHVybiBuZXcgQWZmaW5lKDEsIDAsIHgsIDAsIDEsIHkpOyB9DQogICAgICAgIHB1YmxpYyBzdGF0aWMgQWZmaW5lIFJvdGF0aW9uKGRvdWJsZSBhbmdsZSkNCiAgICAgICAgew0KICAgICAgICAgICAgZG91YmxlIGNvc2luZSA9IE1hdGguQ29zKGFuZ2xlKSwgc2luZSA9IE1hdGguU2luKGFuZ2xlKTsNCiAgICAgICAgICAgIHJldHVybiBuZXcgQWZmaW5lKGNvc2luZSwgLXNpbmUsIDAsIHNpbmUsIGNvc2luZSwgMCk7DQogICAgICAgIH0NCiAgICAgICAgcHVibGljIHN0YXRpYyBBZmZpbmUgQXJvdW5kKFBvaW50MmQgY2VudGVyLCBkb3VibGUgYW5nbGUpDQogICAgICAgIHsNCiAgICAgICAgICAgIHJldHVybiBUcmFuc2xhdGlvbihjZW50ZXIuWCwgY2VudGVyLlkpICogUm90YXRpb24oYW5nbGUpICogVHJhbnNsYXRpb24oLWNlbnRlci5YLCAtY2VudGVyLlkpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgcHJpdmF0ZSBzdGF0aWMgUG9pbnQyZCBIZXgoZG91YmxlIHgsIGRvdWJsZSB5KSB7IHJldHVybiBuZXcgUG9pbnQyZCh4ICsgeSAqIDAuNSwgSGFsZlJvb3RUaHJlZSAqIHkpOyB9DQogICAgcHJpdmF0ZSBzdGF0aWMgUG9pbnQyZCBBZGQoUG9pbnQyZCBhLCBQb2ludDJkIGIpIHsgcmV0dXJuIG5ldyBQb2ludDJkKGEuWCArIGIuWCwgYS5ZICsgYi5ZKTsgfQ0KICAgIHByaXZhdGUgc3RhdGljIFBvaW50MmQgU3VidHJhY3QoUG9pbnQyZCBhLCBQb2ludDJkIGIpIHsgcmV0dXJuIG5ldyBQb2ludDJkKGEuWCAtIGIuWCwgYS5ZIC0gYi5ZKTsgfQ0KICAgIHByaXZhdGUgc3RhdGljIEFmZmluZSBTZWdtZW50KFBvaW50MmQgcCwgUG9pbnQyZCBxKQ0KICAgIHsNCiAgICAgICAgcmV0dXJuIG5ldyBBZmZpbmUocS5YIC0gcC5YLCBwLlkgLSBxLlksIHAuWCwgcS5ZIC0gcC5ZLCBxLlggLSBwLlgsIHAuWSk7DQogICAgfQ0KICAgIHByaXZhdGUgc3RhdGljIEFmZmluZSBNYXRjaChQb2ludDJkIHAsIFBvaW50MmQgcSwgUG9pbnQyZCBhLCBQb2ludDJkIGIpDQogICAgew0KICAgICAgICByZXR1cm4gU2VnbWVudChhLCBiKSAqIFNlZ21lbnQocCwgcSkuSW52ZXJzZSgpOw0KICAgIH0NCiAgICBwcml2YXRlIHN0YXRpYyBQb2ludDJkIEludGVyc2VjdChQb2ludDJkIHAsIFBvaW50MmQgcSwgUG9pbnQyZCBhLCBQb2ludDJkIGIpDQogICAgew0KICAgICAgICBkb3VibGUgZGVub21pbmF0b3IgPSAoYi5ZIC0gYS5ZKSAqIChxLlggLSBwLlgpIC0gKGIuWCAtIGEuWCkgKiAocS5ZIC0gcC5ZKTsNCiAgICAgICAgZG91YmxlIHUgPSAoKGIuWCAtIGEuWCkgKiAocC5ZIC0gYS5ZKSAtIChiLlkgLSBhLlkpICogKHAuWCAtIGEuWCkpIC8gZGVub21pbmF0b3I7DQogICAgICAgIHJldHVybiBuZXcgUG9pbnQyZChwLlggKyB1ICogKHEuWCAtIHAuWCksIHAuWSArIHUgKiAocS5ZIC0gcC5ZKSk7DQogICAgfQ0KICAgIHByaXZhdGUgTm9kZVtdIEluaXRpYWwoKQ0KICAgIHsNCiAgICAgICAgdmFyIGggPSBuZXcgTm9kZShuZXdbXSB7IG5ldyBQb2ludDJkKDAsIDApLCBuZXcgUG9pbnQyZCg0LCAwKSwgbmV3IFBvaW50MmQoNC41LCBIYWxmUm9vdFRocmVlKSwNCiAgICAgICAgICAgIG5ldyBQb2ludDJkKDIuNSwgNSAqIEhhbGZSb290VGhyZWUpLCBuZXcgUG9pbnQyZCgxLjUsIDUgKiBIYWxmUm9vdFRocmVlKSwgbmV3IFBvaW50MmQoLTAuNSwgSGFsZlJvb3RUaHJlZSkgfSk7DQogICAgICAgIHZhciBoSGF0ID0gbmV3IE5vZGUoIkgiKTsNCiAgICAgICAgaC5BZGQoTWF0Y2goSGF0WzVdLCBIYXRbN10sIGguU2hhcGVbNV0sIGguU2hhcGVbMF0pLCBoSGF0KTsNCiAgICAgICAgaC5BZGQoTWF0Y2goSGF0WzldLCBIYXRbMTFdLCBoLlNoYXBlWzFdLCBoLlNoYXBlWzJdKSwgaEhhdCk7DQogICAgICAgIGguQWRkKE1hdGNoKEhhdFs1XSwgSGF0WzddLCBoLlNoYXBlWzNdLCBoLlNoYXBlWzRdKSwgaEhhdCk7DQogICAgICAgIGguQWRkKEFmZmluZS5UcmFuc2xhdGlvbigyLjUsIEhhbGZSb290VGhyZWUpICogbmV3IEFmZmluZSgtMC41LCAtSGFsZlJvb3RUaHJlZSwgMCwgSGFsZlJvb3RUaHJlZSwgLTAuNSwgMCkNCiAgICAgICAgICAgICogbmV3IEFmZmluZSgwLjUsIDAsIDAsIDAsIC0wLjUsIDApLCBuZXcgTm9kZSgiSDEiKSk7DQogICAgICAgIHZhciB0ID0gbmV3IE5vZGUobmV3W10geyBuZXcgUG9pbnQyZCgwLCAwKSwgbmV3IFBvaW50MmQoMywgMCksIG5ldyBQb2ludDJkKDEuNSwgMyAqIEhhbGZSb290VGhyZWUpIH0pOw0KICAgICAgICB0LkFkZChuZXcgQWZmaW5lKDAuNSwgMCwgMC41LCAwLCAwLjUsIEhhbGZSb290VGhyZWUpLCBuZXcgTm9kZSgiVCIpKTsNCiAgICAgICAgdmFyIHAgPSBuZXcgTm9kZShuZXdbXSB7IG5ldyBQb2ludDJkKDAsIDApLCBuZXcgUG9pbnQyZCg0LCAwKSwgbmV3IFBvaW50MmQoMywgMiAqIEhhbGZSb290VGhyZWUpLCBuZXcgUG9pbnQyZCgtMSwgMiAqIEhhbGZSb290VGhyZWUpIH0pOw0KICAgICAgICB2YXIgZiA9IG5ldyBOb2RlKG5ld1tdIHsgbmV3IFBvaW50MmQoMCwgMCksIG5ldyBQb2ludDJkKDMsIDApLCBuZXcgUG9pbnQyZCgzLjUsIEhhbGZSb290VGhyZWUpLA0KICAgICAgICAgICAgbmV3IFBvaW50MmQoMywgMiAqIEhhbGZSb290VGhyZWUpLCBuZXcgUG9pbnQyZCgtMSwgMiAqIEhhbGZSb290VGhyZWUpIH0pOw0KICAgICAgICBmb3JlYWNoIChOb2RlIG5vZGUgaW4gbmV3W10geyBwLCBmIH0pDQogICAgICAgIHsNCiAgICAgICAgICAgIHN0cmluZyBsYWJlbCA9IG5vZGUgPT0gcCA/ICJQIiA6ICJGIjsNCiAgICAgICAgICAgIG5vZGUuQWRkKG5ldyBBZmZpbmUoMC41LCAwLCAxLjUsIDAsIDAuNSwgSGFsZlJvb3RUaHJlZSksIG5ldyBOb2RlKGxhYmVsKSk7DQogICAgICAgICAgICBub2RlLkFkZChBZmZpbmUuVHJhbnNsYXRpb24oMCwgMiAqIEhhbGZSb290VGhyZWUpICogbmV3IEFmZmluZSgwLjUsIEhhbGZSb290VGhyZWUsIDAsIC1IYWxmUm9vdFRocmVlLCAwLjUsIDApDQogICAgICAgICAgICAgICAgKiBuZXcgQWZmaW5lKDAuNSwgMCwgMCwgMCwgMC41LCAwKSwgbmV3IE5vZGUobGFiZWwpKTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gbmV3W10geyBoLCB0LCBwLCBmIH07DQogICAgfQ0KDQogICAgcHJpdmF0ZSBOb2RlIEFzc2VtYmxlKE5vZGVbXSBzaGFwZXMpDQogICAgew0KICAgICAgICAvLyBFYWNoIHJvdyBhdHRhY2hlcyBhIG1ldGF0aWxlIGFsb25nIGFuIGV4aXN0aW5nIGVkZ2UsIG9yIHR3byBleGlzdGluZyB2ZXJ0aWNlcy4NCiAgICAgICAgLy8gTWV0YXRpbGUgaW5kaWNlcyBhcmUgSD0wLCBUPTEsIFA9MiwgRj0zLg0KICAgICAgICBpbnRbXVtdIHJ1bGVzID0gew0KICAgICAgICAgICAgbmV3W117MH0sIG5ld1tdezAsMCwyLDJ9LCBuZXdbXXsxLDAsMCwyfSwgbmV3W117MiwwLDIsMn0sIG5ld1tdezMsMCwwLDJ9LA0KICAgICAgICAgICAgbmV3W117NCw0LDIsMn0sIG5ld1tdezAsNCwzLDN9LCBuZXdbXXsyLDQsMywzfSwgbmV3W117NCwxLDMsMiwzLDB9LA0KICAgICAgICAgICAgbmV3W117OCwzLDAsMH0sIG5ld1tdezksMiwyLDB9LCBuZXdbXXsxMCwyLDAsMH0sIG5ld1tdezExLDQsMiwyfSwNCiAgICAgICAgICAgIG5ld1tdezEyLDAsMCwyfSwgbmV3W117MTMsMCwzLDN9LCBuZXdbXXsxNCwyLDMsMX0sIG5ld1tdezE1LDMsMCw0fSwNCiAgICAgICAgICAgIG5ld1tdezgsMiwzLDF9LCBuZXdbXXsxNywzLDAsMH0sIG5ld1tdezE4LDIsMiwwfSwgbmV3W117MTksMiwwLDJ9LA0KICAgICAgICAgICAgbmV3W117MjAsNCwzLDN9LCBuZXdbXXsyMCwwLDIsMn0sIG5ld1tdezIyLDAsMCwyfSwgbmV3W117MjMsNCwzLDN9LA0KICAgICAgICAgICAgbmV3W117MjMsMCwzLDN9LCBuZXdbXXsxNiwwLDIsMn0sIG5ld1tdezksNCwwLDIsMSwyfSwgbmV3W117NCwwLDMsM30NCiAgICAgICAgfTsNCiAgICAgICAgdmFyIHBhdGNoID0gbmV3IE5vZGUobmV3IFBvaW50MmRbMF0pOw0KICAgICAgICBmb3JlYWNoIChpbnRbXSBydWxlIGluIHJ1bGVzKQ0KICAgICAgICB7DQogICAgICAgICAgICBpZiAocnVsZS5MZW5ndGggPT0gMSkgeyBwYXRjaC5BZGQoQWZmaW5lLklkZW50aXR5LCBzaGFwZXNbcnVsZVswXV0pOyBjb250aW51ZTsgfQ0KICAgICAgICAgICAgUG9pbnQyZCBhLCBiOw0KICAgICAgICAgICAgaW50IHR5cGUsIGVkZ2U7DQogICAgICAgICAgICBpZiAocnVsZS5MZW5ndGggPT0gNCkNCiAgICAgICAgICAgIHsNCiAgICAgICAgICAgICAgICBDaGlsZCBjaGlsZCA9IHBhdGNoLkNoaWxkcmVuW3J1bGVbMF1dOw0KICAgICAgICAgICAgICAgIFBvaW50MmRbXSBwb2x5Z29uID0gY2hpbGQuTm9kZS5TaGFwZTsNCiAgICAgICAgICAgICAgICBhID0gY2hpbGQuVHJhbnNmb3JtLkFwcGx5KHBvbHlnb25bKHJ1bGVbMV0gKyAxKSAlIHBvbHlnb24uTGVuZ3RoXSk7DQogICAgICAgICAgICAgICAgYiA9IGNoaWxkLlRyYW5zZm9ybS5BcHBseShwb2x5Z29uW3J1bGVbMV1dKTsNCiAgICAgICAgICAgICAgICB0eXBlID0gcnVsZVsyXTsgZWRnZSA9IHJ1bGVbM107DQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbHNlDQogICAgICAgICAgICB7DQogICAgICAgICAgICAgICAgYSA9IHBhdGNoLlZlcnRleChydWxlWzJdLCBydWxlWzNdKTsNCiAgICAgICAgICAgICAgICBiID0gcGF0Y2guVmVydGV4KHJ1bGVbMF0sIHJ1bGVbMV0pOw0KICAgICAgICAgICAgICAgIHR5cGUgPSBydWxlWzRdOyBlZGdlID0gcnVsZVs1XTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIE5vZGUgc2hhcGUgPSBzaGFwZXNbdHlwZV07DQogICAgICAgICAgICBwYXRjaC5BZGQoTWF0Y2goc2hhcGUuU2hhcGVbZWRnZV0sIHNoYXBlLlNoYXBlWyhlZGdlICsgMSkgJSBzaGFwZS5TaGFwZS5MZW5ndGhdLCBhLCBiKSwgc2hhcGUpOw0KICAgICAgICB9DQogICAgICAgIHJldHVybiBwYXRjaDsNCiAgICB9DQoNCiAgICBwcml2YXRlIE5vZGVbXSBTdWJzdGl0dXRlKE5vZGUgcGF0Y2gpDQogICAgew0KICAgICAgICBQb2ludDJkIGJwczEgPSBwYXRjaC5WZXJ0ZXgoOCwgMiksIGJwczIgPSBwYXRjaC5WZXJ0ZXgoMjEsIDIpOw0KICAgICAgICBQb2ludDJkIHJvdGF0ZWQgPSBBZmZpbmUuQXJvdW5kKGJwczEsIC0yICogTWF0aC5QSSAvIDMpLkFwcGx5KGJwczIpOw0KICAgICAgICBQb2ludDJkIHA3MiA9IHBhdGNoLlZlcnRleCg3LCAyKSwgcDI1MiA9IHBhdGNoLlZlcnRleCgyNSwgMik7DQogICAgICAgIFBvaW50MmQgbG93ZXIgPSBJbnRlcnNlY3QoYnBzMSwgcm90YXRlZCwgcGF0Y2guVmVydGV4KDYsIDIpLCBwNzIpOw0KICAgICAgICBQb2ludDJkIHZlY3RvciA9IFN1YnRyYWN0KHBhdGNoLlZlcnRleCg2LCAyKSwgbG93ZXIpOw0KICAgICAgICB2ZWN0b3IgPSBBZmZpbmUuUm90YXRpb24oLU1hdGguUEkgLyAzKS5BcHBseSh2ZWN0b3IpOw0KICAgICAgICBQb2ludDJkIGgyID0gQWRkKGJwczEsIHZlY3RvciksIGgzID0gcGF0Y2guVmVydGV4KDE0LCAyKTsNCiAgICAgICAgdmVjdG9yID0gQWZmaW5lLlJvdGF0aW9uKC1NYXRoLlBJIC8gMykuQXBwbHkodmVjdG9yKTsNCiAgICAgICAgdmFyIGggPSBuZXcgTm9kZShuZXdbXSB7IGxvd2VyLCBicHMxLCBoMiwgaDMsIFN1YnRyYWN0KGgzLCB2ZWN0b3IpLCBwYXRjaC5WZXJ0ZXgoNiwgMikgfSk7DQogICAgICAgIENvcHlDaGlsZHJlbihoLCBwYXRjaCwgbmV3W10geyAwLCA5LCAxNiwgMjcsIDI2LCA2LCAxLCA4LCAxMCwgMTUgfSk7DQogICAgICAgIHZhciBwID0gbmV3IE5vZGUobmV3W10geyBwNzIsIEFkZChwNzIsIFN1YnRyYWN0KGJwczEsIGxvd2VyKSksIGJwczEsIGxvd2VyIH0pOw0KICAgICAgICBDb3B5Q2hpbGRyZW4ocCwgcGF0Y2gsIG5ld1tdIHsgNywgMiwgMywgNCwgMjggfSk7DQogICAgICAgIHZhciBmID0gbmV3IE5vZGUobmV3W10geyBicHMyLCBwYXRjaC5WZXJ0ZXgoMjQsIDIpLCBwYXRjaC5WZXJ0ZXgoMjUsIDApLCBwMjUyLCBBZGQocDI1MiwgU3VidHJhY3QobG93ZXIsIGJwczEpKSB9KTsNCiAgICAgICAgQ29weUNoaWxkcmVuKGYsIHBhdGNoLCBuZXdbXSB7IDIxLCAyMCwgMjIsIDIzLCAyNCwgMjUgfSk7DQogICAgICAgIFBvaW50MmQgYSA9IGguU2hhcGVbMl0sIGIgPSBBZGQoaC5TaGFwZVsxXSwgU3VidHJhY3QoaC5TaGFwZVs0XSwgaC5TaGFwZVs1XSkpOw0KICAgICAgICBQb2ludDJkIGMgPSBBZmZpbmUuQXJvdW5kKGIsIC1NYXRoLlBJIC8gMykuQXBwbHkoYSk7DQogICAgICAgIHZhciB0ID0gbmV3IE5vZGUobmV3W10geyBiLCBjLCBhIH0pOw0KICAgICAgICBDb3B5Q2hpbGRyZW4odCwgcGF0Y2gsIG5ld1tdIHsgMTEgfSk7DQogICAgICAgIGZvcmVhY2ggKE5vZGUgbm9kZSBpbiBuZXdbXSB7IGgsIHQsIHAsIGYgfSkgbm9kZS5DZW50ZXIoKTsNCiAgICAgICAgcmV0dXJuIG5ld1tdIHsgaCwgdCwgcCwgZiB9Ow0KICAgIH0NCiAgICBwcml2YXRlIHZvaWQgQ29weUNoaWxkcmVuKE5vZGUgdGFyZ2V0LCBOb2RlIHNvdXJjZSwgaW50W10gaW5kaWNlcykNCiAgICB7DQogICAgICAgIGZvcmVhY2ggKGludCBpbmRleCBpbiBpbmRpY2VzKQ0KICAgICAgICB7DQogICAgICAgICAgICBDaGlsZCBjaGlsZCA9IHNvdXJjZS5DaGlsZHJlbltpbmRleF07DQogICAgICAgICAgICB0YXJnZXQuQWRkKGNoaWxkLlRyYW5zZm9ybSwgY2hpbGQuTm9kZSk7DQogICAgICAgIH0NCiAgICB9DQogICAgcHJpdmF0ZSBzdGF0aWMgZG91YmxlIENyb3NzKFBvaW50MmQgYSwgUG9pbnQyZCBiLCBQb2ludDJkIGMpDQogICAgew0KICAgICAgICByZXR1cm4gKGIuWCAtIGEuWCkgKiAoYy5ZIC0gYS5ZKSAtIChiLlkgLSBhLlkpICogKGMuWCAtIGEuWCk7DQogICAgfQ0KICAgIHByaXZhdGUgdm9pZCBDaGVja1RpbWUoU3RvcHdhdGNoIHdhdGNoKQ0KICAgIHsNCiAgICAgICAgaWYgKHdhdGNoLkVsYXBzZWRNaWxsaXNlY29uZHMgPiAyMDAwMCkgdGhyb3cgbmV3IEludmFsaWRPcGVyYXRpb25FeGNlcHRpb24oIlN1cmZhY2UgdGlsaW5nIGV4Y2VlZGVkIHR3ZW50eSBzZWNvbmRzLiBJbmNyZWFzZSBUaWxlU2l6ZSBvciBzaW1wbGlmeSB0aGUgc3VyZmFjZS4iKTsNCiAgICB9DQogICAgcHJpdmF0ZSB2b2lkIFdhcm4oc3RyaW5nIG1lc3NhZ2UpIHsgQ29tcG9uZW50LkFkZFJ1bnRpbWVNZXNzYWdlKEdIX1J1bnRpbWVNZXNzYWdlTGV2ZWwuV2FybmluZywgbWVzc2FnZSk7IH0NCgp9DQoNCi8qDQpCU0QgMy1DbGF1c2UgTGljZW5zZQ0KDQpDb3B5cmlnaHQgKGMpIDIwMjMsIENyYWlnIFMuIEthcGxhbg0KDQpSZWRpc3RyaWJ1dGlvbiBhbmQgdXNlIGluIHNvdXJjZSBhbmQgYmluYXJ5IGZvcm1zLCB3aXRoIG9yIHdpdGhvdXQNCm1vZGlmaWNhdGlvbiwgYXJlIHBlcm1pdHRlZCBwcm92aWRlZCB0aGF0IHRoZSBmb2xsb3dpbmcgY29uZGl0aW9ucyBhcmUgbWV0Og0KDQoxLiBSZWRpc3RyaWJ1dGlvbnMgb2Ygc291cmNlIGNvZGUgbXVzdCByZXRhaW4gdGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UsIHRoaXMNCiAgIGxpc3Qgb2YgY29uZGl0aW9ucyBhbmQgdGhlIGZvbGxvd2luZyBkaXNjbGFpbWVyLg0KDQoyLiBSZWRpc3RyaWJ1dGlvbnMgaW4gYmluYXJ5IGZvcm0gbXVzdCByZXByb2R1Y2UgdGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UsDQogICB0aGlzIGxpc3Qgb2YgY29uZGl0aW9ucyBhbmQgdGhlIGZvbGxvd2luZyBkaXNjbGFpbWVyIGluIHRoZSBkb2N1bWVudGF0aW9uDQogICBhbmQvb3Igb3RoZXIgbWF0ZXJpYWxzIHByb3ZpZGVkIHdpdGggdGhlIGRpc3RyaWJ1dGlvbi4NCg0KMy4gTmVpdGhlciB0aGUgbmFtZSBvZiB0aGUgY29weXJpZ2h0IGhvbGRlciBub3IgdGhlIG5hbWVzIG9mIGl0cw0KICAgY29udHJpYnV0b3JzIG1heSBiZSB1c2VkIHRvIGVuZG9yc2Ugb3IgcHJvbW90ZSBwcm9kdWN0cyBkZXJpdmVkIGZyb20NCiAgIHRoaXMgc29mdHdhcmUgd2l0aG91dCBzcGVjaWZpYyBwcmlvciB3cml0dGVuIHBlcm1pc3Npb24uDQoNClRISVMgU09GVFdBUkUgSVMgUFJPVklERUQgQlkgVEhFIENPUFlSSUdIVCBIT0xERVJTIEFORCBDT05UUklCVVRPUlMgIkFTIElTIg0KQU5EIEFOWSBFWFBSRVNTIE9SIElNUExJRUQgV0FSUkFOVElFUywgSU5DTFVESU5HLCBCVVQgTk9UIExJTUlURUQgVE8sIFRIRQ0KSU1QTElFRCBXQVJSQU5USUVTIE9GIE1FUkNIQU5UQUJJTElUWSBBTkQgRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UgQVJFDQpESVNDTEFJTUVELiBJTiBOTyBFVkVOVCBTSEFMTCBUSEUgQ09QWVJJR0hUIEhPTERFUiBPUiBDT05UUklCVVRPUlMgQkUgTElBQkxFDQpGT1IgQU5ZIERJUkVDVCwgSU5ESVJFQ1QsIElOQ0lERU5UQUwsIFNQRUNJQUwsIEVYRU1QTEFSWSwgT1IgQ09OU0VRVUVOVElBTA0KREFNQUdFUyAoSU5DTFVESU5HLCBCVVQgTk9UIExJTUlURUQgVE8sIFBST0NVUkVNRU5UIE9GIFNVQlNUSVRVVEUgR09PRFMgT1INClNFUlZJQ0VTOyBMT1NTIE9GIFVTRSwgREFUQSwgT1IgUFJPRklUUzsgT1IgQlVTSU5FU1MgSU5URVJSVVBUSU9OKSBIT1dFVkVSDQpDQVVTRUQgQU5EIE9OIEFOWSBUSEVPUlkgT0YgTElBQklMSVRZLCBXSEVUSEVSIElOIENPTlRSQUNULCBTVFJJQ1QgTElBQklMSVRZLA0KT1IgVE9SVCAoSU5DTFVESU5HIE5FR0xJR0VOQ0UgT1IgT1RIRVJXSVNFKSBBUklTSU5HIElOIEFOWSBXQVkgT1VUIE9GIFRIRSBVU0UNCk9GIFRISVMgU09GVFdBUkUsIEVWRU4gSUYgQURWSVNFRCBPRiBUSEUgUE9TU0lCSUxJVFkgT0YgU1VDSCBEQU1BR0UuDQoqLw0KDQoNCg0KDQoNCg0KDQoNCg0K</item>
+                        <item name="Title" type_name="gh_string" type_code="10">HatTiles</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="LanguageSpec">
+                          <items count="2">
+                            <item name="Taxon" type_name="gh_string" type_code="10">*.*.csharp</item>
+                            <item name="Version" type_name="gh_string" type_code="10">*.*</item>
+                          </items>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="1">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">57da07bd-ecab-415d-9d86-af36d7073abc</item>
+                <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="6">
+                    <item name="Description" type_name="gh_string" type_code="10">Numeric slider for single values</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">dd1403ae-bd25-4111-87d2-63895e48bbb0</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Tile size</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>-24</X>
+                          <Y>50</Y>
+                          <W>171</W>
+                          <H>20</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>-23.400818</X>
+                          <Y>50.006927</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="Slider">
+                      <items count="7">
+                        <item name="Digits" type_name="gh_int32" type_code="3">2</item>
+                        <item name="GripDisplay" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Interval" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Max" type_name="gh_double" type_code="6">10</item>
+                        <item name="Min" type_name="gh_double" type_code="6">0.1</item>
+                        <item name="SnapCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_double" type_code="6">0.8</item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="2">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">57da07bd-ecab-415d-9d86-af36d7073abc</item>
+                <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="6">
+                    <item name="Description" type_name="gh_string" type_code="10">Numeric slider for single values</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">b794bfdd-5e7f-46b0-919e-f27352af53c4</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Generations</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>-18</X>
+                          <Y>103</Y>
+                          <W>191</W>
+                          <H>20</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>-17.13675</X>
+                          <Y>103.00693</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="Slider">
+                      <items count="7">
+                        <item name="Digits" type_name="gh_int32" type_code="3">0</item>
+                        <item name="GripDisplay" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Interval" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Max" type_name="gh_double" type_code="6">20</item>
+                        <item name="Min" type_name="gh_double" type_code="6">0</item>
+                        <item name="SnapCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_double" type_code="6">2</item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="3">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">57da07bd-ecab-415d-9d86-af36d7073abc</item>
+                <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="6">
+                    <item name="Description" type_name="gh_string" type_code="10">Numeric slider for single values</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">761db6f5-a83a-4639-933b-c86f7b631e32</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Number Slider</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Seed H T P F</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>-18</X>
+                          <Y>143</Y>
+                          <W>194</W>
+                          <H>20</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>-17.13675</X>
+                          <Y>143.00693</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="Slider">
+                      <items count="7">
+                        <item name="Digits" type_name="gh_int32" type_code="3">0</item>
+                        <item name="GripDisplay" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Interval" type_name="gh_int32" type_code="3">1</item>
+                        <item name="Max" type_name="gh_double" type_code="6">3</item>
+                        <item name="Min" type_name="gh_double" type_code="6">0</item>
+                        <item name="SnapCount" type_name="gh_int32" type_code="3">0</item>
+                        <item name="Value" type_name="gh_double" type_code="6">2</item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="4">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">deaf8653-5528-4286-807c-3de8b8dad781</item>
+                <item name="Name" type_name="gh_string" type_code="10">Surface</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="7">
+                    <item name="Description" type_name="gh_string" type_code="10">Contains a collection of generic surfaces</item>
+                    <item name="Hidden" type_name="gh_bool" type_code="1">true</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">436d97e6-4c73-4575-bac4-5e173a3c0546</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Surface</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Srf</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">0</item>
+                  </items>
+                  <chunks count="2">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>91</X>
+                          <Y>17</Y>
+                          <W>50</W>
+                          <H>24</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>116.13959</X>
+                          <Y>29.785492</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                    <chunk name="PersistentData">
+                      <items count="1">
+                        <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                      </items>
+                      <chunks count="1">
+                        <chunk name="Branch" index="0">
+                          <items count="2">
+                            <item name="Count" type_name="gh_int32" type_code="3">1</item>
+                            <item name="Path" type_name="gh_string" type_code="10">{0}</item>
+                          </items>
+                          <chunks count="1">
+                            <chunk name="Item" index="0">
+                              <items count="3">
+                                <item name="ON_Data" type_name="gh_bytearray" type_code="20">
+                                  <stream length="7291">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</stream>
+                                </item>
+                                <item name="ON_Version" type_name="gh_int32" type_code="3">5</item>
+                                <item name="RefID" type_name="gh_guid" type_code="9">00000000-0000-0000-0000-000000000000</item>
+                              </items>
+                            </chunk>
+                          </chunks>
+                        </chunk>
+                      </chunks>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+            <chunk name="Object" index="5">
+              <items count="2">
+                <item name="GUID" type_name="gh_guid" type_code="9">8ec86459-bf01-4409-baee-174d0d2b13d0</item>
+                <item name="Name" type_name="gh_string" type_code="10">Data</item>
+              </items>
+              <chunks count="1">
+                <chunk name="Container">
+                  <items count="7">
+                    <item name="Description" type_name="gh_string" type_code="10">Contains a collection of generic data</item>
+                    <item name="InstanceGuid" type_name="gh_guid" type_code="9">8ed60c5c-a683-4c7f-9295-67b2107dc09d</item>
+                    <item name="Name" type_name="gh_string" type_code="10">Data</item>
+                    <item name="NickName" type_name="gh_string" type_code="10">Data</item>
+                    <item name="Optional" type_name="gh_bool" type_code="1">false</item>
+                    <item name="Source" index="0" type_name="gh_guid" type_code="9">9b895edf-732c-490c-88f8-5e53b30ee354</item>
+                    <item name="SourceCount" type_name="gh_int32" type_code="3">1</item>
+                  </items>
+                  <chunks count="1">
+                    <chunk name="Attributes">
+                      <items count="2">
+                        <item name="Bounds" type_name="gh_drawing_rectanglef" type_code="35">
+                          <X>472</X>
+                          <Y>12</Y>
+                          <W>50</W>
+                          <H>24</H>
+                        </item>
+                        <item name="Pivot" type_name="gh_drawing_pointf" type_code="31">
+                          <X>497.79935</X>
+                          <Y>24.785492</Y>
+                        </item>
+                      </items>
+                    </chunk>
+                  </chunks>
+                </chunk>
+              </chunks>
+            </chunk>
+          </chunks>
+        </chunk>
+      </chunks>
+    </chunk>
+    </chunks>
+</Archive>

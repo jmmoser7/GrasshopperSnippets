@@ -1,0 +1,43 @@
+definition,state,objects,computed,locked_at_open,output_items,warnings,errors,missing,sha256
+Canopies - 01 Smooth centerline.ghx,PostProcess,21,20,0,2885,0,0,0,49dc659c40a2d3c3efe2f18dc8ce6a76a0bfd74677b48ff24f883fb5b94bc38f
+Canopies - 02 Offset edges.ghx,PostProcess,73,70,0,7922,0,0,0,d358044dc2e70024f3fc8bf33c7885c797073efc58d3902762daf137f8734127
+Canopies - 03 Loft roof arcs.ghx,PostProcess,19,17,0,3037,0,0,0,ce4e4decb1e2d8981240716e40b2b3ba74f7c97fc2060c80655ba52b4cf90b7e
+Canopies - 04 Shape louvers.ghx,PostProcess,42,42,0,18108,0,0,0,970233f5da0b5ca74ad2c1c22c5c353f206ae5cf0e436ba4d1bf271b84f0c2c3
+Canopies - Estimate rain coverage.ghx,PostProcess,20,20,0,10,0,0,0,aadda8cde0d30b620a84b7210d4031894e380c6feb524cfb9a2fd580324b6584
+Concentric circles.ghx,PostProcess,5,5,0,16,0,0,0,e6f84c41691421400fa553deb26fd0adcaf05facf0b36b02bf0a9f618550243b
+Connections - Bolted splice.ghx,PostProcess,15,13,0,56,0,0,0,50c6ef4548b00f6e71078bded7acebe7d3dd2850ba7b9db595695041d25d2a86
+Connections - High strength.ghx,PostProcess,15,13,0,36,0,0,0,4600b7f89ec37fa5c502796b405bd354a62272368dd2461f2d7ac658ea9afe24
+Connections - Tapered pin.ghx,PostProcess,15,13,0,36,0,0,0,c6e252175f8079ed5a16b59f2ec8223f6bd72164e4819d44297d0a6922641407
+Connections - Timber end.ghx,PostProcess,13,13,0,16,0,0,0,ab4fabe27d448da99877d605ca84d74398430dcffac8f98815fc2ce2bede88b5
+Connections - Universal pin.ghx,PostProcess,15,13,0,61,0,0,0,a33aac783433a72c3bbb29dd37ff03dff85c1b44808194d7a65c1377a6e5f3e4
+Coordinates - Combine transforms.ghx,PostProcess,18,18,0,66,0,0,0,763ca6d3e542efe5e076dd7e1f22f661cce72f8821ce4387e92540c2deb370f8
+Coordinates - Orient between frames.ghx,PostProcess,19,16,0,19,0,0,0,67c817f92fcef56a74b34f968dd42f0062f04390bcf208cd0a0897c3c47d872a
+Coordinates - Rotate to north.ghx,PostProcess,6,6,0,2,0,0,0,dfd7110a82ffcb49f79611554ada8135a350b0b51ba545a55e12ddeaa79a8b3d
+Coordinates - Translate between origins.ghx,PostProcess,10,10,0,1,0,0,0,cdda44348458c643ac4b983b094a74e3fd1702311d9321343722362a738dcd56
+Curves - Bend through anchors.ghx,PostProcess,13,13,0,387,0,0,0,33c93d79cb6792443564c5eb7dfc8bfea5e5772d6a0c14961ed0a3514969892d
+Curves - Relax with bending goals.ghx,PostProcess,47,47,0,38761,0,0,0,e19514885a90aab0eeb58c77ee8d12b5ac67d23693c2951aa71de6e8d92db1e4
+Curves - Rolling ball fillet.ghx,PostProcess,5,4,0,3,0,0,0,6fb8383b4d1574de7baafe456883cafd772b26d8db3e769a8875fef1b9467466
+Curves - Smooth a spline.ghx,PostProcess,20,18,0,630,0,0,0,cc915fce5e71cfc068157573e3f9dd909c62ef1c31b7a6a87592a346265e0415
+Data - Explore tree operations.ghx,PostProcess,44,44,0,1016,0,0,0,f31aab2c25e39e144bf5b4f9651ed30113454e5656b8262a0a452d567bdd48e9
+Data - Sort geometry by area and volume.ghx,PostProcess,44,44,0,2557,0,0,0,90afb7ce7321d8e223a36f51fcb07b08311b32c996f8d4e7e458bd93e5117e6c
+Data - Trim ranges along lines.ghx,PostProcess,26,26,0,63102,0,0,0,f8a7f98eb8673ee5e1f082faae482e2877b8703d65052b56833f04cb6e2ef088
+Files - Export model objects.ghx,PostProcess,12,12,0,6,0,0,0,e285061e3021d5317e7ffa6d877bf6fbe5f1811ed95338267c95a1246eda1663
+Landscape - Form mesh mounds.ghx,PostProcess,30,30,0,27667,0,0,0,ad93660f1c6fffcca4f9e27e30b8eccfc9616ff7526a164b27d37e87560bc33b
+Landscape - Patch raised ground.ghx,PostProcess,34,34,0,19948,0,0,0,226923906442cc4e0cae068afda52e65fec9d80568741e0f8c15c6255f961404
+Landscape - Shape planting mounds.ghx,PostProcess,41,40,0,17685,0,0,0,cf87d2d07ef4704123b72b66f309df0e93e6fcd2d0961abb08aa24148658b61e
+Layers - Rename by color.ghx,PostProcess,16,13,0,113,0,0,0,9c85f23342fa333b5baa2bcecaea36be49c30168301c67cee051e89cdafd238b
+Massing - Preserve total floor area.ghx,PostProcess,24,22,0,97,0,0,0,65bf3c62bce95c8e5ff5d34cdee5ffd718ccfad841cbfa6236a0c386b6904e2d
+Panels - Add gaps on curved surfaces.ghx,PostProcess,24,24,0,1106,0,0,0,d1b940f27ee6e9ea5342d6bbba9dd1ef9525eaff891fcce8f45320d97b795dfa
+Panels - Square aspect ratio.ghx,PostProcess,7,7,0,212,0,0,0,c3548ed4bae3688cebacba99631b3dd3fe1a0ff1f48905d2c1c577006ea209ee
+Panels - Subdivide a curved surface.ghx,PostProcess,9,9,0,104,0,0,0,253360918941229ff0450cfa45d3dd0fb17eb3d78ffda0ddd27f245d9be21d2e
+Panels - Transfer surface trims.ghx,PostProcess,12,12,0,110,0,0,0,f8defaf4fa23bf269bebbcb438840eccacef3a23cc4389246bb1a56f8a45fc44
+Patterns - Alternate grid cells.ghx,PostProcess,12,12,0,406,0,0,0,11bd603b9f6ab86286af806c583c47db85da7706b41c954712390067b5c07c56
+Patterns - Aperiodic hat tiles.ghx,PostProcess,6,6,0,1322,0,0,0,a09e95498d3d9a1ae995f150d0d8cecdc3d189bbbea70e507ab37857c30dff7c
+Patterns - Filter geometry by boundary.ghx,PostProcess,23,23,0,4412,0,0,0,03000683680b37a237821cf664a4828fcdb80dea7998611279bd37bd9815abf6
+Polygon tower.ghx,PostProcess,6,6,0,4,0,0,0,7ea50382389439f155204fd0f89cf648388e30d479df7397511ffb7277eaf49f
+Solids - Convert extrusions to BReps.ghx,PostProcess,4,4,0,520,0,0,0,c6cd2357294cc79eb972aeb80af4925251cc0b0d111d5b67044fb41e480dc2fe
+Sphere array.ghx,PostProcess,7,7,0,28,0,0,0,753317d033ad77df60ab73810bdbaca42953e37d68e06ef01994b9b85dcd18be
+Structures - Inflate an ETFE cushion.ghx,PostProcess,28,25,0,345,0,0,0,7959f78f40700b3606c78ce873a3795ecb684abc79479c59a96cd438e2a1df49
+Structures - Ionic column.ghx,PostProcess,21,20,0,26,0,0,0,13208148ba7eda49322a92e677f1256dfcff7d569792d3a32d48b16cc61cff3d
+Structures - Rectangular Y columns.ghx,PostProcess,89,87,0,1716,0,0,0,83c4bc199638e6bc0e7ef6b0c185a0b32ff978003a6157bce64f4364bfd129df
+Structures - Smooth Y joints.ghx,PostProcess,117,115,0,2376,0,0,0,495e761d6f3f4588c3fe923125249a2bcfabe28ab51e8ae4d7f59c7c20e0d0e0

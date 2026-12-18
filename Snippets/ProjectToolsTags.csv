@@ -1,0 +1,43 @@
+script,tags
+Canopies - 01 Smooth centerline.ghx,Canopies;Curves;Kangaroo
+Canopies - 02 Offset edges.ghx,Canopies;Curves;Frames
+Canopies - 03 Loft roof arcs.ghx,Canopies;Surfaces;Loft
+Canopies - 04 Shape louvers.ghx,Canopies;Surfaces;Louvers
+Canopies - Estimate rain coverage.ghx,Canopies;Rain;C Sharp
+Concentric circles.ghx,Starter;Curves;Series
+Connections - Bolted splice.ghx,Connections;Steel;Details
+Connections - High strength.ghx,Connections;Steel;Details
+Connections - Tapered pin.ghx,Connections;Steel;Details
+Connections - Timber end.ghx,Connections;Timber;Details
+Connections - Universal pin.ghx,Connections;Steel;Details
+Coordinates - Combine transforms.ghx,Coordinates;Model objects;Orientation
+Coordinates - Orient between frames.ghx,Coordinates;Planes;Model objects
+Coordinates - Rotate to north.ghx,Coordinates;Model objects;Rotation
+Coordinates - Translate between origins.ghx,Coordinates;Model objects;Transform
+Curves - Bend through anchors.ghx,Curves;Smoothing;C Sharp
+Curves - Relax with bending goals.ghx,Curves;Kangaroo;Smoothing
+Curves - Rolling ball fillet.ghx,Curves;Fillet;C Sharp
+Curves - Smooth a spline.ghx,Curves;Relaxation;Anchors
+Data - Explore tree operations.ghx,Data;Data trees;Lists
+Data - Sort geometry by area and volume.ghx,Data;Meshes;Sorting
+Data - Trim ranges along lines.ghx,Data;Domain;Remap
+Files - Export model objects.ghx,Files;Baking;C Sharp;3DM
+Landscape - Form mesh mounds.ghx,Landscape;Mesh;Terrain
+Landscape - Patch raised ground.ghx,Landscape;Terrain;Surfaces
+Landscape - Shape planting mounds.ghx,Landscape;Terrain;Planters
+Layers - Rename by color.ghx,Layers;Model layers;RGB
+Massing - Preserve total floor area.ghx,Massing;Buildings;Floors
+Panels - Add gaps on curved surfaces.ghx,Panels;Isotrim;Facades
+Panels - Square aspect ratio.ghx,Panels;C Sharp;Subdivision
+Panels - Subdivide a curved surface.ghx,Panels;Isotrim;Facades
+Panels - Transfer surface trims.ghx,Panels;Trim;Surface
+Patterns - Alternate grid cells.ghx,Patterns;Dispatch;Grids
+Patterns - Aperiodic hat tiles.ghx,Patterns;Tiling;C Sharp
+Patterns - Filter geometry by boundary.ghx,Patterns;Dispatch;Containment
+Polygon tower.ghx,Starter;Extrusion;Surfaces
+Solids - Convert extrusions to BReps.ghx,Solids;Conversion;Surfaces
+Sphere array.ghx,Starter;Series;Solids
+Structures - Inflate an ETFE cushion.ghx,Structures;Surfaces;Membranes
+Structures - Ionic column.ghx,Structures;Columns;C Sharp
+Structures - Rectangular Y columns.ghx,Structures;Columns;Timber
+Structures - Smooth Y joints.ghx,Structures;Columns;Timber

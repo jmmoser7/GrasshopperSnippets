@@ -5,7 +5,7 @@
     <TargetExt>.gha</TargetExt>
     <!-- Keep the compiler's local PDB path out of the public GHA. -->
     <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
-    <Version>2.0.0</Version>
+    <Version>2.1.0</Version>
     <Title>Grasshopper Snippets</Title>
     <Company>GrasshopperSnipets Authors</Company>
     <Description>Browse and insert local Grasshopper definitions in Rhino 9.</Description>
@@ -34,3 +34,4 @@
            Text="Install Rhino 9 with Grasshopper or set RhinoInstallDir to its installation directory." />
   </Target>
 </Project>
+
