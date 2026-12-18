@@ -1,4 +1,26 @@
 definition,assembly,component
+Analysis - Map sightlines.ghx,Grasshopper,Data
+Analysis - Map sightlines.ghx,Grasshopper,Gradient
+Analysis - Map sightlines.ghx,Grasshopper,Group
+Analysis - Map sightlines.ghx,Grasshopper,Mesh
+Analysis - Map sightlines.ghx,Grasshopper,Number Slider
+Analysis - Map sightlines.ghx,Grasshopper,Panel
+Analysis - Map sightlines.ghx,Grasshopper,Point
+Analysis - Map sightlines.ghx,GrasshopperSnipets,Orthotope
+Analysis - Map sightlines.ghx,GrasshopperSnipets,Shift Paths
+Analysis - Map sightlines.ghx,MathComponents,Bounds
+Analysis - Map sightlines.ghx,MathComponents,Cull Index
+Analysis - Map sightlines.ghx,MathComponents,List Length
+Analysis - Map sightlines.ghx,MathComponents,Merge
+Analysis - Map sightlines.ghx,MathComponents,Multiplication
+Analysis - Map sightlines.ghx,MathComponents,Remap Numbers
+Analysis - Map sightlines.ghx,RhinoCodePluginGH,C# Script
+Analysis - Map sightlines.ghx,SurfaceComponents,Align Vertices
+Analysis - Map sightlines.ghx,SurfaceComponents,Construct Mesh
+Analysis - Map sightlines.ghx,SurfaceComponents,Deconstruct Mesh
+Analysis - Map sightlines.ghx,SurfaceComponents,Dimensions
+Analysis - Map sightlines.ghx,SurfaceComponents,Mesh Join
+Analysis - Map sightlines.ghx,SurfaceComponents,Mesh Surface
 Canopies - 01 Smooth centerline.ghx,CurveComponents,Curve Closest Point
 Canopies - 01 Smooth centerline.ghx,CurveComponents,End Points
 Canopies - 01 Smooth centerline.ghx,CurveComponents,Join Curves
@@ -111,6 +133,34 @@ Canopies - Estimate rain coverage.ghx,RhinoCodePluginGH,C# Script
 Canopies - Estimate rain coverage.ghx,SurfaceComponents,Mesh Surface
 Canopies - Estimate rain coverage.ghx,SurfaceComponents,Patch
 Canopies - Estimate rain coverage.ghx,XformComponents,Move
+Canopies - Size a roof for angled rain.ghx,Grasshopper,Data
+Canopies - Size a roof for angled rain.ghx,Grasshopper,Geometry
+Canopies - Size a roof for angled rain.ghx,Grasshopper,Mesh
+Canopies - Size a roof for angled rain.ghx,Grasshopper,Number Slider
+Canopies - Size a roof for angled rain.ghx,Grasshopper,Panel
+Canopies - Size a roof for angled rain.ghx,Grasshopper,Surface
+Canopies - Size a roof for angled rain.ghx,GrasshopperSnipets,GetZ
+Canopies - Size a roof for angled rain.ghx,GrasshopperSnipets,Mesh Area
+Canopies - Size a roof for angled rain.ghx,GrasshopperSnipets,Naked Boundary
+Canopies - Size a roof for angled rain.ghx,GrasshopperSnipets,Orthotope
+Canopies - Size a roof for angled rain.ghx,RhinoCodePluginGH,Projected Rain Canopy
+Canopies - Size a roof for angled rain.ghx,SurfaceComponents,Dimensions
+Canopies - Size a roof for angled rain.ghx,SurfaceComponents,Mesh Surface
+Canopies - Size a roof for angled rain.ghx,XformComponents,Move
+Canopies - Size a roof for angled rain.ghx,XformComponents,Scale
+Circulation - Model an escalator.ghx,CurveComponents,Line SDL
+Circulation - Model an escalator.ghx,Grasshopper,Boolean Toggle
+Circulation - Model an escalator.ghx,Grasshopper,Colour Swatch
+Circulation - Model an escalator.ghx,Grasshopper,Custom Preview
+Circulation - Model an escalator.ghx,Grasshopper,Group
+Circulation - Model an escalator.ghx,Grasshopper,Line
+Circulation - Model an escalator.ghx,Grasshopper,Number Slider
+Circulation - Model an escalator.ghx,MathComponents,Addition
+Circulation - Model an escalator.ghx,MathComponents,Multiplication
+Circulation - Model an escalator.ghx,RhinoCodePluginGH,Metric Escalator
+Circulation - Model an escalator.ghx,VectorComponents,Construct Point
+Circulation - Model an escalator.ghx,VectorComponents,Unit X
+Circulation - Model an escalator.ghx,VectorComponents,Unit Z
 Concentric circles.ghx,CurveComponents,Circle
 Concentric circles.ghx,Grasshopper,Number Slider
 Concentric circles.ghx,MathComponents,Series
@@ -178,6 +228,11 @@ Connections - Universal pin.ghx,IOComponents,Model Layer
 Connections - Universal pin.ghx,IOComponents,Model Object
 Connections - Universal pin.ghx,IOComponents,User Text
 Connections - Universal pin.ghx,MathComponents,Tree Branch
+Coordinates - Align a directional marker.ghx,Grasshopper,Geometry
+Coordinates - Align a directional marker.ghx,Grasshopper,Line
+Coordinates - Align a directional marker.ghx,Grasshopper,Panel
+Coordinates - Align a directional marker.ghx,Grasshopper,Transform
+Coordinates - Align a directional marker.ghx,XformComponents,Transform
 Coordinates - Combine transforms.ghx,Grasshopper,Stream Filter
 Coordinates - Combine transforms.ghx,Grasshopper,Transform
 Coordinates - Combine transforms.ghx,Grasshopper,Value List
@@ -320,6 +375,72 @@ Data - Trim ranges along lines.ghx,MathComponents,Item Index
 Data - Trim ranges along lines.ghx,MathComponents,Larger Than
 Data - Trim ranges along lines.ghx,MathComponents,List Length
 Data - Trim ranges along lines.ghx,MathComponents,Merge
+Daylight - Estimate direct sun hours.ghx,Grasshopper,Data
+Daylight - Estimate direct sun hours.ghx,Grasshopper,Number Slider
+Daylight - Estimate direct sun hours.ghx,Grasshopper,Panel
+Daylight - Estimate direct sun hours.ghx,Grasshopper,Point
+Daylight - Estimate direct sun hours.ghx,RhinoCodePluginGH,C# Script
+Facades - Sweep a mullion profile.ghx,CurveComponents,Rectangle
+Facades - Sweep a mullion profile.ghx,Grasshopper,Curve
+Facades - Sweep a mullion profile.ghx,Grasshopper,Data
+Facades - Sweep a mullion profile.ghx,Grasshopper,Number Slider
+Facades - Sweep a mullion profile.ghx,Grasshopper,Panel
+Facades - Sweep a mullion profile.ghx,Grasshopper,Plane
+Facades - Sweep a mullion profile.ghx,Grasshopper,Surface
+Facades - Sweep a mullion profile.ghx,GrasshopperSnipets,GetZ
+Facades - Sweep a mullion profile.ghx,MathComponents,Construct Domain
+Facades - Sweep a mullion profile.ghx,MathComponents,Merge
+Facades - Sweep a mullion profile.ghx,MathComponents,Negative
+Facades - Sweep a mullion profile.ghx,SurfaceComponents,Cap Holes
+Facades - Sweep a mullion profile.ghx,SurfaceComponents,Region Union
+Facades - Sweep a mullion profile.ghx,SurfaceComponents,Sweep1
+Facades - Sweep a mullion profile.ghx,VectorComponents,Align Plane
+Facades - Sweep a mullion profile.ghx,VectorComponents,Perp Frame
+Facades - Vary louver spacing.ghx,CurveComponents,Curve Closest Point
+Facades - Vary louver spacing.ghx,CurveComponents,Curve | Plane
+Facades - Vary louver spacing.ghx,CurveComponents,End Points
+Facades - Vary louver spacing.ghx,CurveComponents,Evaluate Curve
+Facades - Vary louver spacing.ghx,CurveComponents,Explode
+Facades - Vary louver spacing.ghx,CurveComponents,Flip Curve
+Facades - Vary louver spacing.ghx,CurveComponents,Interpolate
+Facades - Vary louver spacing.ghx,CurveComponents,Join Curves
+Facades - Vary louver spacing.ghx,CurveComponents,Line
+Facades - Vary louver spacing.ghx,CurveComponents,Line SDL
+Facades - Vary louver spacing.ghx,CurveComponents,Nurbs Curve
+Facades - Vary louver spacing.ghx,CurveComponents,Offset Curve Loose
+Facades - Vary louver spacing.ghx,CurveComponents,Planar
+Facades - Vary louver spacing.ghx,CurveComponents,PolyLine
+Facades - Vary louver spacing.ghx,CurveComponents,Rebuild Curve
+Facades - Vary louver spacing.ghx,Grasshopper,Brep
+Facades - Vary louver spacing.ghx,Grasshopper,Colour Swatch
+Facades - Vary louver spacing.ghx,Grasshopper,Curve
+Facades - Vary louver spacing.ghx,Grasshopper,Custom Preview
+Facades - Vary louver spacing.ghx,Grasshopper,Data
+Facades - Vary louver spacing.ghx,Grasshopper,Graph Mapper
+Facades - Vary louver spacing.ghx,Grasshopper,Number Slider
+Facades - Vary louver spacing.ghx,Grasshopper,Panel
+Facades - Vary louver spacing.ghx,Grasshopper,Point
+Facades - Vary louver spacing.ghx,GrasshopperSnipets,GetZ
+Facades - Vary louver spacing.ghx,GrasshopperSnipets,Normalizer
+Facades - Vary louver spacing.ghx,MathComponents,Addition
+Facades - Vary louver spacing.ghx,MathComponents,Blur Numbers
+Facades - Vary louver spacing.ghx,MathComponents,Dispatch
+Facades - Vary louver spacing.ghx,MathComponents,Equality
+Facades - Vary louver spacing.ghx,MathComponents,Item Index
+Facades - Vary louver spacing.ghx,MathComponents,List Item
+Facades - Vary louver spacing.ghx,MathComponents,Merge
+Facades - Vary louver spacing.ghx,MathComponents,Multiplication
+Facades - Vary louver spacing.ghx,MathComponents,Sort List
+Facades - Vary louver spacing.ghx,SurfaceComponents,Brep Edges
+Facades - Vary louver spacing.ghx,SurfaceComponents,Brep Join
+Facades - Vary louver spacing.ghx,SurfaceComponents,Brep | Plane
+Facades - Vary louver spacing.ghx,SurfaceComponents,Extrude
+Facades - Vary louver spacing.ghx,SurfaceComponents,Loft
+Facades - Vary louver spacing.ghx,VectorComponents,Cull Duplicates
+Facades - Vary louver spacing.ghx,VectorComponents,Deconstruct
+Facades - Vary louver spacing.ghx,VectorComponents,Divide Curve
+Facades - Vary louver spacing.ghx,VectorComponents,Unit Y
+Facades - Vary louver spacing.ghx,VectorComponents,XY Plane
 Files - Export model objects.ghx,Grasshopper,Button
 Files - Export model objects.ghx,Grasshopper,Panel
 Files - Export model objects.ghx,IOComponents,Model Object
@@ -398,6 +519,52 @@ Landscape - Shape planting mounds.ghx,SurfaceComponents,Ruled Surface
 Landscape - Shape planting mounds.ghx,TriangulationComponents,Smooth Mesh
 Landscape - Shape planting mounds.ghx,XformComponents,Move
 Landscape - Shape planting mounds.ghx,XformComponents,Project
+Landscape - Trace setbacks from a solid.ghx,CurveComponents,Closed
+Landscape - Trace setbacks from a solid.ghx,CurveComponents,Join Curves
+Landscape - Trace setbacks from a solid.ghx,CurveComponents,Length
+Landscape - Trace setbacks from a solid.ghx,CurveComponents,PolyLine
+Landscape - Trace setbacks from a solid.ghx,CurveComponents,Smooth Polyline
+Landscape - Trace setbacks from a solid.ghx,Grasshopper,Brep
+Landscape - Trace setbacks from a solid.ghx,Grasshopper,Curve
+Landscape - Trace setbacks from a solid.ghx,Grasshopper,Number Slider
+Landscape - Trace setbacks from a solid.ghx,GrasshopperSnipets,Orthotope
+Landscape - Trace setbacks from a solid.ghx,MathComponents,Range
+Landscape - Trace setbacks from a solid.ghx,RhinoCodePluginGH,C# Script
+Landscape - Trace setbacks from a solid.ghx,SurfaceComponents,Mesh Shadow
+Landscape - Trace setbacks from a solid.ghx,SurfaceComponents,Mesh Surface
+Landscape - Trace setbacks from a solid.ghx,VectorComponents,Divide Curve
+Landscape - Trace setbacks.ghx,CurveComponents,Closed
+Landscape - Trace setbacks.ghx,CurveComponents,Join Curves
+Landscape - Trace setbacks.ghx,CurveComponents,Length
+Landscape - Trace setbacks.ghx,CurveComponents,PolyLine
+Landscape - Trace setbacks.ghx,CurveComponents,Smooth Polyline
+Landscape - Trace setbacks.ghx,Grasshopper,Number Slider
+Landscape - Trace setbacks.ghx,Grasshopper,Surface
+Landscape - Trace setbacks.ghx,GrasshopperSnipets,Orthotope
+Landscape - Trace setbacks.ghx,MathComponents,Range
+Landscape - Trace setbacks.ghx,RhinoCodePluginGH,C# Script
+Landscape - Trace setbacks.ghx,SurfaceComponents,Brep Edges
+Landscape - Trace setbacks.ghx,SurfaceComponents,Mesh Surface
+Landscape - Trace setbacks.ghx,VectorComponents,Divide Curve
+Landscape - Triangulate survey points.ghx,Grasshopper,Gradient
+Landscape - Triangulate survey points.ghx,Grasshopper,Point
+Landscape - Triangulate survey points.ghx,GrasshopperSnipets,GetZ
+Landscape - Triangulate survey points.ghx,MathComponents,Bounds
+Landscape - Triangulate survey points.ghx,MathComponents,Deconstruct Domain
+Landscape - Triangulate survey points.ghx,MathComponents,List Item
+Landscape - Triangulate survey points.ghx,RhinoCodePluginGH,C# Script
+Landscape - Triangulate survey points.ghx,SurfaceComponents,Construct Mesh
+Landscape - Triangulate survey points.ghx,SurfaceComponents,Deconstruct Mesh
+Layers - Group objects by color.ghx,Grasshopper,Model Object
+Layers - Group objects by color.ghx,Grasshopper,Panel
+Layers - Group objects by color.ghx,Grasshopper,Point
+Layers - Group objects by color.ghx,IOComponents,Group Content
+Layers - Group objects by color.ghx,IOComponents,Model Layer
+Layers - Group objects by color.ghx,IOComponents,Model Object
+Layers - Group objects by color.ghx,MathComponents,Cull Pattern
+Layers - Group objects by color.ghx,MathComponents,Gate Not
+Layers - Group objects by color.ghx,MathComponents,Match Text
+Layers - Group objects by color.ghx,RhinoCodePluginGH,C# Script
 Layers - Rename by color.ghx,Grasshopper,Group
 Layers - Rename by color.ghx,Grasshopper,Text
 Layers - Rename by color.ghx,IOComponents,Content Cache
@@ -406,6 +573,12 @@ Layers - Rename by color.ghx,IOComponents,Query Model Layers
 Layers - Rename by color.ghx,MathComponents,Cull Pattern
 Layers - Rename by color.ghx,MathComponents,List Item
 Layers - Rename by color.ghx,MathComponents,Match Text
+Lighting - Arrange soffit strips.ghx,Grasshopper,Boolean Toggle
+Lighting - Arrange soffit strips.ghx,Grasshopper,Colour Swatch
+Lighting - Arrange soffit strips.ghx,Grasshopper,Custom Preview
+Lighting - Arrange soffit strips.ghx,Grasshopper,Number Slider
+Lighting - Arrange soffit strips.ghx,Grasshopper,Surface
+Lighting - Arrange soffit strips.ghx,RhinoCodePluginGH,C# Script
 Massing - Preserve total floor area.ghx,CurveComponents,Rectangle
 Massing - Preserve total floor area.ghx,Grasshopper,Group
 Massing - Preserve total floor area.ghx,Grasshopper,Number Slider
@@ -424,6 +597,46 @@ Massing - Preserve total floor area.ghx,SurfaceComponents,Cap Holes
 Massing - Preserve total floor area.ghx,SurfaceComponents,Extrude
 Massing - Preserve total floor area.ghx,VectorComponents,Unit Z
 Massing - Preserve total floor area.ghx,XformComponents,Move
+Massing - Rebuild rounded floor plates.ghx,CurveComponents,Arc 3Pt
+Massing - Rebuild rounded floor plates.ghx,CurveComponents,End Points
+Massing - Rebuild rounded floor plates.ghx,CurveComponents,Join Curves
+Massing - Rebuild rounded floor plates.ghx,CurveComponents,Length
+Massing - Rebuild rounded floor plates.ghx,CurveComponents,Line
+Massing - Rebuild rounded floor plates.ghx,CurveComponents,Rebuild Curve
+Massing - Rebuild rounded floor plates.ghx,CurveComponents,Rectangle
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Boolean Toggle
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Data
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Geometry
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Line
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Number Slider
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Panel
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Shift Paths
+Massing - Rebuild rounded floor plates.ghx,Grasshopper,Surface
+Massing - Rebuild rounded floor plates.ghx,GrasshopperSnipets,GetZ
+Massing - Rebuild rounded floor plates.ghx,MathComponents,Dispatch
+Massing - Rebuild rounded floor plates.ghx,MathComponents,Equality
+Massing - Rebuild rounded floor plates.ghx,MathComponents,List Item
+Massing - Rebuild rounded floor plates.ghx,MathComponents,Merge
+Massing - Rebuild rounded floor plates.ghx,MathComponents,Series
+Massing - Rebuild rounded floor plates.ghx,MathComponents,Sort List
+Massing - Rebuild rounded floor plates.ghx,SurfaceComponents,Area
+Massing - Rebuild rounded floor plates.ghx,SurfaceComponents,Brep Edges
+Massing - Rebuild rounded floor plates.ghx,SurfaceComponents,Brep Join
+Massing - Rebuild rounded floor plates.ghx,SurfaceComponents,Deconstruct Brep
+Massing - Rebuild rounded floor plates.ghx,SurfaceComponents,Extrude
+Massing - Rebuild rounded floor plates.ghx,VectorComponents,Deconstruct
+Massing - Rebuild rounded floor plates.ghx,VectorComponents,Distance
+Massing - Rebuild rounded floor plates.ghx,VectorComponents,Divide Curve
+Massing - Rebuild rounded floor plates.ghx,XformComponents,Move
+Meshes - Split with a cutter.ghx,Grasshopper,Data
+Meshes - Split with a cutter.ghx,Grasshopper,Group
+Meshes - Split with a cutter.ghx,Grasshopper,Panel
+Meshes - Split with a cutter.ghx,MathComponents,List Item
+Meshes - Split with a cutter.ghx,RhinoCodePluginGH,C# Script
+Meshes - Split with a cutter.ghx,SurfaceComponents,Bounding Box
+Meshes - Split with a cutter.ghx,SurfaceComponents,Mesh Sphere
+Meshes - Split with a cutter.ghx,VectorComponents,Unit Z
+Meshes - Split with a cutter.ghx,XformComponents,Move
 Panels - Add gaps on curved surfaces.ghx,Grasshopper,Data
 Panels - Add gaps on curved surfaces.ghx,Grasshopper,Number Slider
 Panels - Add gaps on curved surfaces.ghx,Grasshopper,Panel
@@ -494,6 +707,12 @@ Polygon tower.ghx,CurveComponents,Polygon
 Polygon tower.ghx,Grasshopper,Number Slider
 Polygon tower.ghx,SurfaceComponents,Extrude
 Polygon tower.ghx,VectorComponents,Unit Z
+Roads - Build a three-way junction.ghx,Grasshopper,Curve
+Roads - Build a three-way junction.ghx,Grasshopper,Data
+Roads - Build a three-way junction.ghx,Grasshopper,Line
+Roads - Build a three-way junction.ghx,Grasshopper,Number Slider
+Roads - Build a three-way junction.ghx,MathComponents,Merge
+Roads - Build a three-way junction.ghx,RhinoCodePluginGH,C# Script
 Solids - Convert extrusions to BReps.ghx,Grasshopper,Brep
 Solids - Convert extrusions to BReps.ghx,Grasshopper,Extrusion
 Solids - Convert extrusions to BReps.ghx,SurfaceComponents,Brep Join
@@ -503,6 +722,53 @@ Sphere array.ghx,MathComponents,Series
 Sphere array.ghx,SurfaceComponents,Sphere
 Sphere array.ghx,VectorComponents,Construct Point
 Sphere array.ghx,VectorComponents,XY Plane
+Structures - Diamond Y columns.ghx,CurveComponents,Curve Middle
+Structures - Diamond Y columns.ghx,CurveComponents,Explode
+Structures - Diamond Y columns.ghx,CurveComponents,Extremes
+Structures - Diamond Y columns.ghx,CurveComponents,Flip Curve
+Structures - Diamond Y columns.ghx,CurveComponents,Join Curves
+Structures - Diamond Y columns.ghx,CurveComponents,Line
+Structures - Diamond Y columns.ghx,CurveComponents,Multiple Curves
+Structures - Diamond Y columns.ghx,CurveComponents,Point On Curve
+Structures - Diamond Y columns.ghx,CurveComponents,Polygon
+Structures - Diamond Y columns.ghx,Grasshopper,Brep
+Structures - Diamond Y columns.ghx,Grasshopper,Clean Tree
+Structures - Diamond Y columns.ghx,Grasshopper,Colour Swatch
+Structures - Diamond Y columns.ghx,Grasshopper,Curve
+Structures - Diamond Y columns.ghx,Grasshopper,Custom Preview
+Structures - Diamond Y columns.ghx,Grasshopper,Data
+Structures - Diamond Y columns.ghx,Grasshopper,Line
+Structures - Diamond Y columns.ghx,Grasshopper,Number
+Structures - Diamond Y columns.ghx,Grasshopper,Number Slider
+Structures - Diamond Y columns.ghx,Grasshopper,Panel
+Structures - Diamond Y columns.ghx,Grasshopper,Point
+Structures - Diamond Y columns.ghx,GrasshopperSnipets,GetZ
+Structures - Diamond Y columns.ghx,GrasshopperSnipets,Shift Paths
+Structures - Diamond Y columns.ghx,GrasshopperSnipets,ShortSort
+Structures - Diamond Y columns.ghx,IOComponents,Model Object
+Structures - Diamond Y columns.ghx,MathComponents,Cull Index
+Structures - Diamond Y columns.ghx,MathComponents,List Item
+Structures - Diamond Y columns.ghx,MathComponents,Merge
+Structures - Diamond Y columns.ghx,MathComponents,Multiplication
+Structures - Diamond Y columns.ghx,MathComponents,Negative
+Structures - Diamond Y columns.ghx,MathComponents,Range
+Structures - Diamond Y columns.ghx,MathComponents,Sort List
+Structures - Diamond Y columns.ghx,SurfaceComponents,Area
+Structures - Diamond Y columns.ghx,SurfaceComponents,Brep Edges
+Structures - Diamond Y columns.ghx,SurfaceComponents,Brep Join
+Structures - Diamond Y columns.ghx,SurfaceComponents,Cap Holes
+Structures - Diamond Y columns.ghx,SurfaceComponents,Deconstruct Brep
+Structures - Diamond Y columns.ghx,SurfaceComponents,Loft
+Structures - Diamond Y columns.ghx,SurfaceComponents,Ruled Surface
+Structures - Diamond Y columns.ghx,SurfaceComponents,Solid Union
+Structures - Diamond Y columns.ghx,VectorComponents,Align Plane
+Structures - Diamond Y columns.ghx,VectorComponents,Construct Plane
+Structures - Diamond Y columns.ghx,VectorComponents,Deconstruct
+Structures - Diamond Y columns.ghx,VectorComponents,Deconstruct Plane
+Structures - Diamond Y columns.ghx,VectorComponents,Divide Curve
+Structures - Diamond Y columns.ghx,VectorComponents,Plane Fit
+Structures - Diamond Y columns.ghx,VectorComponents,XY Plane
+Structures - Diamond Y columns.ghx,XformComponents,Project
 Structures - Inflate an ETFE cushion.ghx,CurveComponents,Arc 3Pt
 Structures - Inflate an ETFE cushion.ghx,CurveComponents,Curve Middle
 Structures - Inflate an ETFE cushion.ghx,CurveComponents,Flip Curve
@@ -534,6 +800,60 @@ Structures - Ionic column.ghx,GrasshopperSnipets,GetZ
 Structures - Ionic column.ghx,RhinoCodePluginGH,Vignola Ionic Column
 Structures - Ionic column.ghx,VectorComponents,Construct Point
 Structures - Ionic column.ghx,VectorComponents,XY Plane
+Structures - Paired timber Y columns.ghx,CurveComponents,Circle Fit
+Structures - Paired timber Y columns.ghx,CurveComponents,Explode
+Structures - Paired timber Y columns.ghx,CurveComponents,Extremes
+Structures - Paired timber Y columns.ghx,CurveComponents,Flip Curve
+Structures - Paired timber Y columns.ghx,CurveComponents,Join Curves
+Structures - Paired timber Y columns.ghx,CurveComponents,Line
+Structures - Paired timber Y columns.ghx,CurveComponents,Line SDL
+Structures - Paired timber Y columns.ghx,CurveComponents,Rebuild Curve
+Structures - Paired timber Y columns.ghx,CurveComponents,Tangent Lines (Ex)
+Structures - Paired timber Y columns.ghx,Grasshopper,Brep
+Structures - Paired timber Y columns.ghx,Grasshopper,Clean Tree
+Structures - Paired timber Y columns.ghx,Grasshopper,Colour Swatch
+Structures - Paired timber Y columns.ghx,Grasshopper,Curve
+Structures - Paired timber Y columns.ghx,Grasshopper,Custom Preview
+Structures - Paired timber Y columns.ghx,Grasshopper,Data
+Structures - Paired timber Y columns.ghx,Grasshopper,Group
+Structures - Paired timber Y columns.ghx,Grasshopper,Number
+Structures - Paired timber Y columns.ghx,Grasshopper,Number Slider
+Structures - Paired timber Y columns.ghx,Grasshopper,Panel
+Structures - Paired timber Y columns.ghx,Grasshopper,Plane
+Structures - Paired timber Y columns.ghx,Grasshopper,Point
+Structures - Paired timber Y columns.ghx,Grasshopper,Surface
+Structures - Paired timber Y columns.ghx,GrasshopperSnipets,GetZ
+Structures - Paired timber Y columns.ghx,GrasshopperSnipets,Offset Surface
+Structures - Paired timber Y columns.ghx,GrasshopperSnipets,Shift Paths
+Structures - Paired timber Y columns.ghx,GrasshopperSnipets,ShortSort
+Structures - Paired timber Y columns.ghx,IOComponents,Model Object
+Structures - Paired timber Y columns.ghx,MathComponents,Cull Index
+Structures - Paired timber Y columns.ghx,MathComponents,Dispatch
+Structures - Paired timber Y columns.ghx,MathComponents,Larger Than
+Structures - Paired timber Y columns.ghx,MathComponents,List Item
+Structures - Paired timber Y columns.ghx,MathComponents,Merge
+Structures - Paired timber Y columns.ghx,MathComponents,Multiplication
+Structures - Paired timber Y columns.ghx,MathComponents,Negative
+Structures - Paired timber Y columns.ghx,MathComponents,Sort List
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Area
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Brep Edges
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Brep Join
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Brep | Plane
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Cap Holes
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Pipe
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Ruled Surface
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Solid Difference
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Solid Intersection
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Sphere
+Structures - Paired timber Y columns.ghx,SurfaceComponents,Split Brep
+Structures - Paired timber Y columns.ghx,VectorComponents,Align Plane
+Structures - Paired timber Y columns.ghx,VectorComponents,Construct Plane
+Structures - Paired timber Y columns.ghx,VectorComponents,Deconstruct
+Structures - Paired timber Y columns.ghx,VectorComponents,Deconstruct Plane
+Structures - Paired timber Y columns.ghx,VectorComponents,Divide Curve
+Structures - Paired timber Y columns.ghx,VectorComponents,Perp Frame
+Structures - Paired timber Y columns.ghx,VectorComponents,XY Plane
+Structures - Paired timber Y columns.ghx,XformComponents,Project
 Structures - Rectangular Y columns.ghx,CurveComponents,Blend Curve
 Structures - Rectangular Y columns.ghx,CurveComponents,Circle
 Structures - Rectangular Y columns.ghx,CurveComponents,Curve Closest Point
@@ -585,6 +905,56 @@ Structures - Rectangular Y columns.ghx,VectorComponents,Plane Fit
 Structures - Rectangular Y columns.ghx,VectorComponents,XY Plane
 Structures - Rectangular Y columns.ghx,XformComponents,Project
 Structures - Rectangular Y columns.ghx,XformComponents,Scale
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Curve Closest Point
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Curve Middle
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,End Points
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Explode
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Extend Curve
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Join Curves
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Length
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Line
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,PolyLine
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Simplify Curve
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Smooth Polyline
+Structures - Sculpt a ribbon arch.ghx,CurveComponents,Trim with Brep
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Brep
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Data
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Group
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Number
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Number Slider
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Panel
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Surface
+Structures - Sculpt a ribbon arch.ghx,Grasshopper,Value List
+Structures - Sculpt a ribbon arch.ghx,GrasshopperSnipets,Center
+Structures - Sculpt a ribbon arch.ghx,GrasshopperSnipets,GetZ
+Structures - Sculpt a ribbon arch.ghx,GrasshopperSnipets,Orthotope
+Structures - Sculpt a ribbon arch.ghx,GrasshopperSnipets,Shift Paths
+Structures - Sculpt a ribbon arch.ghx,IOComponents,Model Object
+Structures - Sculpt a ribbon arch.ghx,MathComponents,Cull Index
+Structures - Sculpt a ribbon arch.ghx,MathComponents,List Item
+Structures - Sculpt a ribbon arch.ghx,MathComponents,Merge
+Structures - Sculpt a ribbon arch.ghx,MathComponents,Multiplication
+Structures - Sculpt a ribbon arch.ghx,MathComponents,Sort List
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Area
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Bounding Box
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Brep Edges
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Brep Join
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Evaluate Surface
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Extrude
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Loft
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Patch
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Ruled Surface
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Split Brep
+Structures - Sculpt a ribbon arch.ghx,SurfaceComponents,Surface Closest Point
+Structures - Sculpt a ribbon arch.ghx,VectorComponents,Construct Point
+Structures - Sculpt a ribbon arch.ghx,VectorComponents,Deconstruct
+Structures - Sculpt a ribbon arch.ghx,VectorComponents,Divide Curve
+Structures - Sculpt a ribbon arch.ghx,VectorComponents,Reverse
+Structures - Sculpt a ribbon arch.ghx,VectorComponents,Unit Z
+Structures - Sculpt a ribbon arch.ghx,VectorComponents,Vector 2Pt
+Structures - Sculpt a ribbon arch.ghx,XformComponents,Move
+Structures - Sculpt a ribbon arch.ghx,XformComponents,Project
+Structures - Sculpt a ribbon arch.ghx,XformComponents,Scale NU
 Structures - Smooth Y joints.ghx,CurveComponents,Circle
 Structures - Smooth Y joints.ghx,CurveComponents,Circle Fit
 Structures - Smooth Y joints.ghx,CurveComponents,Explode
@@ -637,3 +1007,78 @@ Structures - Smooth Y joints.ghx,VectorComponents,XY Plane
 Structures - Smooth Y joints.ghx,XformComponents,Project
 Structures - Smooth Y joints.ghx,XformComponents,SubD Control Polygon
 Structures - Smooth Y joints.ghx,XformComponents,SubD from Mesh
+Structures - Timber barrel vault.ghx,CurveComponents,Arc 3Pt
+Structures - Timber barrel vault.ghx,CurveComponents,Blend Curve
+Structures - Timber barrel vault.ghx,CurveComponents,Curve Middle
+Structures - Timber barrel vault.ghx,CurveComponents,End Points
+Structures - Timber barrel vault.ghx,CurveComponents,Explode
+Structures - Timber barrel vault.ghx,CurveComponents,Extend Curve
+Structures - Timber barrel vault.ghx,CurveComponents,Join Curves
+Structures - Timber barrel vault.ghx,CurveComponents,Length
+Structures - Timber barrel vault.ghx,CurveComponents,Line
+Structures - Timber barrel vault.ghx,CurveComponents,Offset Curve
+Structures - Timber barrel vault.ghx,CurveComponents,Planar
+Structures - Timber barrel vault.ghx,CurveComponents,PolyLine
+Structures - Timber barrel vault.ghx,CurveComponents,Rebuild Curve
+Structures - Timber barrel vault.ghx,Grasshopper,Boolean Toggle
+Structures - Timber barrel vault.ghx,Grasshopper,Brep
+Structures - Timber barrel vault.ghx,Grasshopper,Colour Swatch
+Structures - Timber barrel vault.ghx,Grasshopper,Curve
+Structures - Timber barrel vault.ghx,Grasshopper,Custom Preview
+Structures - Timber barrel vault.ghx,Grasshopper,Data
+Structures - Timber barrel vault.ghx,Grasshopper,Geometry
+Structures - Timber barrel vault.ghx,Grasshopper,Group
+Structures - Timber barrel vault.ghx,Grasshopper,Line
+Structures - Timber barrel vault.ghx,Grasshopper,Number
+Structures - Timber barrel vault.ghx,Grasshopper,Number Slider
+Structures - Timber barrel vault.ghx,Grasshopper,Panel
+Structures - Timber barrel vault.ghx,Grasshopper,Stream Filter
+Structures - Timber barrel vault.ghx,Grasshopper,Surface
+Structures - Timber barrel vault.ghx,Grasshopper,Value List
+Structures - Timber barrel vault.ghx,GrasshopperSnipets,Flip Last
+Structures - Timber barrel vault.ghx,GrasshopperSnipets,GetY
+Structures - Timber barrel vault.ghx,GrasshopperSnipets,GetZ
+Structures - Timber barrel vault.ghx,GrasshopperSnipets,Offset Surface
+Structures - Timber barrel vault.ghx,GrasshopperSnipets,Shift Paths
+Structures - Timber barrel vault.ghx,GrasshopperSnipets,ShortSort
+Structures - Timber barrel vault.ghx,IOComponents,Model Object
+Structures - Timber barrel vault.ghx,MathComponents,Addition
+Structures - Timber barrel vault.ghx,MathComponents,Average
+Structures - Timber barrel vault.ghx,MathComponents,Consecutive Domains
+Structures - Timber barrel vault.ghx,MathComponents,Construct Domain
+Structures - Timber barrel vault.ghx,MathComponents,Construct Domain²
+Structures - Timber barrel vault.ghx,MathComponents,Cull Index
+Structures - Timber barrel vault.ghx,MathComponents,Division
+Structures - Timber barrel vault.ghx,MathComponents,List Item
+Structures - Timber barrel vault.ghx,MathComponents,Merge
+Structures - Timber barrel vault.ghx,MathComponents,Multiplication
+Structures - Timber barrel vault.ghx,MathComponents,Negative
+Structures - Timber barrel vault.ghx,MathComponents,Shift List
+Structures - Timber barrel vault.ghx,SurfaceComponents,Brep Join
+Structures - Timber barrel vault.ghx,SurfaceComponents,Dimensions
+Structures - Timber barrel vault.ghx,SurfaceComponents,Isotrim
+Structures - Timber barrel vault.ghx,SurfaceComponents,Loft
+Structures - Timber barrel vault.ghx,SurfaceComponents,Offset Surface Loose
+Structures - Timber barrel vault.ghx,SurfaceComponents,Ruled Surface
+Structures - Timber barrel vault.ghx,SurfaceComponents,Surface Closest Point
+Structures - Timber barrel vault.ghx,VectorComponents,Align Plane
+Structures - Timber barrel vault.ghx,VectorComponents,Deconstruct
+Structures - Timber barrel vault.ghx,VectorComponents,Deconstruct Plane
+Structures - Timber barrel vault.ghx,VectorComponents,Divide Curve
+Structures - Timber barrel vault.ghx,VectorComponents,Divide Surface
+Structures - Timber barrel vault.ghx,VectorComponents,Perp Frame
+Structures - Timber barrel vault.ghx,VectorComponents,Reverse
+Structures - Timber barrel vault.ghx,XformComponents,Move
+Views - Preview a camera path.ghx,CurveComponents,Evaluate Curve
+Views - Preview a camera path.ghx,CurveComponents,Nurbs Curve
+Views - Preview a camera path.ghx,Grasshopper,Button
+Views - Preview a camera path.ghx,Grasshopper,Number Slider
+Views - Preview a camera path.ghx,Grasshopper,Panel
+Views - Preview a camera path.ghx,Grasshopper,Point
+Views - Preview a camera path.ghx,MathComponents,Addition
+Views - Preview a camera path.ghx,RhinoCodePluginGH,C# Script
+Views - Preview a camera path.ghx,VectorComponents,Construct Point
+Views - Preview a camera path.ghx,VectorComponents,Deconstruct
+Views - Restore a named view.ghx,Grasshopper,Button
+Views - Restore a named view.ghx,Grasshopper,Panel
+Views - Restore a named view.ghx,RhinoCodePluginGH,C# Script

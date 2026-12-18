@@ -1,15 +1,19 @@
 script,tags
+Analysis - Map sightlines.ghx,Analysis;Visibility;Meshes;C Sharp
 Canopies - 01 Smooth centerline.ghx,Canopies;Curves;Kangaroo
 Canopies - 02 Offset edges.ghx,Canopies;Curves;Frames
 Canopies - 03 Loft roof arcs.ghx,Canopies;Surfaces;Loft
 Canopies - 04 Shape louvers.ghx,Canopies;Surfaces;Louvers
 Canopies - Estimate rain coverage.ghx,Canopies;Rain;C Sharp
+Canopies - Size a roof for angled rain.ghx,Canopies;Rain;Protection;Mesh;C Sharp
+Circulation - Model an escalator.ghx,Circulation;Escalators;Stairs;C Sharp
 Concentric circles.ghx,Starter;Curves;Series
 Connections - Bolted splice.ghx,Connections;Steel;Details
 Connections - High strength.ghx,Connections;Steel;Details
 Connections - Tapered pin.ghx,Connections;Steel;Details
 Connections - Timber end.ghx,Connections;Timber;Details
 Connections - Universal pin.ghx,Connections;Steel;Details
+Coordinates - Align a directional marker.ghx,Coordinates;Transform;Planes;Rotation
 Coordinates - Combine transforms.ghx,Coordinates;Model objects;Orientation
 Coordinates - Orient between frames.ghx,Coordinates;Planes;Model objects
 Coordinates - Rotate to north.ghx,Coordinates;Model objects;Rotation
@@ -21,12 +25,22 @@ Curves - Smooth a spline.ghx,Curves;Relaxation;Anchors
 Data - Explore tree operations.ghx,Data;Data trees;Lists
 Data - Sort geometry by area and volume.ghx,Data;Meshes;Sorting
 Data - Trim ranges along lines.ghx,Data;Domain;Remap
+Daylight - Estimate direct sun hours.ghx,Daylight;Sunlight;Shadow;Mesh;C Sharp
+Facades - Sweep a mullion profile.ghx,Facades;Glazing;Mullions;Sweep;Profiles
+Facades - Vary louver spacing.ghx,Facades;Louvers;Surfaces;Graph mapper
 Files - Export model objects.ghx,Files;Baking;C Sharp;3DM
 Landscape - Form mesh mounds.ghx,Landscape;Mesh;Terrain
 Landscape - Patch raised ground.ghx,Landscape;Terrain;Surfaces
 Landscape - Shape planting mounds.ghx,Landscape;Terrain;Planters
+Landscape - Trace setbacks from a solid.ghx,Landscape;Contours;Footprints;C Sharp
+Landscape - Trace setbacks.ghx,Landscape;Contours;Distances;C Sharp
+Landscape - Triangulate survey points.ghx,Landscape;Terrain;Point cloud;Delaunay;Mesh;C Sharp
+Layers - Group objects by color.ghx,Layers;Model objects;Colors;C Sharp
 Layers - Rename by color.ghx,Layers;Model layers;RGB
+Lighting - Arrange soffit strips.ghx,Lighting;Panels;C Sharp
 Massing - Preserve total floor area.ghx,Massing;Buildings;Floors
+Massing - Rebuild rounded floor plates.ghx,Massing;Floors;Arcs;Solids
+Meshes - Split with a cutter.ghx,Meshes;C Sharp;Split
 Panels - Add gaps on curved surfaces.ghx,Panels;Isotrim;Facades
 Panels - Square aspect ratio.ghx,Panels;C Sharp;Subdivision
 Panels - Subdivide a curved surface.ghx,Panels;Isotrim;Facades
@@ -35,9 +49,16 @@ Patterns - Alternate grid cells.ghx,Patterns;Dispatch;Grids
 Patterns - Aperiodic hat tiles.ghx,Patterns;Tiling;C Sharp
 Patterns - Filter geometry by boundary.ghx,Patterns;Dispatch;Containment
 Polygon tower.ghx,Starter;Extrusion;Surfaces
+Roads - Build a three-way junction.ghx,Roads;Centerlines;Surfaces;C Sharp
 Solids - Convert extrusions to BReps.ghx,Solids;Conversion;Surfaces
 Sphere array.ghx,Starter;Series;Solids
+Structures - Diamond Y columns.ghx,Structures;Columns;Loft;Solids
 Structures - Inflate an ETFE cushion.ghx,Structures;Surfaces;Membranes
 Structures - Ionic column.ghx,Structures;Columns;C Sharp
+Structures - Paired timber Y columns.ghx,Structures;Timber;Columns;Joints
 Structures - Rectangular Y columns.ghx,Structures;Columns;Timber
+Structures - Sculpt a ribbon arch.ghx,Structures;Arch;Surfaces;Solids
 Structures - Smooth Y joints.ghx,Structures;Columns;Timber
+Structures - Timber barrel vault.ghx,Structures;Vault;Timber;Roof
+Views - Preview a camera path.ghx,Views;Camera;Animation;C Sharp
+Views - Restore a named view.ghx,Views;Named views;Camera;C Sharp
