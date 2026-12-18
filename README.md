@@ -6,6 +6,8 @@ Insert an example into your Grasshopper canvas, then edit it like any other defi
 
 [See the 21 new examples](GALLERY.md) · [Browse all 63 definitions](Snippets/)
 
+**Advanced example** · [Vaulted Shell](Advanced/VaultedShell/) includes embedded geometry, editable panels and fixtures. Its [separate ZIP](https://github.com/jmmoser7/GrasshopperSnippets/releases/download/vaulted-shell-v1.0.0/Vaulted-Shell-Rhino9.zip) includes a helper GHA and requires eight additional plugins.
+
 ## Install on Windows
 
 1. In Rhino 9, open Grasshopper. Choose **File → Special Folders → Components Folder**. Keep that folder open and close Rhino.

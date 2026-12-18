@@ -60,3 +60,9 @@ The sunlight graph estimates clear-sky exposure from half-hour samples. It does 
 The camera and named-view examples wait for a button press before changing your view. Save a named view in Rhino to try the restore button.
 
 [Component list and limitations](PLUGINS.md) · [Test results](docs/validation.csv)
+
+## Additional download
+
+[![Vaulted Shell with panelized ceiling and skylight](Advanced/VaultedShell/Snippets/Vaulted%20Shell.png)](Advanced/VaultedShell/)
+
+[Vaulted Shell](Advanced/VaultedShell/) is an advanced architectural definition with internalized grids, openings, level surfaces and fixtures. It uses eight extra plugins. [Download the example and helper](https://github.com/jmmoser7/GrasshopperSnippets/releases/download/vaulted-shell-v1.0.0/Vaulted-Shell-Rhino9.zip).

@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <TargetExt>.gha</TargetExt>
+    <AssemblyName>EnvelopeTools</AssemblyName>
+    <RootNamespace>EnvelopeTools</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>EnvelopeTools contributors</Authors>
+    <Description>Modeling tools for parametric envelopes in Rhino 9.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RhinoPath Condition="'$(RhinoPath)' == ''">$(ProgramW6432)\Rhino 9</RhinoPath>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="RhinoCommon" HintPath="$(RhinoPath)\System\netcore\RhinoCommon.dll" Private="false" />
+    <Reference Include="Grasshopper" HintPath="$(RhinoPath)\Plug-ins\Grasshopper\Grasshopper.dll" Private="false" />
+    <Reference Include="GH_IO" HintPath="$(RhinoPath)\Plug-ins\Grasshopper\GH_IO.dll" Private="false" />
+    <EmbeddedResource Include="Modules.pack" LogicalName="EnvelopeTools.Modules" />
+  </ItemGroup>
+</Project>

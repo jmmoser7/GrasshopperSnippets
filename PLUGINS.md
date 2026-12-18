@@ -1,5 +1,7 @@
 # Components in the 63 examples
 
+For the separate **Vaulted Shell** example, see its [installation guide](Advanced/VaultedShell/) and [list of components, library IDs and counts](Advanced/VaultedShell/components.csv).
+
 Use **Rhino 9 for Windows with Grasshopper** and **Grasshopper Snippets 2.1**. The [combined download](https://github.com/jmmoser7/GrasshopperSnippets/releases/latest/download/GrasshopperSnippets-Rhino9-Windows.zip) supplies the GHA, definitions, tags and previews. You can work offline.
 
 - Rhino supplies Grasshopper, Rhino model tools, C# scripting and Kangaroo 2. If any of those components are missing, check the Rhino installation and Grasshopper’s disabled plugins.

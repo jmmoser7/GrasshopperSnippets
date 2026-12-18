@@ -1,0 +1,55 @@
+Package,Library,Library GUID,Component,Component GUID,Top level,Nested,Total instances,Count with identical archives counted once
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Attach Attributes,de35f666-00cd-5edf-91f6-9746576a6322,0,4,4,4
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Axis X,538eaadf-7677-56cf-bce6-f63fd2e7f4cb,0,213,213,188
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Axis Y,48565b6a-9591-565d-a28e-84ef08374075,0,152,152,131
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Axis Z,627d67be-3b9a-5661-a673-251875f684fe,0,282,282,240
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Check Tech Strip Width,c8cccd0d-7fef-56be-9ba5-def2caaa6d57,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Clean Parallel,9f6367fa-3e04-5fb5-b4b9-d5749b8ff464,0,17,17,13
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Close Skylight,58ea7968-5635-59cf-8942-98766721c52a,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Convert To Document Units,1be5b1d8-9f06-5a2e-a811-51663be38535,0,2,2,2
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Curve Linearity,f93e854b-edaf-51e9-812d-78bb46a7d86d,0,10,10,10
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Define Linear Dimension,0c104e80-ec8e-5dfb-b273-5073ec9fd054,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Detach Attributes,7f856bea-0cf1-5749-9b9c-9d4d41723ac2,0,2,2,2
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Embedded Modules,11883520-b62c-4724-b3a6-a7ae2cb5e62c,0,22,22,19
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Envelope Attributes,2f18e778-34c7-5446-a909-d75871d1e4d4,0,17,17,5
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Envelope Attributes,5bea70a1-55a2-5161-8888-02b077b6db29,1,3,4,4
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Filter by User Attributes,11473ccc-c829-5d64-8490-6b3e2ba6c05f,0,9,9,9
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Frames at Curve Intersections,8f7918a3-fea5-5f0a-8586-346245496165,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Get All Keys/Values,54261360-2e7a-5398-a91d-e8b03fb59559,0,20,20,18
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Get User Value,a7d7b454-9748-570a-9ca7-9dc055b028db,1,179,180,143
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Intersection Normal Z,86c30cb6-95d0-5579-a585-760bf6e3c6f1,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Join End Profiles,7d59fbb6-56cf-5840-8fcb-dac069373fe1,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Join Wall Panels,0726e510-1011-53c2-9a3f-91f2dd451d82,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Kink Bisector Planes,fb184439-7699-56ca-92cd-4ed720ed75e9,0,2,2,2
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Loft End Panel,3cd56e8b-05a4-5f62-ab42-77bedc87d7b7,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Offset End Panels,b67e2cd0-7ec9-53be-a771-8ac5828ef02f,0,1,1,1
+EnvelopeTools,EnvelopeTools,2491f662-569c-5378-9e24-6a345cd1804b,Plane Displacement,ddd46a97-97b7-5040-b48d-e89c0ab2785b,0,1,1,1
+flexibility,Flexibility,fd7b1045-deae-4dfa-b15a-b2674b331cae,Curve Region,cf29bf6c-e9ed-457b-8730-b987ecc1b789,0,2,2,2
+flexibility,Flexibility,fd7b1045-deae-4dfa-b15a-b2674b331cae,FilletChamferEdge1,05432db0-8882-44d3-9064-33ac000a78e9,0,1,1,1
+Heteroptera,Heteroptera,08bdcae0-d034-48dd-a145-24a9fcf3d3ff,Center,3c5edcba-b7a5-4710-b076-4b19a7080a2b,0,479,479,401
+Heteroptera,Heteroptera,08bdcae0-d034-48dd-a145-24a9fcf3d3ff,Find Regions,16362dda-b3cb-4e17-aab5-9ed839601ba4,0,2,2,2
+Heteroptera,Heteroptera,08bdcae0-d034-48dd-a145-24a9fcf3d3ff,Normalizer,4bd25213-fe16-44cb-a3f1-1a7814872363,0,6,6,6
+MeshEdit-Components,MeshEdit Components,14601aeb-b64f-9304-459d-d5d06df91218,Mesh Area,bd02ca11-f570-45d4-932c-3c7469902267,0,42,42,40
+Parakeet,Parakeet,9185694e-1d26-40b5-8259-73f0e2d013e2,Network Regions,819add27-12dd-4cd3-9223-1aa0b3d20509,0,2,2,2
+Parakeet,Parakeet,9185694e-1d26-40b5-8259-73f0e2d013e2,Offset Brep,7911ec4f-4392-4780-ba73-835ad0fdb494,0,32,32,30
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Bounding Rectangle,22f0d53c-5673-456d-bdef-1c7085693481,0,79,79,71
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Close Curve,d7e8bbd8-c7fd-4640-a594-4554c6a4670f,0,24,24,22
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Equality Within Tolerance,d6d8d3b1-0bce-4143-97b6-00b16a171b8a,0,25,25,21
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Flip Plane,b83c36e8-c587-4607-a4b3-d9fdad45d185,0,5,5,5
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Is Curve Linear,35c2cac0-8af0-40c5-9df5-6f055ebe33b8,0,27,27,20
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Is Polysurface Closed,d367ca23-02ad-4878-8286-293a2afb8a28,0,2,2,2
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Offset Surface,b2345234-fae4-4aea-9a12-f96abe075d70,0,9,9,7
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Split Kinky Surface,ac250696-a1d6-4372-8341-72d95d0546d4,0,1,1,1
+Pufferfish,Pufferfish,1c9de8a1-315f-4c56-af06-8f69fee80a7a,Tween Consecutive Curves,37075d58-5dd4-4561-b1d2-c64d0a2b6868,0,13,13,12
+Sasquatch,Sasquatch,d245ad73-c64f-494b-90c5-026bd3de00a2,Connect Curve Ends,23ebbc6c-427c-4a7e-82fe-d9ac0935f2f8,0,23,23,23
+Sasquatch,Sasquatch,d245ad73-c64f-494b-90c5-026bd3de00a2,Fast Solid Difference,5f99df5a-ead5-42ce-9472-b9ce0aa946ff,0,101,101,101
+Sasquatch,Sasquatch,d245ad73-c64f-494b-90c5-026bd3de00a2,Fast Solid Intersect,91a98ae6-97c9-4755-a62f-eddd823fa3b2,0,40,40,36
+Sasquatch,Sasquatch,d245ad73-c64f-494b-90c5-026bd3de00a2,Fast Solid Union,1b05f28a-6b14-488a-ab1d-6dfe292ed51b,0,16,16,15
+Sasquatch,Sasquatch,d245ad73-c64f-494b-90c5-026bd3de00a2,Offset Brep,6cdef47f-ee3e-4c25-98fc-35c7e49ff3bd,0,15,15,15
+Sasquatch,Sasquatch,d245ad73-c64f-494b-90c5-026bd3de00a2,Shrink Trimmed Faces,f5827c2d-432e-4355-bc27-fbe45a042c78,0,17,17,15
+Sasquatch,Sasquatch,d245ad73-c64f-494b-90c5-026bd3de00a2,Surface Is Planar Tolerance,ee591cbb-2b05-4ad4-8f61-dfb09db822fd,0,1,1,1
+WombatGH,Wombat,ce132bbb-4e91-42da-88c9-14a6f5da87c6,Construct Path Mask,41ef139d-fc07-4e7e-8263-b1ad43d26160,0,1,1,1
+TreeSloth,treesloth01,1976f957-acc8-0a74-9a92-f068bcbc9d09,Flip Last,ec7a10c5-214f-4ecf-abd5-e6f9cf3b9d64,0,62,62,51
+TreeSloth,treesloth01,1976f957-acc8-0a74-9a92-f068bcbc9d09,Renumber Paths,a9d4f79e-7864-4fa7-9933-ff4e5b8f20c1,0,1,1,1
+TreeSloth,treesloth01,1976f957-acc8-0a74-9a92-f068bcbc9d09,Shift Paths,70d8167a-1f4e-4871-bb7c-442234b87010,0,131,131,114
+TreeSloth,treesloth01,1976f957-acc8-0a74-9a92-f068bcbc9d09,Stack Trees,a3a8eb62-8fe0-41f9-a0fb-d0785dc23df2,0,61,61,54
